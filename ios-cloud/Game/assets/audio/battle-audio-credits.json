@@ -1,0 +1,22 @@
+{
+  "title": "Battlefield v2 \u2014 layered crowd and melee ambience",
+  "license": "CC0 1.0 source material; edited and mixed for Mini Warriors offline prototype",
+  "sources": [
+    {
+      "author": "StarNinjas",
+      "title": "Crowd Shouting/Speaking Ambience",
+      "url": "https://opengameart.org/content/crowd-shoutingspeaking-ambience"
+    },
+    {
+      "author": "HaelDB",
+      "title": "Male Grunt/Yelling sounds",
+      "url": "https://opengameart.org/content/male-gruntyelling-sounds"
+    },
+    {
+      "author": "Ben Jaszczak & Brian Nelson",
+      "title": "Medieval sound effects - Weapon impacts",
+      "url": "https://opengameart.org/content/medieval-sound-effects-weapon-impacts"
+    }
+  ],
+  "edits": "Trim, band filtering, gentle speed variation, stereo placement, layered distant and near voices, sparse impacts, circular crossfade. No melodic score or synthesized sustained vocal oscillators."
+}

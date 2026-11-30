@@ -1,19 +1,20 @@
-iOS 云端工程 0.1.1 —— 当前不是可安装 IPA
+iOS 云端工程 0.1.2（已通过模拟器编译，未生成签名 IPA）
 
-本工程同步 Android 0.1.1 的游戏和地图性能优化资源，iPhone 横屏，iOS 16及以上，WKWebView持久本地存档。浏览器、安卓和iPhone存档各自独立。原生页面限制文件读取到Game目录，切后台停止音乐和地图动画，使用安全区避开刘海。
+公开仓库：https://github.com/GuoQianxiang/mini_warriros
+独立分支：codex/ios-cloud-0.1.1；主分支保持不变。
+工程位于仓库 ios-cloud/，入口工作流位于 .github/workflows/ios-cloud.yml。
+已验证编译：https://github.com/GuoQianxiang/mini_warriros/actions/runs/46463498932
+最新战斗声音资源的构建状态以该分支 Actions 最新记录为准。
 
-当前验证范围：资源哈希、横屏配置、工程文件引用与共享scheme结构、无签名密钥混入；未在Windows编译Swift或运行iOS，不能保证首次Xcode编译/真机行为已经通过。
+用户已选择：暂无 Apple Developer 账号，先保留云端工程。模拟器 .app 不能安装到 iPhone；当前没有 IPA，也未做 iPhone 真机验收。
+横屏，iOS 16 及以上，WKWebView 本地持久存档。切后台暂停音乐和地图动画。安卓、浏览器和 iPhone 的存档各自独立。
+本版包含地图性能优化、已确认的主地图/军团音乐，以及 47 秒可循环的新战斗环境音。音效素材来源见 Game/assets/audio/battle-audio-credits.json。
 
-不需要自有Mac的路线：
-1. 准备自己的私有GitHub仓库，将本目录解压后的全部内容（包括.github）提交到仓库根目录。不要把整个ZIP作为单个文件提交；GitHub网页上传有文件大小限制，建议Windows使用GitHub Desktop。
-2. Actions里选择iOS offline build，Run workflow。signed=false：在GitHub的macOS机器上编译模拟器版本，只验证编译，不会产生可装iPhone的IPA。
-3. 安装到iPhone需要Apple签名。为你的设备登记UDID，并准备包含该设备的development或Ad Hoc profile，以及匹配的p12签名证书。使用GitHub仓库Actions Secrets保存BUILD_CERTIFICATE_BASE64、P12_PASSWORD、BUILD_PROVISION_PROFILE_BASE64。不要把它们提交到代码，也不要在聊天中发送。
-4. 仓库变量IOS_BUNDLE_ID默认com.miniwarriors.offline；若账号下注册了其他App ID，设置为匹配的标识符。signed=true时，从profile读取Team、导入临时keychain、archive并export；缺失签名会明确失败，不会把未签名ZIP伪装成IPA。
-5. 成功后下载signed-iPhone-IPA构建产物。IPA不能像APK一样在手机里直接点开安装；下一步需为已登记设备安排安装渠道（HTTPS分发链接/安装工具），或另配TestFlight上传。当前流程不会发布App Store或TestFlight。
+以后具备签名条件时：
+1. 在 Apple Developer 登记自己的设备 UDID，准备匹配 App ID 的 development/Ad Hoc profile 及 p12 证书。
+2. 在 GitHub Actions Secrets 中配置 BUILD_CERTIFICATE_BASE64、P12_PASSWORD、BUILD_PROVISION_PROFILE_BASE64。不要在聊天中发送私钥、密码或证书，不要提交到公开仓库。
+3. 仓库变量 IOS_BUNDLE_ID 默认为 com.miniwarriors.offline。若自己的 App ID 不同则修改变量。
+4. Actions 手动运行 iOS offline build，选择该分支，signed=true。成功后下载 signed-iPhone-IPA。
+5. 安装渠道需再安排到已登记设备；工作流不会自动发布 TestFlight 或 App Store。
 
-首次创建证书、设备和profile需要Apple开发者账号条件；仅普通Apple ID不能直接使用此自动化分发流程。GitHub macOS构建额度和费用以你的账号为准；工作流只手动触发。
-当前没有连接云端仓库，也没有运行云端工作流。交付的是可提交的完整源工程与离线资源，不是安装包。
-
-参考：
-https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices
-https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/sign-xcode-applications
+本压缩包也可以直接在 Mac 用 Xcode 打开 ios/MiniWarriors.xcodeproj。

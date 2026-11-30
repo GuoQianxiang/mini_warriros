@@ -1,10 +1,10 @@
 {
-  "status": "source-prepared-awaiting-cloud-build-and-signing",
-  "offline_assets": 667,
-  "xcode_project_references_valid": true,
-  "python_scripts_parse": true,
-  "icons_present": true,
-  "xcode_compile_run": false,
+  "status": "simulator-build-passed-signing-deferred-by-user",
+  "version": "0.1.2",
+  "previous_successful_cloud_run": "https://github.com/GuoQianxiang/mini_warriros/actions/runs/46463498932",
+  "xcode_compile_run": true,
+  "latest_audio_revision_cloud_run": "pending",
   "ios_device_tested": false,
-  "ipa_produced": false
+  "ipa_produced": false,
+  "user_decision": "No Apple Developer account; retain cloud project without signing."
 }
