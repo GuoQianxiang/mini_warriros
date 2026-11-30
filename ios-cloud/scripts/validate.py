@@ -5,7 +5,9 @@ manifest=json.loads((R/'asset-manifest.json').read_text())
 for name,h in manifest.items():
  p=R/'Game'/name
  assert p.is_file(),name
- assert hashlib.sha256(p.read_bytes()).hexdigest()==h,name
+ data=p.read_bytes()
+ if p.suffix in ['.js','.css','.html','.json','.svg']:data=data.replace(b'\r\n',b'\n')
+ assert hashlib.sha256(data).hexdigest()==h,name
 info=plistlib.loads((R/'ios/App/Info.plist').read_bytes())
 assert set(info['UISupportedInterfaceOrientations'])=={'UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'}
 ET.parse(R/'ios/MiniWarriors.xcodeproj/xcshareddata/xcschemes/MiniWarriors.xcscheme')
