@@ -1,0 +1,8 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "generate, transparent-background material sheet",
+  "date": "2026-11-23",
+  "prompt": "Production game inventory sprite sheet, transparent background, six isolated objects in a precise 3 columns x 2 rows grid, no text, no numbers, no border. Vintage hand-painted miniature medieval fantasy, warm parchment-friendly browns, dark ink outlines, clean readable silhouettes at 48 pixels. Top row: three progressively elaborate military command tallies with SAME paired tiger shaped split-token silhouette, left weathered bronze with faded green binding, middle polished silver with deep blue binding, right engraved gold with purple binding and small amber stone. Bottom row: three SAME closed thick leather skill tomes with clasp and an embossed flame/sword emblem, left green worn leather bronze clasps, middle dark red leather silver fittings, right ochre gold leather gilded fittings. Each object fills 70 percent of its equal-sized cell, centered with generous transparent gutters. Consistent isometric view and upper left lighting; premium but restrained antique game assets, no magical mist, no backdrop or shadow rectangle. Output 1536x1024.",
+  "source": "assets/quarter/materials-source.png",
+  "processing": "User-authorized precise grid slicing; actual source alpha preserved. Five equipment silhouettes are code-native SVG. Relic PNGs extracted from user-provided atlas with crop provenance in assets/relics/clean/sources.json."
+}

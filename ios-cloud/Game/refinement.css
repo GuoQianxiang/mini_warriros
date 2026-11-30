@@ -1,0 +1,158 @@
+/* Mobile readability pass, 2026-11-22. Reuses the shared parchment and wood. */
+.resource-amount{display:inline-flex;align-items:center;justify-content:center;gap:3px;white-space:nowrap;vertical-align:middle}
+.resource-amount .ui-icon{width:1.5em;height:1.5em;object-fit:contain;margin:0;flex:none}
+#toast .resource-amount .ui-icon{width:24px;height:24px}
+.wallet-icon+b::before,.resource-pill.gold>span::before,.resource-pill.gems>span::before{content:"× ";font-size:.8em}
+#stageModal .stage-dialog{width:min(86vw,740px);max-height:92dvh;padding:4% 6%;border:0;border-image:none;border-radius:0;background:transparent var(--aged-panel) center/100% 100% no-repeat;box-shadow:none;color:#51371f}
+#stageModal .modal-head{position:relative;display:flex;justify-content:center;text-align:center;background:none;border:0;padding:0 35px 8px;color:#52351f}
+#stageModal .modal-head .close-button{position:absolute;top:-8px;right:-20px}
+#stageSubtitle{display:none}
+#stageModal .stage-grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;background:none;padding:0}
+#stageModal .stage-card{flex:0 0 100%;min-width:0;scroll-snap-align:center;background:none;border:0;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:10px}
+#stageModal .difficulty{width:82%;display:flex;justify-content:space-between;color:#6b4826;font-size:13px}
+#stageModal .difficulty span{display:flex;align-items:center;gap:6px}
+#stageModal .difficulty svg{width:25px;height:25px}
+#stageModal .stage-preview-army{width:90%;height:clamp(55px,16vh,130px);display:flex;justify-content:center;background:none;border:0;gap:3px}
+#stageModal .stage-preview-army img{width:16%;height:100%;object-fit:contain;background:none;border:0;border-radius:0}
+.stage-prizes{display:flex;justify-content:center;gap:clamp(12px,3vw,40px);width:100%;padding:6px 0;border-block:1px solid #9e784d66}
+.stage-prize{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:40px;font-size:clamp(11px,1.5vw,19px)}
+.stage-prize img{width:clamp(32px,7vh,65px);height:clamp(32px,7vh,65px);object-fit:contain}
+.stage-prize small{font-size:10px;min-height:12px;color:#745433}
+.stage-loot{display:flex;max-width:100%;gap:12px;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#8a613d transparent;padding:2px 5px;align-self:center}
+.stage-loot>span{display:flex;flex:none;align-items:center;gap:3px;font-size:11px}
+.stage-loot img,.stage-loot svg{width:30px;height:30px;object-fit:contain}
+#stageModal .stage-special{background:none;border:0;padding:0;margin:0;color:#705135;font-size:11px;text-align:center;min-height:0}
+#stageModal .stage-fight{width:65%;min-height:34px;display:flex;align-items:center;justify-content:center}
+#stageModal .stage-fight .ui-icon{width:25px;height:25px;object-fit:contain}
+#stageModal .stage-dialog{height:min(92dvh,580px);min-height:0;display:flex;flex-direction:column;align-self:center;margin:0;padding:4vh 6%}
+#stageModal .modal-head{flex:none}
+#stageModal .stage-grid{flex:1;height:auto;min-height:0;overflow-y:hidden}
+#stageModal .stage-card{display:grid;grid-template-rows:20px minmax(35px,1fr) auto 34px 14px 34px;justify-items:center;align-items:center;gap:4px;min-height:0}
+#stageModal .stage-preview-army{height:100%;max-height:130px}
+#stageModal .stage-loot{height:34px;min-height:34px;max-width:100%}
+#tavernView .refresh-card{background:transparent url('assets/reference-ui/paper-frame.png') center/100% 100% no-repeat!important;border:0;border-image:none;padding:9px 8px;box-shadow:none}
+#tavernView .refresh-card>b,#tavernView .refresh-card>small,#tavernView .refresh-card .coin-gift{background:none!important;border-image:none!important;box-shadow:none!important}
+#barracksView .barracks-head .hall-title{visibility:visible;width:23%;max-width:230px;min-width:100px}
+#barracksView .barracks-tabs{left:27%;right:9%;padding-left:0}
+#barracksView .owned-panel{display:flex;flex-direction:column;padding:6% 5% 4%;gap:4px}
+#barracksView .owned-hero-list{flex:1;min-height:0}
+#barracksView .roster-pages{order:3;flex:none;margin:0;background:transparent var(--aged-button) center/100% 100% no-repeat;padding:1px 8px;color:#f4d49a;justify-content:space-between}
+#barracksView .roster-pages button{width:30px;min-height:24px;padding:0;font-size:22px;background:none!important}
+#barracksView .owned-hero,#barracksView .owned-hero.active,#barracksView .owned-hero.selected{grid-template-columns:47% minmax(0,1fr)}
+#barracksView .roster-portrait img{width:135%;height:135%;max-height:none;max-width:none;left:50%;transform:translateX(-50%);object-fit:contain;bottom:0}
+#barracksView .troop-illustration img{background:none!important;border:0!important;border-radius:0!important;filter:drop-shadow(0 3px 2px #795d3c33)}
+#barracksView .stat-medallions .ui-icon,.report-heading .ui-icon,.report-number .ui-icon{clip-path:none!important;object-fit:contain!important}
+#inventoryView .warehouse-layout{min-height:0;overflow:hidden}
+#inventoryView .warehouse-left{min-height:0;overflow:hidden}
+#inventoryView .inventory-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));grid-auto-rows:0;overflow:hidden;min-height:0;gap:6px;background:#241b1259}
+#inventoryView .inventory-slot{min-height:0;min-width:0}
+#inventoryView .inventory-footer{display:flex;justify-content:space-between;align-items:center;gap:4px;min-height:24px;padding:0 5px;font-size:11px}
+#inventoryView .inventory-footer button{min-height:24px;padding:1px 12px}
+#inventoryView .inventory-footer small{font-size:9px}
+#inventoryView .inventory-detail{overflow:hidden!important;min-height:0;padding:5% 8%;display:flex;flex-direction:column;gap:4px;justify-content:center}
+#inventoryView .item-portrait{height:clamp(40px,12vh,115px);width:100%;margin:0;flex:0 1 auto;min-height:25px;background:none;border:0}
+#inventoryView .item-portrait img{height:100%;width:100%;object-fit:contain}
+#inventoryView .inventory-detail h2{color:#5b391f;text-shadow:none;margin:0;font-size:clamp(12px,1.7vw,22px)}
+#inventoryView .item-stats{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 6px;margin:0}
+#inventoryView .item-stats p{display:flex;align-items:center;justify-content:center;gap:3px;white-space:nowrap;margin:0;font-size:clamp(10px,1.1vw,16px)}
+#inventoryView .item-stats .ui-icon{width:22px;height:22px;object-fit:contain}
+#inventoryView .item-description{margin:0;font-size:clamp(9px,1vw,13px);line-height:1.4;color:#694b2e}
+#inventoryView .inventory-detail>.iron-button{margin:2px 0 0;min-height:28px;padding:4px 12px}
+.map-dock button{width:clamp(52px,6.3cqw,94px);height:clamp(52px,6cqw,90px)}
+.map-dock span{font-size:clamp(11px,1.15cqw,17px)}
+.crown-rail button{width:clamp(40px,4cqw,64px);height:clamp(42px,4.2cqw,67px)}
+.crown-rail small{font-size:clamp(10px,1.1cqw,15px)}
+.order-symbol{display:none}
+.resource-pill.energy i img{width:100%;height:100%;object-fit:contain}
+.resource-pill.energy i{display:inline-flex;width:24px;height:25px;flex:none;font-size:0}
+#formationView .order-cell>small{width:auto;max-width:none;left:50%;right:auto;transform:translateX(-50%);border:0;background:none;overflow:visible}
+#barracksView .roster-portrait{width:100%}
+/* Portraits gain the space formerly used by names and full-width command rows. */
+#formationView .order-slots{gap:0;padding:0}
+#formationView .order-cell i{width:min(94cqw,94cqh,90px);height:min(94cqw,94cqh,90px);border-width:2px}
+#formationView .order-cell i img{width:126%;height:126%;max-width:none;max-height:none;object-fit:contain}
+@media(max-width:950px){
+ #formationView .formation-head{height:39px;min-height:39px}
+ #formationView .orders-layout{width:98%;padding:0 0 4px;gap:2px;grid-template-columns:64px minmax(0,1fr);grid-template-rows:34px minmax(0,1fr);grid-template-areas:"commands commands" "roster ally"}
+ #formationView.comparing .orders-layout{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);grid-template-rows:34px minmax(0,1fr);grid-template-areas:"commands commands commands" "ally flag enemy"}
+ #formationView .order-command{grid-area:commands;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:4px;padding:0 3px;background:none;border:0;box-shadow:none;position:static;min-height:0}
+ #formationView.comparing .order-command{grid-area:commands;display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:center;align-items:center;gap:4px;padding:0;position:static}
+ #formationView.comparing .order-command>button{width:32px;flex:none;height:30px;min-height:30px}
+ #formationView.comparing .unit-orders{width:auto;flex-wrap:nowrap}
+ #formationView.comparing .order-command #formationFight{width:47px}
+ #formationView:not(.comparing) #saveFormation{min-width:0;margin:0;padding:0}
+ #formationView .order-command>button,#formationView .unit-orders button{width:32px;height:30px;min-height:30px;padding:0;font-size:20px}
+ #formationView .order-symbol{display:inline}
+ #formationView .order-label{display:none}
+ #formationView .unit-orders,#formationView .muster-switch{display:flex;gap:2px;margin:0;flex:none}
+ #formationView .order-command .unit-orders,#formationView .order-command .muster-switch{width:auto;flex:none}
+ #formationView .order-command .muster-switch button{width:auto;flex:none}
+ #formationView .muster-switch button{padding:2px 7px;font-size:11px;min-height:29px}
+ #formationView .command-banner{display:none}
+ #formationView.comparing .command-banner{display:flex;position:absolute;left:calc(50% - 22px);top:40%;width:44px;height:26%;min-height:0;padding:3px 1px;pointer-events:none}
+ #formationView .command-banner img{height:35%;width:85%}
+ #formationView .command-banner b{font-size:9px;line-height:1.15}
+ #formationView .command-banner small{font-size:9px;display:flex;align-items:center;justify-content:center}
+ #formationView .command-banner .ui-icon{width:15px;height:15px}
+ #formationView #formationFight{width:47px;font-size:12px}
+ #formationView #formationSelection{display:none}
+ #formationView .lineup-sheet{padding:2px 5px 3px;border-width:0}
+ #formationView .order-slots{width:min(100%,62vh);align-self:center}
+ #formationView:not(.troop-display) .occupied i{overflow:hidden}
+ #formationView:not(.troop-display) .occupied i img{inset:-8% auto auto -42%;width:184%;height:184%;object-fit:contain;object-position:center top}
+ #formationView .lineup-sheet header,#formationView .lineup-sheet footer{font-size:9px;padding:2px 5px;min-height:14px}
+ #formationView .order-cell>small{font-size:0;bottom:0}
+ #formationView .order-cell>small em{font-size:8px;line-height:1;display:inline-block;background:#e5c690;color:#52381c;border-radius:2px;padding:1px 3px}
+ #formationView .reserve-ledger{padding:3px;border:0}
+ #formationView .ledger-heading,#formationView .ledger-foot{font-size:9px;padding:2px 0;text-align:center}
+ #formationView .reserve-list{padding:2px;gap:4px;overflow-x:hidden}
+ #formationView .reserve-hero{display:block;min-height:56px;height:56px;padding:0;border-width:1px;overflow:hidden}
+ #formationView .reserve-hero i{display:block;height:100%}
+ #formationView .reserve-hero i img{width:100%;height:100%;object-fit:contain}
+ #formationView .reserve-hero i small{font-size:8px;background:#b99361c9;color:#3d2917}
+ #formationView .reserve-hero>span,#formationView .reserve-hero>em{display:none}
+ #formationView.comparing.show-reserves .reserve-ledger{position:absolute;left:0;top:34px;bottom:5px;width:72px;z-index:10;display:flex}
+ #formationView #hideReserves{width:18px;height:18px}
+ #formationView .ledger-heading{position:relative;min-height:25px;flex:none;padding:5px 18px 2px 0;font-size:9px}
+ #formationView #hideReserves{position:absolute;right:0;top:1px;width:23px;height:23px;z-index:4}
+}
+@media(max-height:450px){
+ #stageModal .stage-dialog{padding:3% 6%;max-height:96dvh}
+ #stageModal .stage-card{gap:4px}
+ #stageModal .stage-preview-army{height:60px}
+ #stageModal .stage-prizes{padding:3px 0}
+ #stageModal .modal-head{padding-bottom:4px}
+ #barracksView .barracks-head .hall-title{height:32px;min-height:0}
+ #barracksView .owned-panel{padding-top:5%}
+ #inventoryView .inventory-detail{padding:4% 7%;gap:3px;margin-top:24px}
+ #inventoryView .item-portrait{height:43px;flex:none}
+ #inventoryView .inventory-detail>.stars{font-size:11px}
+ #inventoryView .inventory-detail h2{font-size:12px}
+ #inventoryView .item-stats .ui-icon{width:19px;height:19px}
+ #inventoryView .inventory-detail>.iron-button{min-height:25px;font-size:11px}
+}
+@media(orientation:portrait) and (max-width:600px){
+ #mapView .map-world{overflow:visible}
+ #mapView .map-dock{bottom:-62px;right:2%;left:2%;justify-content:center}
+ #mapView .main-quest{display:none}
+ #barracksView .barracks-head .hall-title{width:26%;min-width:70px}
+ #barracksView .barracks-tabs{left:28%;right:10%}
+ #barracksView .owned-panel{padding:2%;position:relative}
+ #barracksView .owned-hero-list{padding-bottom:20px}
+ #barracksView .roster-pages{position:absolute;bottom:0;left:3%;right:3%;height:20px}
+ #barracksView .owned-hero,#barracksView .owned-hero.active{grid-template-columns:1fr}
+ #barracksView .roster-portrait{width:95%}
+ .map-dock{gap:2px;right:2%;bottom:2%}
+ .map-dock button{width:48px;height:50px}
+ #inventoryView .item-stats{grid-template-columns:1fr}
+ #inventoryView .inventory-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));max-height:380px}
+ #inventoryView .inventory-slot img{width:85%;height:64%;object-fit:contain}
+ #inventoryView .item-description{font-size:10px}
+ #formationView .formation-head .hall-title{min-width:65px;width:23%}
+ #formationView .squad-tabs button{padding:3px 6px;font-size:10px}
+ #formationView.comparing .orders-layout{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}
+ #formationView.comparing .command-banner{width:30px;left:calc(50% - 15px)}
+ #formationView .lineup-sheet{padding:2px}
+ #formationView .order-command{gap:2px}
+ #formationView .order-command>button,#formationView .unit-orders button{width:29px}
+}

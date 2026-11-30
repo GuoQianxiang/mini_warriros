@@ -1,0 +1,93 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-22",
+  "assets": [
+    {
+      "id": "poster",
+      "prompt": "Use case: stylized-concept. Create a spectacular antique fantasy game entrance poster, landscape 16:9. Reference image is composition/style guidance: miniature medieval army heroes, central towering dark steel knight, flanking Merlin white bearded wizard and Spartan red-plume shield warrior, archers, spearmen and cavalry behind them. Refined handpainted miniature strategy game illustration, strongly readable silhouettes, dark bronze borders, worn parchment-map backdrop, golden lightning left and cold blue magic right. Central ornate bronze shield and crossed swords near lower center, leave shield face blank for live game title and leave lowest 18 percent quiet dark space for interactive start button. Beautiful detailed patinated metal and fabrics, warm amber rim light, epic but inviting. No text, no letters, no logo, no modern UI, no chibi baby faces. High detail balanced symmetric heroic ensemble.",
+      "refs": [
+        "D:\\mini-warriors\\code\\mini_warriros\\design\\海报动画设计图.webp"
+      ],
+      "alpha": false,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-de75b7d5-d791-4019-b590-01e37abd38ee.png"
+    },
+    {
+      "id": "hero-xp",
+      "prompt": "Edit target is the supplied blue shield with gold star icon. Preserve its silhouette and simple instantly readable blue shield + ONE large gold five pointed star concept. Redesign as a finely handpainted antique enamel and hammered bronze experience emblem, mature medieval strategy game aesthetic, subtle bevels, weathered edges, rich muted blue enamel, warm burnished gold star. Single isolated centered icon, no text, no extra objects, no background, genuine transparent alpha, generous clear margin. Remains readable at 24px, avoid clutter or toy plastic.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\reference-ui\\hero-xp.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-d1fd8f4f-3c23-4d6e-a746-5a569328467f.png"
+    },
+    {
+      "id": "lord-xp",
+      "prompt": "Edit supplied crown and laurel icon. Preserve centered golden crown with tiny blue inset jewel and balanced laurel branches, clear simple silhouette. Make finely handpainted antique embossed bronze/gold and olive patinated laurel, medieval royal experience badge, mature elegant design with controlled engraved detail, muted gold warm highlights. Single isolated icon, transparent alpha, no backdrop, no text, no extra symbols. Strong readability at 24px, avoid cartoon toy style.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\reference-ui\\lord-xp.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-d927a2b7-433e-4170-aaa2-0bfc6eea59c0.png"
+    },
+    {
+      "id": "basic-cavalry",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Poor low tier unit: worn patched brown linen/leather, simple weapons. Replace weapon with a LONG wooden SPEAR with narrow steel pointed tip, shaft visibly longer than person height; absolutely no sword. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character leaning and thrusting long spear forward facing right, both whole body including feet and whole horse, rider using lance from saddle, horse galloping in right pose. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\basic\\cavalry-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-bcaf5c13-a40f-45d8-88a0-cc4187f64d1e.png",
+      "packagedSource": "assets/journey/basic-cavalry-source.png"
+    },
+    {
+      "id": "basic-shield",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Poor low tier unit: worn patched brown linen/leather, simple weapons. Replace weapon with a very clearly recognizable single edged broad battle AXE with curved blade, NOT a spear; a large wooden shield. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character raising then swinging axe forward while shield guards torso facing right, both whole body including feet. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\basic\\shield-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-de4a6873-c475-47e1-9134-5c0dfb1e7755.png",
+      "packagedSource": "assets/journey/basic-shield-source.png"
+    },
+    {
+      "id": "basic-spear",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Poor low tier unit: worn patched brown linen/leather, simple weapons. Replace weapon with a LONG wooden SPEAR with narrow steel pointed tip, shaft visibly longer than person height; absolutely no sword. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character leaning and thrusting long spear forward facing right, both whole body including feet. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\basic\\spear-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-b88cf310-c647-40d6-bba2-c713a52162de.png",
+      "packagedSource": "assets/journey/basic-spear-source.png"
+    },
+    {
+      "id": "elite-cavalry",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Veteran unit: ornate steel and bronze armor, muted teal details. Replace weapon with a LONG wooden SPEAR with narrow steel pointed tip, shaft visibly longer than person height; absolutely no sword. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character leaning and thrusting long spear forward facing right, both whole body including feet and whole horse, rider using lance from saddle, horse galloping in right pose. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\cavalry.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-dae62a95-2bc9-4d22-a0a7-1c4a0eb56eeb.png",
+      "packagedSource": "assets/journey/elite-cavalry-source.png"
+    },
+    {
+      "id": "elite-shield",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Veteran unit: ornate steel and bronze armor, muted teal details. Replace weapon with a very clearly recognizable single edged broad battle AXE with curved blade, NOT a spear; a large wooden shield. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character raising then swinging axe forward while shield guards torso facing right, both whole body including feet. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\shield.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-f7fbcf27-06a1-4e98-b71f-b88b8d8436de.png",
+      "packagedSource": "assets/journey/elite-shield-source.png"
+    },
+    {
+      "id": "elite-spear",
+      "prompt": "Create a production 2-pose sprite sheet based on this reference character. Preserve reference identity, proportions, costume, horse if mounted, dark ink outlines and beautiful handpainted medieval miniature game style. Veteran unit: ornate steel and bronze armor, muted teal details. Replace weapon with a LONG wooden SPEAR with narrow steel pointed tip, shaft visibly longer than person height; absolutely no sword. Wide 2:1 transparent canvas, exactly TWO equal square cells, LEFT ready standing stance facing right three-quarter, RIGHT same character leaning and thrusting long spear forward facing right, both whole body including feet. Each silhouette entirely within its half, 6 percent margin, consistent scale, ground baseline, no overlap across center. True transparent background no labels no shadows no lettering. Long weapon tips fully visible.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\troops\\spear.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-ef421ea1-d9b7-4e7d-a5bc-656c787507cb.png",
+      "packagedSource": "assets/journey/elite-spear-source.png"
+    }
+  ]
+}

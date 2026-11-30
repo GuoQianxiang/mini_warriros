@@ -1,0 +1,65 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "basic-cavalry-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive long spear thrust: frame1 raised ready, frame2 half lowered spear, frame3 spear horizontally level, frame4 arm extends forward, frame5 full forward thrust, frame6 recover halfway. Mounted rider and same horse, subtle horse weight shift, all four legs stay coherent. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\basic-cavalry-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-e970a2bc-5531-427d-b666-c5c0a7f9989d.png",
+      "packagedSource": "assets/journey/basic-cavalry-motion-source.png"
+    },
+    {
+      "id": "basic-shield-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive axe swing: frame1 axe pulled back, frame2 axe above head, frame3 overhead forward, frame4 striking downward, frame5 followthrough, frame6 lowered guard. Keep large shield in other hand. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\basic-shield-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-54a5aa88-f5cd-4e32-a35e-1d61ce2741f9.png",
+      "packagedSource": "assets/journey/basic-shield-motion-source.png"
+    },
+    {
+      "id": "basic-spear-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive long spear thrust: frame1 raised ready, frame2 half lowered spear, frame3 spear horizontally level, frame4 arm extends forward, frame5 full forward thrust, frame6 recover halfway. Stable advancing footwork. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\basic-spear-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-568ab479-ad1d-47e5-8e66-4781e7cf7a42.png",
+      "packagedSource": "assets/journey/basic-spear-motion-source.png"
+    },
+    {
+      "id": "elite-cavalry-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive long spear thrust: frame1 raised ready, frame2 half lowered spear, frame3 spear horizontally level, frame4 arm extends forward, frame5 full forward thrust, frame6 recover halfway. Mounted rider and same horse, subtle horse weight shift, all four legs stay coherent. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\elite-cavalry-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-f04652d8-2f68-4866-ac54-15e7c8985175.png",
+      "packagedSource": "assets/journey/elite-cavalry-motion-source.png"
+    },
+    {
+      "id": "elite-shield-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive axe swing: frame1 axe pulled back, frame2 axe above head, frame3 overhead forward, frame4 striking downward, frame5 followthrough, frame6 lowered guard. Keep large shield in other hand. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\elite-shield-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-13f2a2dc-5fb9-427d-ad6c-a5dad54946b8.png",
+      "packagedSource": "assets/journey/elite-shield-motion-source.png"
+    },
+    {
+      "id": "elite-spear-motion",
+      "prompt": "Create a production SIX FRAME animation strip for the exact miniature soldier in reference. Preserve same costume, face, horse if mounted, proportions, ink outlines, handpainted antique palette, same level of armor. Transparent canvas wide 3:2, EXACT 3 columns by 2 rows, SIX cells equal size with no panel borders. Each cell contains exactly ONE complete unit facing right, same scale and ground line and torso anchor. Read row-major: frames 1,2,3,4,5,6 show a smooth progressive long spear thrust: frame1 raised ready, frame2 half lowered spear, frame3 spear horizontally level, frame4 arm extends forward, frame5 full forward thrust, frame6 recover halfway. Stable advancing footwork. IMPORTANT: no ghosting, no double exposure, no motion trails, no duplicates inside cells. Opaque crisp outlines, actual transparent space around all SIX individual whole silhouettes. No text. All weapons and feet inside respective cells with 8 percent margin. These are in-game attack sprites, not concept poses, movement increments should be small and anatomy consistent.",
+      "refs": [
+        "C:\\Users\\guoqi\\Documents\\Codex\\2026-11-14\\ni\\work\\mini-warriors-prototype\\assets\\journey\\elite-spear-source.png"
+      ],
+      "alpha": true,
+      "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-42cd7545-701b-4c45-963f-50569f0c8067.png",
+      "packagedSource": "assets/journey/elite-spear-motion-source.png"
+    }
+  ]
+}
