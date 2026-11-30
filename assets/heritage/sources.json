@@ -1,0 +1,51 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-22",
+  "assets": [
+    {
+      "name": "gold",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-c00540cc-3ca5-40f3-bcfa-b43b570a9370.png",
+      "prompt": "Use case: background-extraction. Edit target: the supplied game currency icon. Keep the EXACT single faceted yellow gold ingot shape, yellow highlights, hand-painted cartoon outlines. Remove the entire black and brown circular backing and all surrounding matte. Only the gold ingot itself remains, centered, fills about 78% of square canvas, crisp outline, fully transparent background. No circle, no shadow disc, no text."
+    },
+    {
+      "name": "gem",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-9f3e5358-7ecd-4fa2-acd1-39922124e32e.png",
+      "prompt": "Use case: background-extraction. Edit target: the supplied game currency icon. Keep the EXACT faceted blue diamond and its light blue highlights and painted dark contours. Remove the entire black and brown circular backing, retain only diamond gemstone. Center the diamond at 78% square canvas, fully transparent exterior. No medallion, no black disc, no text."
+    },
+    {
+      "name": "cup",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-cc63976d-96ba-4323-971d-486d60c4912a.png",
+      "prompt": "Use case: background-extraction. Edit target: supplied little medieval grail game icon. Extract and faithfully redraw at high resolution the SAME tilted golden sacred chalice, orange bowl, silver wing-shaped top, red gemstone and small gold foot. Preserve stylized cartoon game palette and shape. Remove every black/brown background pixel outside the chalice, no panel, no medallion. Single centered transparent cutout about78% canvas. No text."
+    },
+    {
+      "name": "close",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-5bac2a2d-db93-46d0-87be-621159b37c55.png",
+      "prompt": "Use case: stylized-concept. Game UI button isolated on fully transparent background. A single round antique dark brown carved wooden close button with bronze bevel, warm tan rim with tiny chips/cracks, inset deep brown centre (not black), bold clear ivory X cut into centre. Match the attached Mini Warriors barracks reference: hand-drawn 2D cartoon thick irregular dark outlines, simple cel painted surfaces and soft grain, ancient Merlin era, not photorealistic, not modern, no glow. Circular outline no rectangular backing. Fits 88% square canvas. No other objects, no words."
+    },
+    {
+      "name": "button",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-fd3a82b3-7fc5-4a69-b595-21d6c7c39e7b.png",
+      "prompt": "Use case: stylized-concept. Produce ONE blank horizontal button template for this exact supplied vintage 2D game UI. Match the little top barracks tabs: a warm brown carved wood/stone plaque, irregular chipped rectangular outline with clipped corners, several tiny cracks at top/bottom edges, thick hand-inked dark contour, subtle lighter tan bevel. Centre relatively smooth brown for readable cream Chinese label later. Front-on orthographic, width-to-height 4:1. Single button centered filling width with transparent margin. No text, no rivets, no metallic futuristic sheen, not photoreal, no other objects. Transparent background."
+    },
+    {
+      "name": "morale",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-7931e5b4-fce3-4310-8260-712f5fa4f971.png",
+      "prompt": "Use case: stylized-concept. One simple readable morale icon for the supplied hand-painted ancient game UI: bright golden hexagonal bronze token with inset dark brown lightning bolt, chunky warm bevel with small chips and bold cartoon outline. Colour like the small gold stars and coins in the reference. Transparent exterior, no text, no number, no panel. Square centered token fills 85% canvas."
+    },
+    {
+      "name": "sword",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-e94d80fa-d167-48ca-8eaf-b4bcc1abe997.png",
+      "prompt": "Use case: stylized-concept. One antique medieval straight sword sprite, exactly vertical tip down and hilt up, isolated fully transparent background. Style matches supplied old hand-painted 2D cartoon military game, crisp dark ink outlines, silver steel blade with two flat highlight planes, simple bronze crossguard, dark brown leather grip, round silver pommel. Full sword visible, no other props, no text, no ground. Intended for two mirrored swords flying together behind a battle shield. Not realistic photograph, no lighting haze."
+    },
+    {
+      "name": "crest",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-42e9648a-6400-41ed-8b47-e220f17cb5c3.png",
+      "prompt": "Use case: stylized-concept. Reference is the supplied battle victory UI. Produce ONLY the central victory badge as a clean transparent cutout, faithfully matching its hand-painted 2D cartoon aesthetic: broad silver medieval shield, chunky dark ink outline, simple gold crown centered, small brass trumpets at left and right, deep red ribbon across lower half with EMPTY middle for text drawn by game. NO swords (game will animate separate swords behind this shield). NO text at all, NO background rays, NO battle UI, NO screenshot. Wide balanced silhouette, simple cel-painted surfaces, not intricate photoreal ornament. Transparent exterior."
+    },
+    {
+      "name": "parchment",
+      "path": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-d7d5dc43-3ff9-48b0-a892-1cfa59839e8b.png",
+      "prompt": "Use case: stylized-concept. Based on this reference statistics panel, generate ONE blank aged parchment panel with outer warm brown wood frame, accurately matching the thick black irregular ink outlines, many tiny chipped cracks, torn parchment edges, subtle brown speckles toward perimeter, honey tan old-paper centre, soft gentle shading. Portrait-ish 4:3 rectangle. All central area blank for UI content. No header, no text, no buttons, no characters, no symbols. Transparent exterior outside jagged frame. Flat 2D hand-painted vintage cartoon game asset, not photoreal."
+    }
+  ]
+}

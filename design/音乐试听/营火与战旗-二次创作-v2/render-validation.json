@@ -1,0 +1,91 @@
+{
+  "duration_seconds": 120.36362811791383,
+  "sample_rate": 44100,
+  "channels": 2,
+  "integrated_lufs": "-18.00",
+  "true_peak_dbtp": "-4.89",
+  "dynamic_range_lu": "4.40",
+  "original_recordings_used_in_render": false,
+  "note_count": 1684,
+  "soundfont_sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "stems": {
+    "cello_ostinato": {
+      "notes": 376,
+      "sample_peak": 0.13185498118400574,
+      "active_rms_db": -31,
+      "program_name": 42
+    },
+    "double_bass": {
+      "notes": 128,
+      "sample_peak": 0.12180968374013901,
+      "active_rms_db": -31,
+      "program_name": 43
+    },
+    "strings": {
+      "notes": 234,
+      "sample_peak": 0.17919176816940308,
+      "active_rms_db": -31,
+      "program_name": 48
+    },
+    "horn_theme": {
+      "notes": 125,
+      "sample_peak": 0.278788685798645,
+      "active_rms_db": -23,
+      "program_name": 60
+    },
+    "oboe_theme": {
+      "notes": 78,
+      "sample_peak": 0.18542447686195374,
+      "active_rms_db": -25,
+      "program_name": 68
+    },
+    "flute_answer": {
+      "notes": 25,
+      "sample_peak": 0.11176306009292603,
+      "active_rms_db": -29,
+      "program_name": 73
+    },
+    "nylon_pluck": {
+      "notes": 232,
+      "sample_peak": 0.26151183247566223,
+      "active_rms_db": -30,
+      "program_name": 24
+    },
+    "pizzicato": {
+      "notes": 128,
+      "sample_peak": 0.204888716340065,
+      "active_rms_db": -32,
+      "program_name": 45
+    },
+    "harp": {
+      "notes": 68,
+      "sample_peak": 0.12210667133331299,
+      "active_rms_db": -34,
+      "program_name": 46
+    },
+    "field_drums": {
+      "notes": 208,
+      "sample_peak": 0.24611976742744446,
+      "active_rms_db": -30,
+      "program_name": 48
+    },
+    "timpani": {
+      "notes": 9,
+      "sample_peak": 0.13104166090488434,
+      "active_rms_db": -35,
+      "program_name": 47
+    },
+    "piano": {
+      "notes": 32,
+      "sample_peak": 0.1388891488313675,
+      "active_rms_db": -34,
+      "program_name": 0
+    },
+    "cello_theme": {
+      "notes": 41,
+      "sample_peak": 0.23788489401340485,
+      "active_rms_db": -25,
+      "program_name": 42
+    }
+  }
+}

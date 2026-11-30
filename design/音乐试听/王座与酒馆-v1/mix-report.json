@@ -1,0 +1,75 @@
+{
+  "duration_seconds": 123.0,
+  "sample_rate": 44100,
+  "channels": 2,
+  "finite": true,
+  "sample_peak_dbfs": -3.3860957622528076,
+  "mp3_integrated_lufs": "-18.00",
+  "mp3_true_peak_dbtp": "-3.39",
+  "mp3_lra": "6.50",
+  "target_bpm": 96,
+  "sections": [
+    {
+      "source": "throne",
+      "source_start": 0.2089795918367347,
+      "source_end": 19.435102040816325,
+      "source_beats": 36,
+      "tempo_ratio": 0.8544943310657597,
+      "pitch_semitones": -3,
+      "output_start": 0,
+      "output_end": 22.5
+    },
+    {
+      "source": "tavern",
+      "source_start": 0.16253968253968254,
+      "source_end": 23.84689342403628,
+      "source_beats": 48,
+      "tempo_ratio": 0.7894784580498866,
+      "pitch_semitones": 0,
+      "output_start": 22.5,
+      "output_end": 52.5
+    },
+    {
+      "source": "throne",
+      "source_start": 19.435102040816325,
+      "source_end": 46.219319727891154,
+      "source_beats": 48,
+      "tempo_ratio": 0.8928072562358277,
+      "pitch_semitones": -3,
+      "output_start": 52.5,
+      "output_end": 82.5
+    },
+    {
+      "source": "tavern",
+      "source_start": 23.84689342403628,
+      "source_end": 47.600907029478456,
+      "source_beats": 48,
+      "tempo_ratio": 0.7918004535147392,
+      "pitch_semitones": 0,
+      "output_start": 82.5,
+      "output_end": 112.5
+    },
+    {
+      "source": "throne",
+      "source_start": 0.2089795918367347,
+      "source_end": 6.5712471655328795,
+      "source_beats": 12,
+      "tempo_ratio": 0.8483023431594859,
+      "pitch_semitones": -3,
+      "output_start": 112.5,
+      "output_end": 120.0
+    }
+  ],
+  "inputs": [
+    {
+      "path": "D:\\mini-warriors\\code\\mini_warriros\\design\\权力的游戏主题曲.m4a",
+      "sha256": "967b944ef661cc9ab010831970cade45baa7a65d03951a32b58f28c0a12376ba",
+      "duration": 49.17301587301587
+    },
+    {
+      "path": "D:\\mini-warriors\\code\\mini_warriros\\design\\酒馆战旗背景音乐.m4a",
+      "sha256": "a9b4a78b6836e397e6dbdb6506ea653aa2d83118629b74348c00790383706f51",
+      "duration": 54.71900226757369
+    }
+  ]
+}

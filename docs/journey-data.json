@@ -1,0 +1,6898 @@
+{
+  "version": 2,
+  "notice": "Offline prototype balance; not original server data",
+  "starting": {
+    "soldiersPerHero": 18,
+    "lordLevel": 1,
+    "heroCount": 3,
+    "formationSlots": 3,
+    "energy": 60,
+    "gold": 600,
+    "gems": 35,
+    "xpBooks": 2,
+    "skillBooks": 2,
+    "moraleBooks": 3,
+    "soldierTokens": 5
+  },
+  "lordLevels": [
+    {
+      "level": 1,
+      "nextXP": 128,
+      "heroCap": 5,
+      "formationSlots": 3
+    },
+    {
+      "level": 2,
+      "nextXP": 170,
+      "heroCap": 8,
+      "formationSlots": 4
+    },
+    {
+      "level": 3,
+      "nextXP": 215,
+      "heroCap": 12,
+      "formationSlots": 4
+    },
+    {
+      "level": 4,
+      "nextXP": 262,
+      "heroCap": 12,
+      "formationSlots": 4
+    },
+    {
+      "level": 5,
+      "nextXP": 310,
+      "heroCap": 18,
+      "formationSlots": 5
+    },
+    {
+      "level": 6,
+      "nextXP": 360,
+      "heroCap": 18,
+      "formationSlots": 5
+    },
+    {
+      "level": 7,
+      "nextXP": 411,
+      "heroCap": 18,
+      "formationSlots": 5
+    },
+    {
+      "level": 8,
+      "nextXP": 463,
+      "heroCap": 28,
+      "formationSlots": 6
+    },
+    {
+      "level": 9,
+      "nextXP": 515,
+      "heroCap": 28,
+      "formationSlots": 6
+    },
+    {
+      "level": 10,
+      "nextXP": 569,
+      "heroCap": 28,
+      "formationSlots": 6
+    },
+    {
+      "level": 11,
+      "nextXP": 624,
+      "heroCap": 28,
+      "formationSlots": 6
+    },
+    {
+      "level": 12,
+      "nextXP": 679,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 13,
+      "nextXP": 735,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 14,
+      "nextXP": 792,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 15,
+      "nextXP": 850,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 16,
+      "nextXP": 908,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 17,
+      "nextXP": 967,
+      "heroCap": 42,
+      "formationSlots": 8
+    },
+    {
+      "level": 18,
+      "nextXP": 1026,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 19,
+      "nextXP": 1086,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 20,
+      "nextXP": 1147,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 21,
+      "nextXP": 1208,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 22,
+      "nextXP": 1269,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 23,
+      "nextXP": 1331,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 24,
+      "nextXP": 1394,
+      "heroCap": 60,
+      "formationSlots": 10
+    },
+    {
+      "level": 25,
+      "nextXP": 1457,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 26,
+      "nextXP": 1521,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 27,
+      "nextXP": 1585,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 28,
+      "nextXP": 1649,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 29,
+      "nextXP": 1714,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 30,
+      "nextXP": 1779,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 31,
+      "nextXP": 1845,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 32,
+      "nextXP": 1911,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 33,
+      "nextXP": 1978,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 34,
+      "nextXP": 2045,
+      "heroCap": 80,
+      "formationSlots": 12
+    },
+    {
+      "level": 35,
+      "nextXP": 2112,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 36,
+      "nextXP": 2179,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 37,
+      "nextXP": 2248,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 38,
+      "nextXP": 2316,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 39,
+      "nextXP": 2385,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 40,
+      "nextXP": 2454,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 41,
+      "nextXP": 2523,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 42,
+      "nextXP": 2593,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 43,
+      "nextXP": 2663,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 44,
+      "nextXP": 2734,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 45,
+      "nextXP": 2804,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 46,
+      "nextXP": 2875,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 47,
+      "nextXP": 2947,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 48,
+      "nextXP": 3019,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 49,
+      "nextXP": 3091,
+      "heroCap": 100,
+      "formationSlots": 14
+    },
+    {
+      "level": 50,
+      "nextXP": 3163,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 51,
+      "nextXP": 3236,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 52,
+      "nextXP": 3308,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 53,
+      "nextXP": 3382,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 54,
+      "nextXP": 3455,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 55,
+      "nextXP": 3529,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 56,
+      "nextXP": 3603,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 57,
+      "nextXP": 3677,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 58,
+      "nextXP": 3752,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 59,
+      "nextXP": 3827,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 60,
+      "nextXP": 3902,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 61,
+      "nextXP": 3977,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 62,
+      "nextXP": 4053,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 63,
+      "nextXP": 4129,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 64,
+      "nextXP": 4205,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 65,
+      "nextXP": 4281,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 66,
+      "nextXP": 4358,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 67,
+      "nextXP": 4435,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 68,
+      "nextXP": 4512,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 69,
+      "nextXP": 4590,
+      "heroCap": 140,
+      "formationSlots": 16
+    },
+    {
+      "level": 70,
+      "nextXP": 4667,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 71,
+      "nextXP": 4745,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 72,
+      "nextXP": 4823,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 73,
+      "nextXP": 4902,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 74,
+      "nextXP": 4980,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 75,
+      "nextXP": 5059,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 76,
+      "nextXP": 5138,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 77,
+      "nextXP": 5217,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 78,
+      "nextXP": 5297,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 79,
+      "nextXP": 5377,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 80,
+      "nextXP": 5457,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 81,
+      "nextXP": 5537,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 82,
+      "nextXP": 5617,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 83,
+      "nextXP": 5698,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 84,
+      "nextXP": 5779,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 85,
+      "nextXP": 5860,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 86,
+      "nextXP": 5941,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 87,
+      "nextXP": 6022,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 88,
+      "nextXP": 6104,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 89,
+      "nextXP": 6186,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 90,
+      "nextXP": 6268,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 91,
+      "nextXP": 6350,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 92,
+      "nextXP": 6433,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 93,
+      "nextXP": 6515,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 94,
+      "nextXP": 6598,
+      "heroCap": 180,
+      "formationSlots": 18
+    },
+    {
+      "level": 95,
+      "nextXP": 6681,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 96,
+      "nextXP": 6765,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 97,
+      "nextXP": 6848,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 98,
+      "nextXP": 6932,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 99,
+      "nextXP": 7015,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 100,
+      "nextXP": 7099,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 101,
+      "nextXP": 7184,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 102,
+      "nextXP": 7268,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 103,
+      "nextXP": 7353,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 104,
+      "nextXP": 7438,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 105,
+      "nextXP": 7522,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 106,
+      "nextXP": 7608,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 107,
+      "nextXP": 7693,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 108,
+      "nextXP": 7778,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 109,
+      "nextXP": 7864,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 110,
+      "nextXP": 7950,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 111,
+      "nextXP": 8036,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 112,
+      "nextXP": 8122,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 113,
+      "nextXP": 8209,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 114,
+      "nextXP": 8295,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 115,
+      "nextXP": 8382,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 116,
+      "nextXP": 8469,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 117,
+      "nextXP": 8556,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 118,
+      "nextXP": 8643,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 119,
+      "nextXP": 8731,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 120,
+      "nextXP": 8818,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 121,
+      "nextXP": 8906,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 122,
+      "nextXP": 8994,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 123,
+      "nextXP": 9082,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 124,
+      "nextXP": 9171,
+      "heroCap": 220,
+      "formationSlots": 22
+    },
+    {
+      "level": 125,
+      "nextXP": 9259,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 126,
+      "nextXP": 9348,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 127,
+      "nextXP": 9436,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 128,
+      "nextXP": 9525,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 129,
+      "nextXP": 9614,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 130,
+      "nextXP": 9704,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 131,
+      "nextXP": 9793,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 132,
+      "nextXP": 9883,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 133,
+      "nextXP": 9972,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 134,
+      "nextXP": 10062,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 135,
+      "nextXP": 10152,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 136,
+      "nextXP": 10242,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 137,
+      "nextXP": 10333,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 138,
+      "nextXP": 10423,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 139,
+      "nextXP": 10514,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 140,
+      "nextXP": 10605,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 141,
+      "nextXP": 10696,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 142,
+      "nextXP": 10787,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 143,
+      "nextXP": 10878,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 144,
+      "nextXP": 10970,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 145,
+      "nextXP": 11061,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 146,
+      "nextXP": 11153,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 147,
+      "nextXP": 11245,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 148,
+      "nextXP": 11337,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 149,
+      "nextXP": 11429,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 150,
+      "nextXP": 11521,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 151,
+      "nextXP": 11614,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 152,
+      "nextXP": 11706,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 153,
+      "nextXP": 11799,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 154,
+      "nextXP": 11892,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 155,
+      "nextXP": 11985,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 156,
+      "nextXP": 12078,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 157,
+      "nextXP": 12171,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 158,
+      "nextXP": 12265,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 159,
+      "nextXP": 12359,
+      "heroCap": 250,
+      "formationSlots": 25
+    },
+    {
+      "level": 160,
+      "nextXP": 12452,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 161,
+      "nextXP": 12546,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 162,
+      "nextXP": 12640,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 163,
+      "nextXP": 12734,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 164,
+      "nextXP": 12829,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 165,
+      "nextXP": 12923,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 166,
+      "nextXP": 13018,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 167,
+      "nextXP": 13112,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 168,
+      "nextXP": 13207,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 169,
+      "nextXP": 13302,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 170,
+      "nextXP": 13397,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 171,
+      "nextXP": 13492,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 172,
+      "nextXP": 13588,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 173,
+      "nextXP": 13683,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 174,
+      "nextXP": 13779,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 175,
+      "nextXP": 13875,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 176,
+      "nextXP": 13971,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 177,
+      "nextXP": 14067,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 178,
+      "nextXP": 14163,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 179,
+      "nextXP": 14259,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 180,
+      "nextXP": 14356,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 181,
+      "nextXP": 14452,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 182,
+      "nextXP": 14549,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 183,
+      "nextXP": 14646,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 184,
+      "nextXP": 14743,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 185,
+      "nextXP": 14840,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 186,
+      "nextXP": 14937,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 187,
+      "nextXP": 15034,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 188,
+      "nextXP": 15132,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 189,
+      "nextXP": 15229,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 190,
+      "nextXP": 15327,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 191,
+      "nextXP": 15425,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 192,
+      "nextXP": 15523,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 193,
+      "nextXP": 15621,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 194,
+      "nextXP": 15719,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 195,
+      "nextXP": 15817,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 196,
+      "nextXP": 15916,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 197,
+      "nextXP": 16014,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 198,
+      "nextXP": 16113,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 199,
+      "nextXP": 16212,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 200,
+      "nextXP": 16311,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 201,
+      "nextXP": 16410,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 202,
+      "nextXP": 16509,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 203,
+      "nextXP": 16608,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 204,
+      "nextXP": 16708,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 205,
+      "nextXP": 16807,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 206,
+      "nextXP": 16907,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 207,
+      "nextXP": 17007,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 208,
+      "nextXP": 17106,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 209,
+      "nextXP": 17206,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 210,
+      "nextXP": 17307,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 211,
+      "nextXP": 17407,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 212,
+      "nextXP": 17507,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 213,
+      "nextXP": 17608,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 214,
+      "nextXP": 17708,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 215,
+      "nextXP": 17809,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 216,
+      "nextXP": 17910,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 217,
+      "nextXP": 18011,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 218,
+      "nextXP": 18112,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 219,
+      "nextXP": 18213,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 220,
+      "nextXP": 18314,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 221,
+      "nextXP": 18416,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 222,
+      "nextXP": 18517,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 223,
+      "nextXP": 18619,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 224,
+      "nextXP": 18720,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 225,
+      "nextXP": 18822,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 226,
+      "nextXP": 18924,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 227,
+      "nextXP": 19026,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 228,
+      "nextXP": 19128,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 229,
+      "nextXP": 19231,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 230,
+      "nextXP": 19333,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 231,
+      "nextXP": 19436,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 232,
+      "nextXP": 19538,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 233,
+      "nextXP": 19641,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 234,
+      "nextXP": 19744,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 235,
+      "nextXP": 19847,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 236,
+      "nextXP": 19950,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 237,
+      "nextXP": 20053,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 238,
+      "nextXP": 20156,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 239,
+      "nextXP": 20260,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 240,
+      "nextXP": 20363,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 241,
+      "nextXP": 20467,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 242,
+      "nextXP": 20570,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 243,
+      "nextXP": 20674,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 244,
+      "nextXP": 20778,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 245,
+      "nextXP": 20882,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 246,
+      "nextXP": 20986,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 247,
+      "nextXP": 21090,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 248,
+      "nextXP": 21195,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 249,
+      "nextXP": 21299,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 250,
+      "nextXP": 21404,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 251,
+      "nextXP": 21508,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 252,
+      "nextXP": 21613,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 253,
+      "nextXP": 21718,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 254,
+      "nextXP": 21823,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 255,
+      "nextXP": 21928,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 256,
+      "nextXP": 22033,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 257,
+      "nextXP": 22138,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 258,
+      "nextXP": 22244,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 259,
+      "nextXP": 22349,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 260,
+      "nextXP": 22455,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 261,
+      "nextXP": 22560,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 262,
+      "nextXP": 22666,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 263,
+      "nextXP": 22772,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 264,
+      "nextXP": 22878,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 265,
+      "nextXP": 22984,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 266,
+      "nextXP": 23090,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 267,
+      "nextXP": 23197,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 268,
+      "nextXP": 23303,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 269,
+      "nextXP": 23409,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 270,
+      "nextXP": 23516,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 271,
+      "nextXP": 23623,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 272,
+      "nextXP": 23730,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 273,
+      "nextXP": 23836,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 274,
+      "nextXP": 23943,
+      "heroCap": 275,
+      "formationSlots": 28
+    },
+    {
+      "level": 275,
+      "nextXP": 24050,
+      "heroCap": 275,
+      "formationSlots": 28
+    }
+  ],
+  "campaign": [
+    {
+      "id": "main-1",
+      "name": "南境哨站",
+      "level": 1,
+      "enemyCount": 2,
+      "energy": 4,
+      "boss": false,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 176,
+        "gems": 0,
+        "heroXP": 570,
+        "lordXP": 26,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 88,
+        "gems": 0,
+        "heroXP": 570,
+        "lordXP": 26,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-2",
+      "name": "浅滩营火",
+      "level": 2,
+      "enemyCount": 2,
+      "energy": 4,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 252,
+        "gems": 0,
+        "heroXP": 1470,
+        "lordXP": 26,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 126,
+        "gems": 0,
+        "heroXP": 1470,
+        "lordXP": 26,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-3",
+      "name": "南岬蓝堡",
+      "level": 6,
+      "enemyCount": 3,
+      "energy": 6,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 540,
+        "gems": 4,
+        "heroXP": 7432,
+        "lordXP": 34,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 270,
+        "gems": 0,
+        "heroXP": 7432,
+        "lordXP": 34,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-4",
+      "name": "石桥争夺",
+      "level": 9,
+      "enemyCount": 3,
+      "energy": 4,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 494,
+        "gems": 0,
+        "heroXP": 13628,
+        "lordXP": 43,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 247,
+        "gems": 0,
+        "heroXP": 13628,
+        "lordXP": 43,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-5",
+      "name": "松林伏兵",
+      "level": 12,
+      "enemyCount": 3,
+      "energy": 4,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 652,
+        "gems": 0,
+        "heroXP": 20967,
+        "lordXP": 43,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 326,
+        "gems": 0,
+        "heroXP": 20967,
+        "lordXP": 43,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-6",
+      "name": "西崖蓝堡",
+      "level": 18,
+      "enemyCount": 5,
+      "energy": 6,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 0,
+        "gold": 1248,
+        "gems": 5,
+        "heroXP": 38500,
+        "lordXP": 62,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 624,
+        "gems": 0,
+        "heroXP": 38500,
+        "lordXP": 62,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-7",
+      "name": "山麓集结",
+      "level": 24,
+      "enemyCount": 5,
+      "energy": 6,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1032,
+        "gems": 0,
+        "heroXP": 59265,
+        "lordXP": 93,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 516,
+        "gems": 0,
+        "heroXP": 59265,
+        "lordXP": 93,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-8",
+      "name": "雪松隘口",
+      "level": 30,
+      "enemyCount": 7,
+      "energy": 6,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1252,
+        "gems": 0,
+        "heroXP": 82818,
+        "lordXP": 136,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 626,
+        "gems": 0,
+        "heroXP": 82818,
+        "lordXP": 136,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-9",
+      "name": "霜冠蓝堡",
+      "level": 40,
+      "enemyCount": 8,
+      "energy": 8,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 0,
+        "gold": 2238,
+        "gems": 6,
+        "heroXP": 127499,
+        "lordXP": 136,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1119,
+        "gems": 0,
+        "heroXP": 127499,
+        "lordXP": 136,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-10",
+      "name": "雪线驿站",
+      "level": 48,
+      "enemyCount": 9,
+      "energy": 6,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1748,
+        "gems": 0,
+        "heroXP": 167598,
+        "lordXP": 205,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 874,
+        "gems": 0,
+        "heroXP": 167598,
+        "lordXP": 205,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-11",
+      "name": "林间营垒",
+      "level": 58,
+      "enemyCount": 9,
+      "energy": 6,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2022,
+        "gems": 0,
+        "heroXP": 222609,
+        "lordXP": 205,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1011,
+        "gems": 0,
+        "heroXP": 222609,
+        "lordXP": 205,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-12",
+      "name": "翠岭蓝堡",
+      "level": 72,
+      "enemyCount": 12,
+      "energy": 8,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 3468,
+        "gems": 7,
+        "heroXP": 307889,
+        "lordXP": 291,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1734,
+        "gems": 0,
+        "heroXP": 307889,
+        "lordXP": 291,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-13",
+      "name": "群峰商路",
+      "level": 85,
+      "enemyCount": 13,
+      "energy": 8,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2620,
+        "gems": 0,
+        "heroXP": 426979,
+        "lordXP": 422,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1310,
+        "gems": 0,
+        "heroXP": 426979,
+        "lordXP": 422,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-14",
+      "name": "高地弓阵",
+      "level": 100,
+      "enemyCount": 13,
+      "energy": 8,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2942,
+        "gems": 0,
+        "heroXP": 458648,
+        "lordXP": 422,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1471,
+        "gems": 0,
+        "heroXP": 458648,
+        "lordXP": 422,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-15",
+      "name": "北境蓝堡",
+      "level": 115,
+      "enemyCount": 16,
+      "energy": 10,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 4920,
+        "gems": 8,
+        "heroXP": 631729,
+        "lordXP": 633,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2460,
+        "gems": 0,
+        "heroXP": 631729,
+        "lordXP": 633,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-16",
+      "name": "金原前哨",
+      "level": 130,
+      "enemyCount": 15,
+      "energy": 8,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 3632,
+        "gems": 0,
+        "heroXP": 870125,
+        "lordXP": 633,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1816,
+        "gems": 0,
+        "heroXP": 870125,
+        "lordXP": 633,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-17",
+      "name": "东岭蓝堡",
+      "level": 145,
+      "enemyCount": 18,
+      "energy": 10,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 6000,
+        "gems": 8,
+        "heroXP": 1198487,
+        "lordXP": 933,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 3000,
+        "gems": 0,
+        "heroXP": 1198487,
+        "lordXP": 933,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-18",
+      "name": "瀑布渡口",
+      "level": 160,
+      "enemyCount": 17,
+      "energy": 8,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 4382,
+        "gems": 0,
+        "heroXP": 1477998,
+        "lordXP": 933,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2191,
+        "gems": 0,
+        "heroXP": 1477998,
+        "lordXP": 933,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-19",
+      "name": "临海蓝堡",
+      "level": 175,
+      "enemyCount": 18,
+      "energy": 12,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 7166,
+        "gems": 9,
+        "heroXP": 1980263,
+        "lordXP": 933,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 3583,
+        "gems": 0,
+        "heroXP": 1980263,
+        "lordXP": 933,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-20",
+      "name": "麦田守卫",
+      "level": 190,
+      "enemyCount": 21,
+      "energy": 10,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 5186,
+        "gems": 0,
+        "heroXP": 3375629,
+        "lordXP": 1336,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 2593,
+        "gems": 0,
+        "heroXP": 3375629,
+        "lordXP": 1336,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-21",
+      "name": "赤岩蓝堡",
+      "level": 205,
+      "enemyCount": 22,
+      "energy": 12,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 8414,
+        "gems": 10,
+        "heroXP": 4592697,
+        "lordXP": 1336,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 4207,
+        "gems": 0,
+        "heroXP": 4592697,
+        "lordXP": 1336,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-22",
+      "name": "峡谷营地",
+      "level": 220,
+      "enemyCount": 21,
+      "energy": 10,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 6046,
+        "gems": 0,
+        "heroXP": 6458264,
+        "lordXP": 1336,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 3023,
+        "gems": 0,
+        "heroXP": 6458264,
+        "lordXP": 1336,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-23",
+      "name": "荒原追击",
+      "level": 235,
+      "enemyCount": 24,
+      "energy": 10,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 6496,
+        "gems": 0,
+        "heroXP": 9081630,
+        "lordXP": 1852,
+        "xpBooks": 0,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 3248,
+        "gems": 0,
+        "heroXP": 9081630,
+        "lordXP": 1852,
+        "xpBooks": 0,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "main-24",
+      "name": "王庭蓝堡",
+      "level": 260,
+      "enemyCount": 24,
+      "energy": 12,
+      "boss": true,
+      "first": {
+        "tickets": 1,
+        "silverTokens": 4,
+        "goldTokens": 3,
+        "gold": 10436,
+        "gems": 11,
+        "heroXP": 9815445,
+        "lordXP": 2490,
+        "xpBooks": 1,
+        "skillBooks": 1,
+        "soldierTokens": 3,
+        "moraleBooks": 1,
+        "relicMarks": 2,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 1,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 5218,
+        "gems": 0,
+        "heroXP": 9815445,
+        "lordXP": 2490,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "bandits",
+      "name": "土匪小分队",
+      "level": 20,
+      "enemyCount": 4,
+      "energy": 6,
+      "boss": false,
+      "unlock": 3,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 480,
+        "gems": 0,
+        "heroXP": 37269,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 480,
+        "gems": 0,
+        "heroXP": 37269,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "fortune",
+      "name": "奇怪的占卜师",
+      "level": 35,
+      "enemyCount": 5,
+      "energy": 12,
+      "boss": false,
+      "unlock": 6,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 16412,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 1
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 16412,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 1
+      }
+    },
+    {
+      "id": "revenge",
+      "name": "复仇的少年",
+      "level": 50,
+      "enemyCount": 6,
+      "energy": 12,
+      "boss": false,
+      "unlock": 9,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 74538,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 74538,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "priest",
+      "name": "横死的牧师",
+      "level": 60,
+      "enemyCount": 7,
+      "energy": 12,
+      "boss": false,
+      "unlock": 12,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 16412,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 1,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 240,
+        "gems": 0,
+        "heroXP": 16412,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 1,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "scrolls",
+      "name": "遗失的卷轴",
+      "level": 30,
+      "enemyCount": 4,
+      "energy": 8,
+      "boss": false,
+      "unlock": 4,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 180,
+        "gems": 0,
+        "heroXP": 24000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 2,
+        "soldierTokens": 1,
+        "moraleBooks": 2,
+        "relicMarks": 0,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 180,
+        "gems": 0,
+        "heroXP": 24000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 2,
+        "soldierTokens": 1,
+        "moraleBooks": 2,
+        "relicMarks": 0,
+        "redSkillBooks": 1,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "tokens",
+      "name": "士兵的试炼",
+      "level": 40,
+      "enemyCount": 5,
+      "energy": 8,
+      "boss": false,
+      "unlock": 7,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 220,
+        "gems": 0,
+        "heroXP": 30000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 12,
+        "moraleBooks": 0,
+        "relicMarks": 3,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 220,
+        "gems": 0,
+        "heroXP": 30000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 12,
+        "moraleBooks": 0,
+        "relicMarks": 3,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "voyage-1",
+      "name": "雾湾登陆",
+      "level": 9,
+      "enemyCount": 3,
+      "energy": 6,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 320,
+        "gems": 0,
+        "heroXP": 18000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 320,
+        "gems": 0,
+        "heroXP": 18000,
+        "lordXP": 40,
+        "xpBooks": 1,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "voyage-2",
+      "name": "鸦松瞭望塔",
+      "level": 34,
+      "enemyCount": 5,
+      "energy": 8,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 750,
+        "gems": 0,
+        "heroXP": 125000,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 750,
+        "gems": 0,
+        "heroXP": 125000,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    },
+    {
+      "id": "voyage-3",
+      "name": "落日要塞",
+      "level": 78,
+      "enemyCount": 7,
+      "energy": 10,
+      "boss": false,
+      "first": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1600,
+        "gems": 0,
+        "heroXP": 630000,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      },
+      "repeat": {
+        "tickets": 0,
+        "silverTokens": 0,
+        "goldTokens": 0,
+        "gold": 1600,
+        "gems": 0,
+        "heroXP": 630000,
+        "lordXP": 40,
+        "xpBooks": 3,
+        "skillBooks": 0,
+        "soldierTokens": 1,
+        "moraleBooks": 0,
+        "relicMarks": 0,
+        "redSkillBooks": 0,
+        "yellowSkillBooks": 0,
+        "chests": 0,
+        "equipment": 0
+      }
+    }
+  ],
+  "training": [
+    {
+      "soldierLevel": 1,
+      "totalGold": 0
+    },
+    {
+      "soldierLevel": 2,
+      "totalGold": 4
+    },
+    {
+      "soldierLevel": 3,
+      "totalGold": 9
+    },
+    {
+      "soldierLevel": 4,
+      "totalGold": 15
+    },
+    {
+      "soldierLevel": 5,
+      "totalGold": 22
+    },
+    {
+      "soldierLevel": 6,
+      "totalGold": 29
+    },
+    {
+      "soldierLevel": 7,
+      "totalGold": 37
+    },
+    {
+      "soldierLevel": 8,
+      "totalGold": 46
+    },
+    {
+      "soldierLevel": 9,
+      "totalGold": 56
+    },
+    {
+      "soldierLevel": 10,
+      "totalGold": 67
+    },
+    {
+      "soldierLevel": 11,
+      "totalGold": 78
+    },
+    {
+      "soldierLevel": 12,
+      "totalGold": 90
+    },
+    {
+      "soldierLevel": 13,
+      "totalGold": 103
+    },
+    {
+      "soldierLevel": 14,
+      "totalGold": 117
+    },
+    {
+      "soldierLevel": 15,
+      "totalGold": 132
+    },
+    {
+      "soldierLevel": 16,
+      "totalGold": 147
+    },
+    {
+      "soldierLevel": 17,
+      "totalGold": 163
+    },
+    {
+      "soldierLevel": 18,
+      "totalGold": 180
+    },
+    {
+      "soldierLevel": 19,
+      "totalGold": 198
+    },
+    {
+      "soldierLevel": 20,
+      "totalGold": 217
+    },
+    {
+      "soldierLevel": 21,
+      "totalGold": 236
+    },
+    {
+      "soldierLevel": 22,
+      "totalGold": 256
+    },
+    {
+      "soldierLevel": 23,
+      "totalGold": 277
+    },
+    {
+      "soldierLevel": 24,
+      "totalGold": 299
+    },
+    {
+      "soldierLevel": 25,
+      "totalGold": 322
+    },
+    {
+      "soldierLevel": 26,
+      "totalGold": 345
+    },
+    {
+      "soldierLevel": 27,
+      "totalGold": 369
+    },
+    {
+      "soldierLevel": 28,
+      "totalGold": 394
+    },
+    {
+      "soldierLevel": 29,
+      "totalGold": 420
+    },
+    {
+      "soldierLevel": 30,
+      "totalGold": 447
+    },
+    {
+      "soldierLevel": 31,
+      "totalGold": 474
+    },
+    {
+      "soldierLevel": 32,
+      "totalGold": 502
+    },
+    {
+      "soldierLevel": 33,
+      "totalGold": 531
+    },
+    {
+      "soldierLevel": 34,
+      "totalGold": 561
+    },
+    {
+      "soldierLevel": 35,
+      "totalGold": 592
+    },
+    {
+      "soldierLevel": 36,
+      "totalGold": 623
+    },
+    {
+      "soldierLevel": 37,
+      "totalGold": 655
+    },
+    {
+      "soldierLevel": 38,
+      "totalGold": 688
+    },
+    {
+      "soldierLevel": 39,
+      "totalGold": 722
+    },
+    {
+      "soldierLevel": 40,
+      "totalGold": 757
+    },
+    {
+      "soldierLevel": 41,
+      "totalGold": 792
+    },
+    {
+      "soldierLevel": 42,
+      "totalGold": 828
+    },
+    {
+      "soldierLevel": 43,
+      "totalGold": 865
+    },
+    {
+      "soldierLevel": 44,
+      "totalGold": 903
+    },
+    {
+      "soldierLevel": 45,
+      "totalGold": 942
+    },
+    {
+      "soldierLevel": 46,
+      "totalGold": 981
+    },
+    {
+      "soldierLevel": 47,
+      "totalGold": 1021
+    },
+    {
+      "soldierLevel": 48,
+      "totalGold": 1062
+    },
+    {
+      "soldierLevel": 49,
+      "totalGold": 1104
+    },
+    {
+      "soldierLevel": 50,
+      "totalGold": 1147
+    },
+    {
+      "soldierLevel": 51,
+      "totalGold": 1190
+    },
+    {
+      "soldierLevel": 52,
+      "totalGold": 1234
+    },
+    {
+      "soldierLevel": 53,
+      "totalGold": 1279
+    },
+    {
+      "soldierLevel": 54,
+      "totalGold": 1325
+    },
+    {
+      "soldierLevel": 55,
+      "totalGold": 1372
+    },
+    {
+      "soldierLevel": 56,
+      "totalGold": 1419
+    },
+    {
+      "soldierLevel": 57,
+      "totalGold": 1467
+    },
+    {
+      "soldierLevel": 58,
+      "totalGold": 1516
+    },
+    {
+      "soldierLevel": 59,
+      "totalGold": 1566
+    },
+    {
+      "soldierLevel": 60,
+      "totalGold": 1617
+    },
+    {
+      "soldierLevel": 61,
+      "totalGold": 1668
+    },
+    {
+      "soldierLevel": 62,
+      "totalGold": 1720
+    },
+    {
+      "soldierLevel": 63,
+      "totalGold": 1773
+    },
+    {
+      "soldierLevel": 64,
+      "totalGold": 1827
+    },
+    {
+      "soldierLevel": 65,
+      "totalGold": 1882
+    },
+    {
+      "soldierLevel": 66,
+      "totalGold": 1937
+    },
+    {
+      "soldierLevel": 67,
+      "totalGold": 1993
+    },
+    {
+      "soldierLevel": 68,
+      "totalGold": 2050
+    },
+    {
+      "soldierLevel": 69,
+      "totalGold": 2108
+    },
+    {
+      "soldierLevel": 70,
+      "totalGold": 2167
+    },
+    {
+      "soldierLevel": 71,
+      "totalGold": 2226
+    },
+    {
+      "soldierLevel": 72,
+      "totalGold": 2286
+    },
+    {
+      "soldierLevel": 73,
+      "totalGold": 2347
+    },
+    {
+      "soldierLevel": 74,
+      "totalGold": 2409
+    },
+    {
+      "soldierLevel": 75,
+      "totalGold": 2472
+    },
+    {
+      "soldierLevel": 76,
+      "totalGold": 2535
+    },
+    {
+      "soldierLevel": 77,
+      "totalGold": 2599
+    },
+    {
+      "soldierLevel": 78,
+      "totalGold": 2664
+    },
+    {
+      "soldierLevel": 79,
+      "totalGold": 2730
+    },
+    {
+      "soldierLevel": 80,
+      "totalGold": 2797
+    },
+    {
+      "soldierLevel": 81,
+      "totalGold": 2864
+    },
+    {
+      "soldierLevel": 82,
+      "totalGold": 2932
+    },
+    {
+      "soldierLevel": 83,
+      "totalGold": 3001
+    },
+    {
+      "soldierLevel": 84,
+      "totalGold": 3071
+    },
+    {
+      "soldierLevel": 85,
+      "totalGold": 3142
+    },
+    {
+      "soldierLevel": 86,
+      "totalGold": 3213
+    },
+    {
+      "soldierLevel": 87,
+      "totalGold": 3285
+    },
+    {
+      "soldierLevel": 88,
+      "totalGold": 3358
+    },
+    {
+      "soldierLevel": 89,
+      "totalGold": 3432
+    },
+    {
+      "soldierLevel": 90,
+      "totalGold": 3507
+    },
+    {
+      "soldierLevel": 91,
+      "totalGold": 3582
+    },
+    {
+      "soldierLevel": 92,
+      "totalGold": 3658
+    },
+    {
+      "soldierLevel": 93,
+      "totalGold": 3735
+    },
+    {
+      "soldierLevel": 94,
+      "totalGold": 3813
+    },
+    {
+      "soldierLevel": 95,
+      "totalGold": 3892
+    },
+    {
+      "soldierLevel": 96,
+      "totalGold": 3971
+    },
+    {
+      "soldierLevel": 97,
+      "totalGold": 4051
+    },
+    {
+      "soldierLevel": 98,
+      "totalGold": 4132
+    },
+    {
+      "soldierLevel": 99,
+      "totalGold": 4214
+    },
+    {
+      "soldierLevel": 100,
+      "totalGold": 4297
+    },
+    {
+      "soldierLevel": 101,
+      "totalGold": 4380
+    },
+    {
+      "soldierLevel": 102,
+      "totalGold": 4464
+    },
+    {
+      "soldierLevel": 103,
+      "totalGold": 4549
+    },
+    {
+      "soldierLevel": 104,
+      "totalGold": 4635
+    },
+    {
+      "soldierLevel": 105,
+      "totalGold": 4722
+    },
+    {
+      "soldierLevel": 106,
+      "totalGold": 4809
+    },
+    {
+      "soldierLevel": 107,
+      "totalGold": 4897
+    },
+    {
+      "soldierLevel": 108,
+      "totalGold": 4986
+    },
+    {
+      "soldierLevel": 109,
+      "totalGold": 5076
+    },
+    {
+      "soldierLevel": 110,
+      "totalGold": 5167
+    },
+    {
+      "soldierLevel": 111,
+      "totalGold": 5258
+    },
+    {
+      "soldierLevel": 112,
+      "totalGold": 5350
+    },
+    {
+      "soldierLevel": 113,
+      "totalGold": 5443
+    },
+    {
+      "soldierLevel": 114,
+      "totalGold": 5537
+    },
+    {
+      "soldierLevel": 115,
+      "totalGold": 5632
+    },
+    {
+      "soldierLevel": 116,
+      "totalGold": 5727
+    },
+    {
+      "soldierLevel": 117,
+      "totalGold": 5823
+    },
+    {
+      "soldierLevel": 118,
+      "totalGold": 5920
+    },
+    {
+      "soldierLevel": 119,
+      "totalGold": 6018
+    },
+    {
+      "soldierLevel": 120,
+      "totalGold": 6117
+    },
+    {
+      "soldierLevel": 121,
+      "totalGold": 6216
+    },
+    {
+      "soldierLevel": 122,
+      "totalGold": 6316
+    },
+    {
+      "soldierLevel": 123,
+      "totalGold": 6417
+    },
+    {
+      "soldierLevel": 124,
+      "totalGold": 6519
+    },
+    {
+      "soldierLevel": 125,
+      "totalGold": 6622
+    },
+    {
+      "soldierLevel": 126,
+      "totalGold": 6725
+    },
+    {
+      "soldierLevel": 127,
+      "totalGold": 6829
+    },
+    {
+      "soldierLevel": 128,
+      "totalGold": 6934
+    },
+    {
+      "soldierLevel": 129,
+      "totalGold": 7040
+    },
+    {
+      "soldierLevel": 130,
+      "totalGold": 7147
+    },
+    {
+      "soldierLevel": 131,
+      "totalGold": 7254
+    },
+    {
+      "soldierLevel": 132,
+      "totalGold": 7362
+    },
+    {
+      "soldierLevel": 133,
+      "totalGold": 7471
+    },
+    {
+      "soldierLevel": 134,
+      "totalGold": 7581
+    },
+    {
+      "soldierLevel": 135,
+      "totalGold": 7692
+    },
+    {
+      "soldierLevel": 136,
+      "totalGold": 7803
+    },
+    {
+      "soldierLevel": 137,
+      "totalGold": 7915
+    },
+    {
+      "soldierLevel": 138,
+      "totalGold": 8028
+    },
+    {
+      "soldierLevel": 139,
+      "totalGold": 8142
+    },
+    {
+      "soldierLevel": 140,
+      "totalGold": 8257
+    },
+    {
+      "soldierLevel": 141,
+      "totalGold": 8372
+    },
+    {
+      "soldierLevel": 142,
+      "totalGold": 8488
+    },
+    {
+      "soldierLevel": 143,
+      "totalGold": 8605
+    },
+    {
+      "soldierLevel": 144,
+      "totalGold": 8723
+    },
+    {
+      "soldierLevel": 145,
+      "totalGold": 8842
+    },
+    {
+      "soldierLevel": 146,
+      "totalGold": 8961
+    },
+    {
+      "soldierLevel": 147,
+      "totalGold": 9081
+    },
+    {
+      "soldierLevel": 148,
+      "totalGold": 9202
+    },
+    {
+      "soldierLevel": 149,
+      "totalGold": 9324
+    },
+    {
+      "soldierLevel": 150,
+      "totalGold": 9447
+    },
+    {
+      "soldierLevel": 151,
+      "totalGold": 9570
+    },
+    {
+      "soldierLevel": 152,
+      "totalGold": 9694
+    },
+    {
+      "soldierLevel": 153,
+      "totalGold": 9819
+    },
+    {
+      "soldierLevel": 154,
+      "totalGold": 9945
+    },
+    {
+      "soldierLevel": 155,
+      "totalGold": 10072
+    },
+    {
+      "soldierLevel": 156,
+      "totalGold": 10199
+    },
+    {
+      "soldierLevel": 157,
+      "totalGold": 10327
+    },
+    {
+      "soldierLevel": 158,
+      "totalGold": 10456
+    },
+    {
+      "soldierLevel": 159,
+      "totalGold": 10586
+    },
+    {
+      "soldierLevel": 160,
+      "totalGold": 10717
+    },
+    {
+      "soldierLevel": 161,
+      "totalGold": 10848
+    },
+    {
+      "soldierLevel": 162,
+      "totalGold": 10980
+    },
+    {
+      "soldierLevel": 163,
+      "totalGold": 11113
+    },
+    {
+      "soldierLevel": 164,
+      "totalGold": 11247
+    },
+    {
+      "soldierLevel": 165,
+      "totalGold": 11382
+    },
+    {
+      "soldierLevel": 166,
+      "totalGold": 11517
+    },
+    {
+      "soldierLevel": 167,
+      "totalGold": 11653
+    },
+    {
+      "soldierLevel": 168,
+      "totalGold": 11790
+    },
+    {
+      "soldierLevel": 169,
+      "totalGold": 11928
+    },
+    {
+      "soldierLevel": 170,
+      "totalGold": 12067
+    },
+    {
+      "soldierLevel": 171,
+      "totalGold": 12206
+    },
+    {
+      "soldierLevel": 172,
+      "totalGold": 12346
+    },
+    {
+      "soldierLevel": 173,
+      "totalGold": 12487
+    },
+    {
+      "soldierLevel": 174,
+      "totalGold": 12629
+    },
+    {
+      "soldierLevel": 175,
+      "totalGold": 12772
+    },
+    {
+      "soldierLevel": 176,
+      "totalGold": 12915
+    },
+    {
+      "soldierLevel": 177,
+      "totalGold": 13059
+    },
+    {
+      "soldierLevel": 178,
+      "totalGold": 13204
+    },
+    {
+      "soldierLevel": 179,
+      "totalGold": 13350
+    },
+    {
+      "soldierLevel": 180,
+      "totalGold": 13497
+    },
+    {
+      "soldierLevel": 181,
+      "totalGold": 13644
+    },
+    {
+      "soldierLevel": 182,
+      "totalGold": 13792
+    },
+    {
+      "soldierLevel": 183,
+      "totalGold": 13941
+    },
+    {
+      "soldierLevel": 184,
+      "totalGold": 14091
+    },
+    {
+      "soldierLevel": 185,
+      "totalGold": 14242
+    },
+    {
+      "soldierLevel": 186,
+      "totalGold": 14393
+    },
+    {
+      "soldierLevel": 187,
+      "totalGold": 14545
+    },
+    {
+      "soldierLevel": 188,
+      "totalGold": 14698
+    },
+    {
+      "soldierLevel": 189,
+      "totalGold": 14852
+    },
+    {
+      "soldierLevel": 190,
+      "totalGold": 15007
+    },
+    {
+      "soldierLevel": 191,
+      "totalGold": 15162
+    },
+    {
+      "soldierLevel": 192,
+      "totalGold": 15318
+    },
+    {
+      "soldierLevel": 193,
+      "totalGold": 15475
+    },
+    {
+      "soldierLevel": 194,
+      "totalGold": 15633
+    },
+    {
+      "soldierLevel": 195,
+      "totalGold": 15792
+    },
+    {
+      "soldierLevel": 196,
+      "totalGold": 15951
+    },
+    {
+      "soldierLevel": 197,
+      "totalGold": 16111
+    },
+    {
+      "soldierLevel": 198,
+      "totalGold": 16272
+    },
+    {
+      "soldierLevel": 199,
+      "totalGold": 16434
+    },
+    {
+      "soldierLevel": 200,
+      "totalGold": 16597
+    },
+    {
+      "soldierLevel": 201,
+      "totalGold": 16760
+    },
+    {
+      "soldierLevel": 202,
+      "totalGold": 16924
+    },
+    {
+      "soldierLevel": 203,
+      "totalGold": 17089
+    },
+    {
+      "soldierLevel": 204,
+      "totalGold": 17255
+    },
+    {
+      "soldierLevel": 205,
+      "totalGold": 17422
+    },
+    {
+      "soldierLevel": 206,
+      "totalGold": 17589
+    },
+    {
+      "soldierLevel": 207,
+      "totalGold": 17757
+    },
+    {
+      "soldierLevel": 208,
+      "totalGold": 17926
+    },
+    {
+      "soldierLevel": 209,
+      "totalGold": 18096
+    },
+    {
+      "soldierLevel": 210,
+      "totalGold": 18267
+    },
+    {
+      "soldierLevel": 211,
+      "totalGold": 18438
+    },
+    {
+      "soldierLevel": 212,
+      "totalGold": 18610
+    },
+    {
+      "soldierLevel": 213,
+      "totalGold": 18783
+    },
+    {
+      "soldierLevel": 214,
+      "totalGold": 18957
+    },
+    {
+      "soldierLevel": 215,
+      "totalGold": 19132
+    },
+    {
+      "soldierLevel": 216,
+      "totalGold": 19307
+    },
+    {
+      "soldierLevel": 217,
+      "totalGold": 19483
+    },
+    {
+      "soldierLevel": 218,
+      "totalGold": 19660
+    },
+    {
+      "soldierLevel": 219,
+      "totalGold": 19838
+    },
+    {
+      "soldierLevel": 220,
+      "totalGold": 20017
+    },
+    {
+      "soldierLevel": 221,
+      "totalGold": 20196
+    },
+    {
+      "soldierLevel": 222,
+      "totalGold": 20376
+    },
+    {
+      "soldierLevel": 223,
+      "totalGold": 20557
+    },
+    {
+      "soldierLevel": 224,
+      "totalGold": 20739
+    },
+    {
+      "soldierLevel": 225,
+      "totalGold": 20922
+    },
+    {
+      "soldierLevel": 226,
+      "totalGold": 21105
+    },
+    {
+      "soldierLevel": 227,
+      "totalGold": 21289
+    },
+    {
+      "soldierLevel": 228,
+      "totalGold": 21474
+    },
+    {
+      "soldierLevel": 229,
+      "totalGold": 21660
+    },
+    {
+      "soldierLevel": 230,
+      "totalGold": 21847
+    },
+    {
+      "soldierLevel": 231,
+      "totalGold": 22034
+    },
+    {
+      "soldierLevel": 232,
+      "totalGold": 22222
+    },
+    {
+      "soldierLevel": 233,
+      "totalGold": 22411
+    },
+    {
+      "soldierLevel": 234,
+      "totalGold": 22601
+    },
+    {
+      "soldierLevel": 235,
+      "totalGold": 22792
+    },
+    {
+      "soldierLevel": 236,
+      "totalGold": 22983
+    },
+    {
+      "soldierLevel": 237,
+      "totalGold": 23175
+    },
+    {
+      "soldierLevel": 238,
+      "totalGold": 23368
+    },
+    {
+      "soldierLevel": 239,
+      "totalGold": 23562
+    },
+    {
+      "soldierLevel": 240,
+      "totalGold": 23757
+    },
+    {
+      "soldierLevel": 241,
+      "totalGold": 23952
+    },
+    {
+      "soldierLevel": 242,
+      "totalGold": 24148
+    },
+    {
+      "soldierLevel": 243,
+      "totalGold": 24345
+    },
+    {
+      "soldierLevel": 244,
+      "totalGold": 24543
+    },
+    {
+      "soldierLevel": 245,
+      "totalGold": 24742
+    },
+    {
+      "soldierLevel": 246,
+      "totalGold": 24941
+    },
+    {
+      "soldierLevel": 247,
+      "totalGold": 25141
+    },
+    {
+      "soldierLevel": 248,
+      "totalGold": 25342
+    },
+    {
+      "soldierLevel": 249,
+      "totalGold": 25544
+    },
+    {
+      "soldierLevel": 250,
+      "totalGold": 25747
+    },
+    {
+      "soldierLevel": 251,
+      "totalGold": 25950
+    },
+    {
+      "soldierLevel": 252,
+      "totalGold": 26154
+    },
+    {
+      "soldierLevel": 253,
+      "totalGold": 26359
+    },
+    {
+      "soldierLevel": 254,
+      "totalGold": 26565
+    },
+    {
+      "soldierLevel": 255,
+      "totalGold": 26772
+    },
+    {
+      "soldierLevel": 256,
+      "totalGold": 26979
+    },
+    {
+      "soldierLevel": 257,
+      "totalGold": 27187
+    },
+    {
+      "soldierLevel": 258,
+      "totalGold": 27396
+    },
+    {
+      "soldierLevel": 259,
+      "totalGold": 27606
+    },
+    {
+      "soldierLevel": 260,
+      "totalGold": 27817
+    },
+    {
+      "soldierLevel": 261,
+      "totalGold": 28028
+    },
+    {
+      "soldierLevel": 262,
+      "totalGold": 28240
+    },
+    {
+      "soldierLevel": 263,
+      "totalGold": 28453
+    },
+    {
+      "soldierLevel": 264,
+      "totalGold": 28667
+    },
+    {
+      "soldierLevel": 265,
+      "totalGold": 28882
+    },
+    {
+      "soldierLevel": 266,
+      "totalGold": 29097
+    },
+    {
+      "soldierLevel": 267,
+      "totalGold": 29313
+    },
+    {
+      "soldierLevel": 268,
+      "totalGold": 29530
+    },
+    {
+      "soldierLevel": 269,
+      "totalGold": 29748
+    },
+    {
+      "soldierLevel": 270,
+      "totalGold": 29967
+    },
+    {
+      "soldierLevel": 271,
+      "totalGold": 30186
+    },
+    {
+      "soldierLevel": 272,
+      "totalGold": 30406
+    },
+    {
+      "soldierLevel": 273,
+      "totalGold": 30627
+    },
+    {
+      "soldierLevel": 274,
+      "totalGold": 30849
+    },
+    {
+      "soldierLevel": 275,
+      "totalGold": 31072
+    },
+    {
+      "soldierLevel": 276,
+      "totalGold": 31295
+    },
+    {
+      "soldierLevel": 277,
+      "totalGold": 31519
+    },
+    {
+      "soldierLevel": 278,
+      "totalGold": 31744
+    },
+    {
+      "soldierLevel": 279,
+      "totalGold": 31970
+    },
+    {
+      "soldierLevel": 280,
+      "totalGold": 32197
+    },
+    {
+      "soldierLevel": 281,
+      "totalGold": 32424
+    },
+    {
+      "soldierLevel": 282,
+      "totalGold": 32652
+    },
+    {
+      "soldierLevel": 283,
+      "totalGold": 32881
+    },
+    {
+      "soldierLevel": 284,
+      "totalGold": 33111
+    },
+    {
+      "soldierLevel": 285,
+      "totalGold": 33342
+    },
+    {
+      "soldierLevel": 286,
+      "totalGold": 33573
+    },
+    {
+      "soldierLevel": 287,
+      "totalGold": 33805
+    },
+    {
+      "soldierLevel": 288,
+      "totalGold": 34038
+    },
+    {
+      "soldierLevel": 289,
+      "totalGold": 34272
+    },
+    {
+      "soldierLevel": 290,
+      "totalGold": 34507
+    },
+    {
+      "soldierLevel": 291,
+      "totalGold": 34742
+    },
+    {
+      "soldierLevel": 292,
+      "totalGold": 34978
+    },
+    {
+      "soldierLevel": 293,
+      "totalGold": 35215
+    },
+    {
+      "soldierLevel": 294,
+      "totalGold": 35453
+    },
+    {
+      "soldierLevel": 295,
+      "totalGold": 35692
+    },
+    {
+      "soldierLevel": 296,
+      "totalGold": 35931
+    },
+    {
+      "soldierLevel": 297,
+      "totalGold": 36171
+    },
+    {
+      "soldierLevel": 298,
+      "totalGold": 36412
+    },
+    {
+      "soldierLevel": 299,
+      "totalGold": 36654
+    },
+    {
+      "soldierLevel": 300,
+      "totalGold": 36897
+    },
+    {
+      "soldierLevel": 301,
+      "totalGold": 37140
+    },
+    {
+      "soldierLevel": 302,
+      "totalGold": 37384
+    },
+    {
+      "soldierLevel": 303,
+      "totalGold": 37629
+    },
+    {
+      "soldierLevel": 304,
+      "totalGold": 37875
+    },
+    {
+      "soldierLevel": 305,
+      "totalGold": 38122
+    },
+    {
+      "soldierLevel": 306,
+      "totalGold": 38369
+    },
+    {
+      "soldierLevel": 307,
+      "totalGold": 38617
+    },
+    {
+      "soldierLevel": 308,
+      "totalGold": 38866
+    },
+    {
+      "soldierLevel": 309,
+      "totalGold": 39116
+    },
+    {
+      "soldierLevel": 310,
+      "totalGold": 39367
+    },
+    {
+      "soldierLevel": 311,
+      "totalGold": 39618
+    },
+    {
+      "soldierLevel": 312,
+      "totalGold": 39870
+    },
+    {
+      "soldierLevel": 313,
+      "totalGold": 40123
+    },
+    {
+      "soldierLevel": 314,
+      "totalGold": 40377
+    },
+    {
+      "soldierLevel": 315,
+      "totalGold": 40632
+    },
+    {
+      "soldierLevel": 316,
+      "totalGold": 40887
+    },
+    {
+      "soldierLevel": 317,
+      "totalGold": 41143
+    },
+    {
+      "soldierLevel": 318,
+      "totalGold": 41400
+    },
+    {
+      "soldierLevel": 319,
+      "totalGold": 41658
+    },
+    {
+      "soldierLevel": 320,
+      "totalGold": 41917
+    },
+    {
+      "soldierLevel": 321,
+      "totalGold": 42176
+    },
+    {
+      "soldierLevel": 322,
+      "totalGold": 42436
+    },
+    {
+      "soldierLevel": 323,
+      "totalGold": 42697
+    },
+    {
+      "soldierLevel": 324,
+      "totalGold": 42959
+    },
+    {
+      "soldierLevel": 325,
+      "totalGold": 43222
+    },
+    {
+      "soldierLevel": 326,
+      "totalGold": 43485
+    },
+    {
+      "soldierLevel": 327,
+      "totalGold": 43749
+    },
+    {
+      "soldierLevel": 328,
+      "totalGold": 44014
+    },
+    {
+      "soldierLevel": 329,
+      "totalGold": 44280
+    },
+    {
+      "soldierLevel": 330,
+      "totalGold": 44547
+    },
+    {
+      "soldierLevel": 331,
+      "totalGold": 44814
+    },
+    {
+      "soldierLevel": 332,
+      "totalGold": 45082
+    },
+    {
+      "soldierLevel": 333,
+      "totalGold": 45351
+    },
+    {
+      "soldierLevel": 334,
+      "totalGold": 45621
+    },
+    {
+      "soldierLevel": 335,
+      "totalGold": 45892
+    },
+    {
+      "soldierLevel": 336,
+      "totalGold": 46163
+    },
+    {
+      "soldierLevel": 337,
+      "totalGold": 46435
+    },
+    {
+      "soldierLevel": 338,
+      "totalGold": 46708
+    },
+    {
+      "soldierLevel": 339,
+      "totalGold": 46982
+    },
+    {
+      "soldierLevel": 340,
+      "totalGold": 47257
+    },
+    {
+      "soldierLevel": 341,
+      "totalGold": 47532
+    },
+    {
+      "soldierLevel": 342,
+      "totalGold": 47808
+    },
+    {
+      "soldierLevel": 343,
+      "totalGold": 48085
+    },
+    {
+      "soldierLevel": 344,
+      "totalGold": 48363
+    },
+    {
+      "soldierLevel": 345,
+      "totalGold": 48642
+    },
+    {
+      "soldierLevel": 346,
+      "totalGold": 48921
+    },
+    {
+      "soldierLevel": 347,
+      "totalGold": 49201
+    },
+    {
+      "soldierLevel": 348,
+      "totalGold": 49482
+    },
+    {
+      "soldierLevel": 349,
+      "totalGold": 49764
+    },
+    {
+      "soldierLevel": 350,
+      "totalGold": 50047
+    },
+    {
+      "soldierLevel": 351,
+      "totalGold": 50330
+    },
+    {
+      "soldierLevel": 352,
+      "totalGold": 50614
+    },
+    {
+      "soldierLevel": 353,
+      "totalGold": 50899
+    },
+    {
+      "soldierLevel": 354,
+      "totalGold": 51185
+    },
+    {
+      "soldierLevel": 355,
+      "totalGold": 51472
+    },
+    {
+      "soldierLevel": 356,
+      "totalGold": 51759
+    },
+    {
+      "soldierLevel": 357,
+      "totalGold": 52047
+    },
+    {
+      "soldierLevel": 358,
+      "totalGold": 52336
+    },
+    {
+      "soldierLevel": 359,
+      "totalGold": 52626
+    },
+    {
+      "soldierLevel": 360,
+      "totalGold": 52917
+    },
+    {
+      "soldierLevel": 361,
+      "totalGold": 53208
+    },
+    {
+      "soldierLevel": 362,
+      "totalGold": 53500
+    },
+    {
+      "soldierLevel": 363,
+      "totalGold": 53793
+    },
+    {
+      "soldierLevel": 364,
+      "totalGold": 54087
+    },
+    {
+      "soldierLevel": 365,
+      "totalGold": 54382
+    },
+    {
+      "soldierLevel": 366,
+      "totalGold": 54677
+    },
+    {
+      "soldierLevel": 367,
+      "totalGold": 54973
+    },
+    {
+      "soldierLevel": 368,
+      "totalGold": 55270
+    },
+    {
+      "soldierLevel": 369,
+      "totalGold": 55568
+    },
+    {
+      "soldierLevel": 370,
+      "totalGold": 55867
+    },
+    {
+      "soldierLevel": 371,
+      "totalGold": 56166
+    },
+    {
+      "soldierLevel": 372,
+      "totalGold": 56466
+    },
+    {
+      "soldierLevel": 373,
+      "totalGold": 56767
+    },
+    {
+      "soldierLevel": 374,
+      "totalGold": 57069
+    },
+    {
+      "soldierLevel": 375,
+      "totalGold": 57372
+    },
+    {
+      "soldierLevel": 376,
+      "totalGold": 57675
+    },
+    {
+      "soldierLevel": 377,
+      "totalGold": 57979
+    },
+    {
+      "soldierLevel": 378,
+      "totalGold": 58284
+    },
+    {
+      "soldierLevel": 379,
+      "totalGold": 58590
+    },
+    {
+      "soldierLevel": 380,
+      "totalGold": 58897
+    },
+    {
+      "soldierLevel": 381,
+      "totalGold": 59204
+    },
+    {
+      "soldierLevel": 382,
+      "totalGold": 59512
+    },
+    {
+      "soldierLevel": 383,
+      "totalGold": 59821
+    },
+    {
+      "soldierLevel": 384,
+      "totalGold": 60131
+    },
+    {
+      "soldierLevel": 385,
+      "totalGold": 60442
+    },
+    {
+      "soldierLevel": 386,
+      "totalGold": 60753
+    },
+    {
+      "soldierLevel": 387,
+      "totalGold": 61065
+    },
+    {
+      "soldierLevel": 388,
+      "totalGold": 61378
+    },
+    {
+      "soldierLevel": 389,
+      "totalGold": 61692
+    },
+    {
+      "soldierLevel": 390,
+      "totalGold": 62007
+    },
+    {
+      "soldierLevel": 391,
+      "totalGold": 62322
+    },
+    {
+      "soldierLevel": 392,
+      "totalGold": 62638
+    },
+    {
+      "soldierLevel": 393,
+      "totalGold": 62955
+    },
+    {
+      "soldierLevel": 394,
+      "totalGold": 63273
+    },
+    {
+      "soldierLevel": 395,
+      "totalGold": 63592
+    },
+    {
+      "soldierLevel": 396,
+      "totalGold": 63911
+    },
+    {
+      "soldierLevel": 397,
+      "totalGold": 64231
+    },
+    {
+      "soldierLevel": 398,
+      "totalGold": 64552
+    },
+    {
+      "soldierLevel": 399,
+      "totalGold": 64874
+    },
+    {
+      "soldierLevel": 400,
+      "totalGold": 65197
+    },
+    {
+      "soldierLevel": 401,
+      "totalGold": 65520
+    },
+    {
+      "soldierLevel": 402,
+      "totalGold": 65844
+    },
+    {
+      "soldierLevel": 403,
+      "totalGold": 66169
+    },
+    {
+      "soldierLevel": 404,
+      "totalGold": 66495
+    },
+    {
+      "soldierLevel": 405,
+      "totalGold": 66822
+    },
+    {
+      "soldierLevel": 406,
+      "totalGold": 67149
+    },
+    {
+      "soldierLevel": 407,
+      "totalGold": 67477
+    },
+    {
+      "soldierLevel": 408,
+      "totalGold": 67806
+    },
+    {
+      "soldierLevel": 409,
+      "totalGold": 68136
+    },
+    {
+      "soldierLevel": 410,
+      "totalGold": 68467
+    },
+    {
+      "soldierLevel": 411,
+      "totalGold": 68798
+    },
+    {
+      "soldierLevel": 412,
+      "totalGold": 69130
+    },
+    {
+      "soldierLevel": 413,
+      "totalGold": 69463
+    },
+    {
+      "soldierLevel": 414,
+      "totalGold": 69797
+    },
+    {
+      "soldierLevel": 415,
+      "totalGold": 70132
+    },
+    {
+      "soldierLevel": 416,
+      "totalGold": 70467
+    },
+    {
+      "soldierLevel": 417,
+      "totalGold": 70803
+    },
+    {
+      "soldierLevel": 418,
+      "totalGold": 71140
+    },
+    {
+      "soldierLevel": 419,
+      "totalGold": 71478
+    },
+    {
+      "soldierLevel": 420,
+      "totalGold": 71817
+    },
+    {
+      "soldierLevel": 421,
+      "totalGold": 72156
+    },
+    {
+      "soldierLevel": 422,
+      "totalGold": 72496
+    },
+    {
+      "soldierLevel": 423,
+      "totalGold": 72837
+    },
+    {
+      "soldierLevel": 424,
+      "totalGold": 73179
+    },
+    {
+      "soldierLevel": 425,
+      "totalGold": 73522
+    },
+    {
+      "soldierLevel": 426,
+      "totalGold": 73865
+    },
+    {
+      "soldierLevel": 427,
+      "totalGold": 74209
+    },
+    {
+      "soldierLevel": 428,
+      "totalGold": 74554
+    },
+    {
+      "soldierLevel": 429,
+      "totalGold": 74900
+    },
+    {
+      "soldierLevel": 430,
+      "totalGold": 75247
+    },
+    {
+      "soldierLevel": 431,
+      "totalGold": 75594
+    },
+    {
+      "soldierLevel": 432,
+      "totalGold": 75942
+    },
+    {
+      "soldierLevel": 433,
+      "totalGold": 76291
+    },
+    {
+      "soldierLevel": 434,
+      "totalGold": 76641
+    },
+    {
+      "soldierLevel": 435,
+      "totalGold": 76992
+    },
+    {
+      "soldierLevel": 436,
+      "totalGold": 77343
+    },
+    {
+      "soldierLevel": 437,
+      "totalGold": 77695
+    },
+    {
+      "soldierLevel": 438,
+      "totalGold": 78048
+    },
+    {
+      "soldierLevel": 439,
+      "totalGold": 78402
+    },
+    {
+      "soldierLevel": 440,
+      "totalGold": 78757
+    },
+    {
+      "soldierLevel": 441,
+      "totalGold": 79112
+    },
+    {
+      "soldierLevel": 442,
+      "totalGold": 79468
+    },
+    {
+      "soldierLevel": 443,
+      "totalGold": 79825
+    },
+    {
+      "soldierLevel": 444,
+      "totalGold": 80183
+    },
+    {
+      "soldierLevel": 445,
+      "totalGold": 80542
+    },
+    {
+      "soldierLevel": 446,
+      "totalGold": 80901
+    },
+    {
+      "soldierLevel": 447,
+      "totalGold": 81261
+    },
+    {
+      "soldierLevel": 448,
+      "totalGold": 81622
+    },
+    {
+      "soldierLevel": 449,
+      "totalGold": 81984
+    },
+    {
+      "soldierLevel": 450,
+      "totalGold": 82347
+    },
+    {
+      "soldierLevel": 451,
+      "totalGold": 82710
+    },
+    {
+      "soldierLevel": 452,
+      "totalGold": 83074
+    },
+    {
+      "soldierLevel": 453,
+      "totalGold": 83439
+    },
+    {
+      "soldierLevel": 454,
+      "totalGold": 83805
+    },
+    {
+      "soldierLevel": 455,
+      "totalGold": 84172
+    },
+    {
+      "soldierLevel": 456,
+      "totalGold": 84539
+    },
+    {
+      "soldierLevel": 457,
+      "totalGold": 84907
+    },
+    {
+      "soldierLevel": 458,
+      "totalGold": 85276
+    },
+    {
+      "soldierLevel": 459,
+      "totalGold": 85646
+    },
+    {
+      "soldierLevel": 460,
+      "totalGold": 86017
+    },
+    {
+      "soldierLevel": 461,
+      "totalGold": 86388
+    },
+    {
+      "soldierLevel": 462,
+      "totalGold": 86760
+    },
+    {
+      "soldierLevel": 463,
+      "totalGold": 87133
+    },
+    {
+      "soldierLevel": 464,
+      "totalGold": 87507
+    },
+    {
+      "soldierLevel": 465,
+      "totalGold": 87882
+    },
+    {
+      "soldierLevel": 466,
+      "totalGold": 88257
+    },
+    {
+      "soldierLevel": 467,
+      "totalGold": 88633
+    },
+    {
+      "soldierLevel": 468,
+      "totalGold": 89010
+    },
+    {
+      "soldierLevel": 469,
+      "totalGold": 89388
+    },
+    {
+      "soldierLevel": 470,
+      "totalGold": 89767
+    },
+    {
+      "soldierLevel": 471,
+      "totalGold": 90146
+    },
+    {
+      "soldierLevel": 472,
+      "totalGold": 90526
+    },
+    {
+      "soldierLevel": 473,
+      "totalGold": 90907
+    },
+    {
+      "soldierLevel": 474,
+      "totalGold": 91289
+    },
+    {
+      "soldierLevel": 475,
+      "totalGold": 91672
+    },
+    {
+      "soldierLevel": 476,
+      "totalGold": 92055
+    },
+    {
+      "soldierLevel": 477,
+      "totalGold": 92439
+    },
+    {
+      "soldierLevel": 478,
+      "totalGold": 92824
+    },
+    {
+      "soldierLevel": 479,
+      "totalGold": 93210
+    },
+    {
+      "soldierLevel": 480,
+      "totalGold": 93597
+    },
+    {
+      "soldierLevel": 481,
+      "totalGold": 93984
+    },
+    {
+      "soldierLevel": 482,
+      "totalGold": 94372
+    },
+    {
+      "soldierLevel": 483,
+      "totalGold": 94761
+    },
+    {
+      "soldierLevel": 484,
+      "totalGold": 95151
+    },
+    {
+      "soldierLevel": 485,
+      "totalGold": 95542
+    },
+    {
+      "soldierLevel": 486,
+      "totalGold": 95933
+    },
+    {
+      "soldierLevel": 487,
+      "totalGold": 96325
+    },
+    {
+      "soldierLevel": 488,
+      "totalGold": 96718
+    },
+    {
+      "soldierLevel": 489,
+      "totalGold": 97112
+    },
+    {
+      "soldierLevel": 490,
+      "totalGold": 97507
+    },
+    {
+      "soldierLevel": 491,
+      "totalGold": 97902
+    },
+    {
+      "soldierLevel": 492,
+      "totalGold": 98298
+    },
+    {
+      "soldierLevel": 493,
+      "totalGold": 98695
+    },
+    {
+      "soldierLevel": 494,
+      "totalGold": 99093
+    },
+    {
+      "soldierLevel": 495,
+      "totalGold": 99492
+    },
+    {
+      "soldierLevel": 496,
+      "totalGold": 99891
+    },
+    {
+      "soldierLevel": 497,
+      "totalGold": 100291
+    },
+    {
+      "soldierLevel": 498,
+      "totalGold": 100692
+    },
+    {
+      "soldierLevel": 499,
+      "totalGold": 101094
+    },
+    {
+      "soldierLevel": 500,
+      "totalGold": 101497
+    },
+    {
+      "soldierLevel": 501,
+      "totalGold": 101900
+    },
+    {
+      "soldierLevel": 502,
+      "totalGold": 102304
+    },
+    {
+      "soldierLevel": 503,
+      "totalGold": 102709
+    },
+    {
+      "soldierLevel": 504,
+      "totalGold": 103115
+    },
+    {
+      "soldierLevel": 505,
+      "totalGold": 103522
+    },
+    {
+      "soldierLevel": 506,
+      "totalGold": 103929
+    },
+    {
+      "soldierLevel": 507,
+      "totalGold": 104337
+    },
+    {
+      "soldierLevel": 508,
+      "totalGold": 104746
+    },
+    {
+      "soldierLevel": 509,
+      "totalGold": 105156
+    },
+    {
+      "soldierLevel": 510,
+      "totalGold": 105567
+    },
+    {
+      "soldierLevel": 511,
+      "totalGold": 105978
+    },
+    {
+      "soldierLevel": 512,
+      "totalGold": 106390
+    },
+    {
+      "soldierLevel": 513,
+      "totalGold": 106803
+    },
+    {
+      "soldierLevel": 514,
+      "totalGold": 107217
+    },
+    {
+      "soldierLevel": 515,
+      "totalGold": 107632
+    },
+    {
+      "soldierLevel": 516,
+      "totalGold": 108047
+    },
+    {
+      "soldierLevel": 517,
+      "totalGold": 108463
+    },
+    {
+      "soldierLevel": 518,
+      "totalGold": 108880
+    },
+    {
+      "soldierLevel": 519,
+      "totalGold": 109298
+    },
+    {
+      "soldierLevel": 520,
+      "totalGold": 109717
+    },
+    {
+      "soldierLevel": 521,
+      "totalGold": 110136
+    },
+    {
+      "soldierLevel": 522,
+      "totalGold": 110556
+    },
+    {
+      "soldierLevel": 523,
+      "totalGold": 110977
+    },
+    {
+      "soldierLevel": 524,
+      "totalGold": 111399
+    },
+    {
+      "soldierLevel": 525,
+      "totalGold": 111822
+    },
+    {
+      "soldierLevel": 526,
+      "totalGold": 112245
+    },
+    {
+      "soldierLevel": 527,
+      "totalGold": 112669
+    },
+    {
+      "soldierLevel": 528,
+      "totalGold": 113094
+    },
+    {
+      "soldierLevel": 529,
+      "totalGold": 113520
+    },
+    {
+      "soldierLevel": 530,
+      "totalGold": 113947
+    },
+    {
+      "soldierLevel": 531,
+      "totalGold": 114374
+    },
+    {
+      "soldierLevel": 532,
+      "totalGold": 114802
+    },
+    {
+      "soldierLevel": 533,
+      "totalGold": 115231
+    },
+    {
+      "soldierLevel": 534,
+      "totalGold": 115661
+    },
+    {
+      "soldierLevel": 535,
+      "totalGold": 116092
+    },
+    {
+      "soldierLevel": 536,
+      "totalGold": 116523
+    },
+    {
+      "soldierLevel": 537,
+      "totalGold": 116955
+    },
+    {
+      "soldierLevel": 538,
+      "totalGold": 117388
+    },
+    {
+      "soldierLevel": 539,
+      "totalGold": 117822
+    },
+    {
+      "soldierLevel": 540,
+      "totalGold": 118257
+    },
+    {
+      "soldierLevel": 541,
+      "totalGold": 118692
+    },
+    {
+      "soldierLevel": 542,
+      "totalGold": 119128
+    },
+    {
+      "soldierLevel": 543,
+      "totalGold": 119565
+    },
+    {
+      "soldierLevel": 544,
+      "totalGold": 120003
+    },
+    {
+      "soldierLevel": 545,
+      "totalGold": 120442
+    },
+    {
+      "soldierLevel": 546,
+      "totalGold": 120881
+    },
+    {
+      "soldierLevel": 547,
+      "totalGold": 121321
+    },
+    {
+      "soldierLevel": 548,
+      "totalGold": 121762
+    },
+    {
+      "soldierLevel": 549,
+      "totalGold": 122204
+    },
+    {
+      "soldierLevel": 550,
+      "totalGold": 122647
+    }
+  ],
+  "expansions": [
+    {
+      "from": 18,
+      "gold": 80,
+      "tokens": 2,
+      "key": "soldierTokens",
+      "art": "soldier-tally",
+      "name": "青铜兵符"
+    },
+    {
+      "from": 19,
+      "gold": 320,
+      "tokens": 4,
+      "key": "soldierTokens",
+      "art": "soldier-tally",
+      "name": "青铜兵符"
+    },
+    {
+      "from": 20,
+      "gold": 720,
+      "tokens": 6,
+      "key": "soldierTokens",
+      "art": "soldier-tally",
+      "name": "青铜兵符"
+    },
+    {
+      "from": 21,
+      "gold": 1280,
+      "tokens": 8,
+      "key": "soldierTokens",
+      "art": "soldier-tally",
+      "name": "青铜兵符"
+    },
+    {
+      "from": 22,
+      "gold": 2000,
+      "tokens": 10,
+      "key": "silverTokens",
+      "art": "tally-silver",
+      "name": "白银兵符"
+    },
+    {
+      "from": 23,
+      "gold": 2880,
+      "tokens": 12,
+      "key": "silverTokens",
+      "art": "tally-silver",
+      "name": "白银兵符"
+    },
+    {
+      "from": 24,
+      "gold": 3920,
+      "tokens": 14,
+      "key": "silverTokens",
+      "art": "tally-silver",
+      "name": "白银兵符"
+    },
+    {
+      "from": 25,
+      "gold": 5120,
+      "tokens": 16,
+      "key": "silverTokens",
+      "art": "tally-silver",
+      "name": "白银兵符"
+    },
+    {
+      "from": 26,
+      "gold": 6480,
+      "tokens": 18,
+      "key": "goldTokens",
+      "art": "tally-gold",
+      "name": "黄金兵符"
+    },
+    {
+      "from": 27,
+      "gold": 8000,
+      "tokens": 20,
+      "key": "goldTokens",
+      "art": "tally-gold",
+      "name": "黄金兵符"
+    },
+    {
+      "from": 28,
+      "gold": 9680,
+      "tokens": 22,
+      "key": "goldTokens",
+      "art": "tally-gold",
+      "name": "黄金兵符"
+    },
+    {
+      "from": 29,
+      "gold": 11520,
+      "tokens": 24,
+      "key": "goldTokens",
+      "art": "tally-gold",
+      "name": "黄金兵符"
+    }
+  ],
+  "heroTraining": {
+    "hours": 8,
+    "slots": 3,
+    "expandedSlots": 6,
+    "plans": [
+      {
+        "id": "drill",
+        "currency": "gold",
+        "cost": 120,
+        "factor": 0.5,
+        "name": "基础操练"
+      },
+      {
+        "id": "study",
+        "currency": "gold",
+        "cost": 300,
+        "factor": 1,
+        "name": "战术研修"
+      },
+      {
+        "id": "master",
+        "currency": "gems",
+        "cost": 12,
+        "factor": 1.5,
+        "name": "导师特训"
+      },
+      {
+        "id": "royal",
+        "currency": "gems",
+        "cost": 24,
+        "factor": 2,
+        "name": "皇家演练"
+      }
+    ]
+  },
+  "skillBooks": {
+    "skillBooks": {
+      "xp": 25,
+      "art": "book-green",
+      "name": "研习书"
+    },
+    "redSkillBooks": {
+      "xp": 100,
+      "art": "book-red",
+      "name": "精研书"
+    },
+    "yellowSkillBooks": {
+      "xp": 400,
+      "art": "book-gold",
+      "name": "秘典"
+    }
+  },
+  "academy": [
+    {
+      "id": "militia",
+      "unlock": 1,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 3,
+            "hp": 209,
+            "attack": 61,
+            "defense": 47,
+            "count": 11
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 3,
+            "hp": 284,
+            "attack": 76,
+            "defense": 57,
+            "count": 12
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 3,
+            "hp": 385,
+            "attack": 95,
+            "defense": 70,
+            "count": 13
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 4,
+            "hp": 523,
+            "attack": 119,
+            "defense": 86,
+            "count": 14
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 4,
+            "hp": 710,
+            "attack": 148,
+            "defense": 105,
+            "count": 16
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 4,
+            "hp": 963,
+            "attack": 185,
+            "defense": 128,
+            "count": 17
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 4,
+            "hp": 1306,
+            "attack": 231,
+            "defense": 157,
+            "count": 18
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 5,
+            "hp": 1773,
+            "attack": 289,
+            "defense": 193,
+            "count": 19
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 5,
+            "hp": 2405,
+            "attack": 360,
+            "defense": 236,
+            "count": 20
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 5,
+            "hp": 3264,
+            "attack": 450,
+            "defense": 289,
+            "count": 21
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 5,
+            "hp": 4429,
+            "attack": 562,
+            "defense": 355,
+            "count": 23
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 6,
+            "hp": 6009,
+            "attack": 702,
+            "defense": 434,
+            "count": 24
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 6,
+            "hp": 8154,
+            "attack": 877,
+            "defense": 532,
+            "count": 25
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 6,
+            "hp": 11064,
+            "attack": 1096,
+            "defense": 652,
+            "count": 26
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "blessing",
+      "unlock": 3,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 8,
+            "heal": 40
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 8,
+            "heal": 52
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 8,
+            "heal": 69
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 8,
+            "heal": 90
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 8,
+            "heal": 118
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 8,
+            "heal": 155
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 8,
+            "heal": 203
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 8,
+            "heal": 266
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 8,
+            "heal": 349
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 8,
+            "heal": 457
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 8,
+            "heal": 600
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 8,
+            "heal": 786
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 8,
+            "heal": 1031
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 8,
+            "heal": 1351
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "ninja",
+      "unlock": 8,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 5,
+            "hp": 167,
+            "attack": 118,
+            "defense": 26,
+            "count": 6
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 5,
+            "hp": 221,
+            "attack": 151,
+            "defense": 33,
+            "count": 7
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 5,
+            "hp": 292,
+            "attack": 194,
+            "defense": 41,
+            "count": 8
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 5,
+            "hp": 387,
+            "attack": 249,
+            "defense": 52,
+            "count": 10
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 6,
+            "hp": 512,
+            "attack": 319,
+            "defense": 65,
+            "count": 11
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 6,
+            "hp": 677,
+            "attack": 410,
+            "defense": 82,
+            "count": 12
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 6,
+            "hp": 896,
+            "attack": 525,
+            "defense": 104,
+            "count": 13
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 6,
+            "hp": 1186,
+            "attack": 674,
+            "defense": 130,
+            "count": 15
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 6,
+            "hp": 1569,
+            "attack": 864,
+            "defense": 164,
+            "count": 16
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 6,
+            "hp": 2076,
+            "attack": 1109,
+            "defense": 207,
+            "count": 17
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 7,
+            "hp": 2747,
+            "attack": 1422,
+            "defense": 260,
+            "count": 18
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 7,
+            "hp": 3635,
+            "attack": 1824,
+            "defense": 328,
+            "count": 20
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 7,
+            "hp": 4810,
+            "attack": 2340,
+            "defense": 413,
+            "count": 21
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 7,
+            "hp": 6365,
+            "attack": 3001,
+            "defense": 520,
+            "count": 22
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "bomb",
+      "unlock": 5,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 4,
+            "damage": 500
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 4,
+            "damage": 726
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 4,
+            "damage": 1054
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 4,
+            "damage": 1530
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 4,
+            "damage": 2221
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 4,
+            "damage": 3225
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 4,
+            "damage": 4682
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 4,
+            "damage": 6797
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 4,
+            "damage": 9868
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 4,
+            "damage": 14326
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 4,
+            "damage": 20799
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 4,
+            "damage": 30196
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 4,
+            "damage": 43838
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 4,
+            "damage": 63644
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "giant",
+      "unlock": 18,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 12,
+            "hp": 1500,
+            "attack": 200,
+            "defense": 70,
+            "count": 3
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 12,
+            "hp": 1913,
+            "attack": 248,
+            "defense": 86,
+            "count": 3
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 12,
+            "hp": 2440,
+            "attack": 308,
+            "defense": 105,
+            "count": 3
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 12,
+            "hp": 3112,
+            "attack": 382,
+            "defense": 128,
+            "count": 3
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 12,
+            "hp": 3969,
+            "attack": 475,
+            "defense": 156,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 12,
+            "hp": 5062,
+            "attack": 589,
+            "defense": 191,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 12,
+            "hp": 6456,
+            "attack": 731,
+            "defense": 233,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 12,
+            "hp": 8234,
+            "attack": 907,
+            "defense": 285,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 12,
+            "hp": 10501,
+            "attack": 1126,
+            "defense": 348,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 12,
+            "hp": 13393,
+            "attack": 1398,
+            "defense": 426,
+            "count": 4
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 12,
+            "hp": 17082,
+            "attack": 1735,
+            "defense": 520,
+            "count": 5
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 12,
+            "hp": 21786,
+            "attack": 2153,
+            "defense": 635,
+            "count": 5
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 12,
+            "hp": 27786,
+            "attack": 2673,
+            "defense": 777,
+            "count": 5
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 12,
+            "hp": 35438,
+            "attack": 3317,
+            "defense": 949,
+            "count": 5
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "mist",
+      "unlock": 12,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 10,
+            "dodge": 25
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 10,
+            "dodge": 28
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 10,
+            "dodge": 31
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 10,
+            "dodge": 34
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 10,
+            "dodge": 38
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 10,
+            "dodge": 42
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 10,
+            "dodge": 46
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 10,
+            "dodge": 51
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 10,
+            "dodge": 57
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 10,
+            "dodge": 63
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 10,
+            "dodge": 70
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 10,
+            "dodge": 77
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 10,
+            "dodge": 86
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 10,
+            "dodge": 95
+          },
+          "upgrade": null
+        }
+      ]
+    },
+    {
+      "id": "dragon",
+      "unlock": 35,
+      "levels": [
+        {
+          "level": 1,
+          "stats": {
+            "level": 1,
+            "cost": 30,
+            "hp": 6000,
+            "attack": 500,
+            "defense": 100,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 240,
+            "books": 2
+          }
+        },
+        {
+          "level": 2,
+          "stats": {
+            "level": 2,
+            "cost": 30,
+            "hp": 7953,
+            "attack": 661,
+            "defense": 128,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 960,
+            "books": 2
+          }
+        },
+        {
+          "level": 3,
+          "stats": {
+            "level": 3,
+            "cost": 30,
+            "hp": 10542,
+            "attack": 875,
+            "defense": 164,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 2160,
+            "books": 3
+          }
+        },
+        {
+          "level": 4,
+          "stats": {
+            "level": 4,
+            "cost": 30,
+            "hp": 13974,
+            "attack": 1157,
+            "defense": 211,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 3840,
+            "books": 3
+          }
+        },
+        {
+          "level": 5,
+          "stats": {
+            "level": 5,
+            "cost": 30,
+            "hp": 18522,
+            "attack": 1531,
+            "defense": 270,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 6000,
+            "books": 3
+          }
+        },
+        {
+          "level": 6,
+          "stats": {
+            "level": 6,
+            "cost": 30,
+            "hp": 24551,
+            "attack": 2025,
+            "defense": 346,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 8640,
+            "books": 4
+          }
+        },
+        {
+          "level": 7,
+          "stats": {
+            "level": 7,
+            "cost": 30,
+            "hp": 32543,
+            "attack": 2678,
+            "defense": 444,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 11760,
+            "books": 4
+          }
+        },
+        {
+          "level": 8,
+          "stats": {
+            "level": 8,
+            "cost": 30,
+            "hp": 43137,
+            "attack": 3543,
+            "defense": 569,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 15360,
+            "books": 4
+          }
+        },
+        {
+          "level": 9,
+          "stats": {
+            "level": 9,
+            "cost": 30,
+            "hp": 57178,
+            "attack": 4686,
+            "defense": 730,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 19440,
+            "books": 5
+          }
+        },
+        {
+          "level": 10,
+          "stats": {
+            "level": 10,
+            "cost": 30,
+            "hp": 75791,
+            "attack": 6198,
+            "defense": 935,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 24000,
+            "books": 5
+          }
+        },
+        {
+          "level": 11,
+          "stats": {
+            "level": 11,
+            "cost": 30,
+            "hp": 100462,
+            "attack": 8199,
+            "defense": 1199,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 29040,
+            "books": 5
+          }
+        },
+        {
+          "level": 12,
+          "stats": {
+            "level": 12,
+            "cost": 30,
+            "hp": 133164,
+            "attack": 10845,
+            "defense": 1538,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 34560,
+            "books": 6
+          }
+        },
+        {
+          "level": 13,
+          "stats": {
+            "level": 13,
+            "cost": 30,
+            "hp": 176511,
+            "attack": 14346,
+            "defense": 1971,
+            "count": 1
+          },
+          "upgrade": {
+            "gold": 40560,
+            "books": 6
+          }
+        },
+        {
+          "level": 14,
+          "stats": {
+            "level": 14,
+            "cost": 30,
+            "hp": 233968,
+            "attack": 18976,
+            "defense": 2527,
+            "count": 1
+          },
+          "upgrade": null
+        }
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "id": "gold-small",
+      "kind": "gold",
+      "amount": 600,
+      "price": 6
+    },
+    {
+      "id": "gold-medium",
+      "kind": "gold",
+      "amount": 3300,
+      "price": 30
+    },
+    {
+      "id": "gold-large",
+      "kind": "gold",
+      "amount": 7200,
+      "price": 60
+    },
+    {
+      "id": "gems-small",
+      "kind": "gems",
+      "amount": 60,
+      "price": 6
+    },
+    {
+      "id": "gems-medium",
+      "kind": "gems",
+      "amount": 330,
+      "price": 30
+    },
+    {
+      "id": "gems-large",
+      "kind": "gems",
+      "amount": 720,
+      "price": 60
+    },
+    {
+      "id": "month",
+      "kind": "month",
+      "amount": 120,
+      "price": 30
+    },
+    {
+      "id": "training-slots",
+      "kind": "training",
+      "amount": 3,
+      "price": 30
+    }
+  ]
+}

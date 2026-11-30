@@ -1,0 +1,98 @@
+{
+  "fresh-main-1": "10/10",
+  "fresh-main-2": "10/10",
+  "fresh-main-3": "0/10",
+  "freeJourney": [
+    {
+      "battle": 1,
+      "stage": "main-1",
+      "win": true,
+      "lord": 1,
+      "heroLevels": [
+        2,
+        2,
+        2
+      ],
+      "gold": 764,
+      "energySpent": 4
+    },
+    {
+      "battle": 2,
+      "stage": "main-2",
+      "win": true,
+      "lord": 1,
+      "heroLevels": [
+        3,
+        3,
+        3
+      ],
+      "gold": 983,
+      "energySpent": 8
+    },
+    {
+      "battle": 3,
+      "stage": "main-3",
+      "win": false,
+      "lord": 1,
+      "heroLevels": [
+        3,
+        3,
+        3
+      ],
+      "gold": 941,
+      "energySpent": 14
+    },
+    {
+      "battle": 4,
+      "stage": "main-2",
+      "win": true,
+      "lord": 1,
+      "heroLevels": [
+        3,
+        3,
+        3
+      ],
+      "gold": 1067,
+      "energySpent": 18
+    },
+    {
+      "battle": 5,
+      "stage": "main-3",
+      "win": false,
+      "lord": 1,
+      "heroLevels": [
+        3,
+        3,
+        3
+      ],
+      "gold": 1067,
+      "energySpent": 24
+    },
+    {
+      "battle": 6,
+      "stage": "main-2",
+      "win": true,
+      "lord": 1,
+      "heroLevels": [
+        4,
+        4,
+        4
+      ],
+      "gold": 1193,
+      "energySpent": 28
+    },
+    {
+      "battle": 7,
+      "stage": "main-3",
+      "win": true,
+      "lord": 2,
+      "heroLevels": [
+        5,
+        5,
+        5
+      ],
+      "gold": 1682,
+      "energySpent": 34
+    }
+  ]
+}

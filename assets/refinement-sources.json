@@ -1,0 +1,114 @@
+[
+  {
+    "kind": "shield",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: coarse padded tunic, dented simple iron cap, large battered plank shield, short spear. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-ec3ad86a-86fd-4fdd-85d7-296f495e218d.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/shield-source.png"
+  },
+  {
+    "kind": "archer",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: faded green tunic, plain hood, simple wooden shortbow and small quiver. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-ed8b340c-0071-47d5-a76f-a1604bd4c8f7.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/archer-source.png"
+  },
+  {
+    "kind": "infantry",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: patched linen tunic, worn leather cap, rusty short sword and small plain wooden buckler. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-82a33d23-a9e4-4b3c-9255-4e35937d944b.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/infantry-source.png"
+  },
+  {
+    "kind": "cavalry",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: plain brown horse, patched saddle blanket, rider in simple leather cap and cloth tunic with short iron sword. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-0d2fea5b-ee0c-4d54-a39a-ee4f3c2b1291.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/cavalry-source.png"
+  },
+  {
+    "kind": "spear",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: patched beige tunic, cloth cap, long rough wooden spear with small iron point. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-28ab9a37-456b-41bb-8fba-6f4410640226.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/spear-source.png"
+  },
+  {
+    "kind": "crossbow",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: patched tan tunic, plain leather cap, crude wooden crossbow. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-23e7d49f-267c-4803-93d7-292a27948992.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/crossbow-source.png"
+  },
+  {
+    "kind": "gunner",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: worn brown coat and cloth hat, plain primitive short hand cannon with wooden stock. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-abd2b168-a89e-40d4-a015-4d31573cd658.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/gunner-source.png"
+  },
+  {
+    "kind": "mountedArcher",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: plain brown horse with rough saddle blanket, rider in faded green tunic and cloth cap with wooden shortbow. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-e9c53101-fe0f-4302-b9dd-2b821407ebbc.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/mountedArcher-source.png"
+  },
+  {
+    "kind": "mage",
+    "group": "troop",
+    "prompt": "Use case: stylized-concept. Create a production sprite asset matching the two reference images' hand-painted chibi medieval army style, bold dark ink outline, warm shaded colors, large head small body. This is a LOW TIER recruit, visibly poorer than the references: patched faded blue cloth hooded robe, rough wooden staff with a small plain uncut stone, no gold trim. Transparent background. Exactly TWO isolated full-body views of the SAME soldier, equal sized, arranged left and right in equal halves with generous transparent gap: LEFT standing ready facing RIGHT 3/4, RIGHT attacking facing RIGHT 3/4 with weapon extended. No lettering, grid, decorations, glow, pedestal, background or golden ornaments. Keep entire weapon and feet visible, clean opaque character interior, realistic modest fabric wear. For mounted units include entire horse in each pose. These will be cut as left/right half tiles and scaled to 128px; keep readable silhouettes.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-3cd26fd9-e932-4d88-9194-695eb0657403.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/troops/basic/mage-source.png"
+  },
+  {
+    "kind": "attack",
+    "group": "stat",
+    "prompt": "Use case: stylized-concept. Single tiny medieval game stat icon: one broad short silver sword diagonally upward. Transparent background. Extremely clear simple silhouette legible at 24px. Hand painted cartoon, bold dark brown outline, just two shades and one restrained highlight. Centered fills 85% canvas. No text, no frame, no medallion, no backing plate, no decorations or extra objects. Antique parchment game UI matching classic chibi army fantasy.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-17920c1f-1591-4254-937c-805d06207360.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/refinement-originals/attack.png"
+  },
+  {
+    "kind": "heart",
+    "group": "stat",
+    "prompt": "Use case: stylized-concept. Single tiny medieval game stat icon: one bold red heart. Transparent background. Extremely clear simple silhouette legible at 24px. Hand painted cartoon, bold dark brown outline, just two shades and one restrained highlight. Centered fills 85% canvas. No text, no frame, no medallion, no backing plate, no decorations or extra objects. Antique parchment game UI matching classic chibi army fantasy.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-dc828aef-f860-43dd-a2de-8111829fea02.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/refinement-originals/heart.png"
+  },
+  {
+    "kind": "luck",
+    "group": "stat",
+    "prompt": "Use case: stylized-concept. Single tiny medieval game stat icon: one bright green four-leaf clover. Transparent background. Extremely clear simple silhouette legible at 24px. Hand painted cartoon, bold dark brown outline, just two shades and one restrained highlight. Centered fills 85% canvas. No text, no frame, no medallion, no backing plate, no decorations or extra objects. Antique parchment game UI matching classic chibi army fantasy.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-deece5b9-4ee1-4ecd-b44b-98b12bd8aac8.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/refinement-originals/luck.png"
+  },
+  {
+    "kind": "dodge",
+    "group": "stat",
+    "prompt": "Use case: stylized-concept. Single tiny medieval game stat icon: one simple brown winged boot. Transparent background. Extremely clear simple silhouette legible at 24px. Hand painted cartoon, bold dark brown outline, just two shades and one restrained highlight. Centered fills 85% canvas. No text, no frame, no medallion, no backing plate, no decorations or extra objects. Antique parchment game UI matching classic chibi army fantasy.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-63106131-f4c1-49ca-961b-22991719a028.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/refinement-originals/dodge.png"
+  },
+  {
+    "kind": "defense",
+    "group": "stat",
+    "prompt": "Use case: stylized-concept. Single tiny medieval game stat icon: one plain steel kite shield. Transparent background. Extremely clear simple silhouette legible at 24px. Hand painted cartoon, bold dark brown outline, just two shades and one restrained highlight. Centered fills 85% canvas. No text, no frame, no medallion, no backing plate, no decorations or extra objects. Antique parchment game UI matching classic chibi army fantasy.",
+    "source": "C:\\Users\\guoqi\\.codex\\generated_images\\01a1d5c9-8c6f-77a1-a473-7e9ae78207b6\\exec-5ab8dc31-7ccb-46dd-824c-0a2a27ef4bfc.png",
+    "tool": "built-in imagegen",
+    "packagedSource": "assets/refinement-originals/defense.png"
+  }
+]

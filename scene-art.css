@@ -1,0 +1,140 @@
+/* Warm limestone, oak, iron and gilt from the supplied army references. */
+#barracksView {background:#594634 url('assets/painted/barracks-hall.webp') center/cover}
+#barracksView .barracks-head,#tavernView .tavern-head {background:linear-gradient(90deg,#2c211bee,#473528df),url('assets/reference-ui/wood-wide.png') center/248px;border-bottom:3px double #9e8354}
+#barracksView .barracks-tabs {background:linear-gradient(#29221b88,#281e18bc)}
+#barracksView .owned-panel {background:linear-gradient(#211a14ec,#362c21e6);border:3px solid #423323;box-shadow:inset 0 0 0 1px #ac8c59,0 4px 12px #24170bbb;border-radius:7px}
+#barracksView .owned-title {color:#f4dfb7;background:linear-gradient(#684e30,#3a2b1d);border-bottom:1px solid #a78957}
+#barracksView .owned-hero {background:linear-gradient(100deg,#6b5234,#d4b785 46%,#d6b885 76%,#ad8a56);border:1px solid #977849;box-shadow:inset 0 0 0 2px #73553250,0 2px 2px #100c08}
+#barracksView .owned-hero.active {outline:2px solid #e7b85f;outline-offset:-2px;background:linear-gradient(105deg,#805b31,#ebcf97 45%,#e4c588 70%,#ad8c52)}
+#barracksView .roster-portrait {background:radial-gradient(ellipse at 50% 70%,#ddc28d80,#4b362b28 75%);box-shadow:none;border-radius:4px}
+#barracksView .roster-portrait img {object-fit:contain;filter:drop-shadow(0 2px 2px #32271969)}
+#barracksView .hero-showcase {isolation:isolate;position:relative;background:linear-gradient(180deg,#e0c796cc,#e3c79a20 40%,#dfc294d9 62%,#edd8ad 85%),url('assets/painted/barracks-hall.webp') center 38%/auto 100%;border:3px solid #725639;box-shadow:inset 0 0 0 1px #e7cca0,inset 0 0 18px #6a523944,0 3px 6px #21190f88;border-radius:7px}
+#barracksView .showcase-art {position:relative;object-fit:contain;background:transparent;border:0;filter:drop-shadow(0 4px 2px #513f285e)}
+#barracksView .showcase-name {font-family:Georgia,'Songti SC','SimSun',serif;font-weight:900;color:#513b2a;text-shadow:0 1px #f4e2bd}
+#barracksView .hero-details {background:radial-gradient(ellipse at 45% 25%,#f1dfba,#e0c69c 73%,#c4a571);border:3px double #745735;box-shadow:inset 0 0 14px #8a654338,0 4px 7px #21170d77;border-radius:7px}
+.paper-panel-title,.academy-card h3 {font-family:Georgia,'Songti SC','SimSun',serif}
+.active-skill-symbol {background:radial-gradient(ellipse,#f3e2ba 0%,#c8a97055 47%,transparent 70%);border:0;box-shadow:none}
+.active-skill-symbol img {border:0;background:transparent;border-radius:0;object-fit:contain;filter:drop-shadow(0 2px 2px #4e371b65)}
+.skill-metrics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.skill-metrics span[data-metric] {--metric:url('assets/reference-ui/metric-radius.png');background:linear-gradient(150deg,#f1dbb1,#c7a875);border:1px solid #a38457;border-radius:4px;display:grid;grid-template-columns:24px 1fr;align-items:center;text-align:left;column-gap:4px;font-size:10px;color:#6b5234;padding:4px}
+.skill-metrics span[data-metric]::before {content:'';grid-row:span 2;width:24px;height:24px;background:var(--metric) center/contain no-repeat}
+.skill-metrics span[data-metric] b {font:700 12px Georgia,'Microsoft YaHei',sans-serif;color:#4b3420}
+.skill-metrics [data-metric="cooldown"],.skill-metrics [data-metric="duration"] {--metric:url('assets/reference-ui/metric-cooldown.png')!important}
+.skill-metrics [data-metric="damage"],.skill-metrics [data-metric="hits"] {--metric:url('assets/reference-ui/attack.png')!important}
+.skill-metrics [data-metric="heal"] {--metric:url('assets/reference-ui/heart.png')!important}
+#tavernView {background:#35251b url('assets/reference-ui/wood-wide.png') center/220px}
+#tavernView .shelf-scene {background:linear-gradient(0deg,#21180ee3 0%,transparent 35%),url('assets/painted/tavern-hall.webp') center 52%/cover;border:3px double #82613c;box-shadow:inset 0 0 28px #2c1b0c7a,0 4px 8px #19130e88;border-radius:6px;margin-top:4px}
+#tavernView .shelf-rail {left:0;right:0;height:8px;background:linear-gradient(#a47e4d,#69472b);opacity:.95}#tavernView .shelf-title {height:7px;min-height:7px}
+#tavernView .tavern-candidates {height:calc(100% - 7px);padding-inline:3%}
+#tavernView .hero-on-shelf {object-fit:contain;filter:drop-shadow(2px 3px 2px #23170ccc)}
+#tavernView .candidate-plaque {box-shadow:0 4px 6px #28180ccc}
+#academyView .academy-portrait {object-fit:contain;border-radius:50%;border:3px double #856a48;background:#97816855;box-shadow:0 0 0 1px #533f29,0 3px 6px #4c3c2c65}
+#academyView .academy-card h3 {background:linear-gradient(90deg,transparent,#8f6b3e20,transparent);color:#4b3522}
+#battleModal .battle-dialog {border:4px double #b29764;box-shadow:0 0 0 2px #261d14,0 14px 60px #11170de6}
+.combat-heading,.combat-footer {background:linear-gradient(90deg,#35291de6,#58442bdc 48%,#36291de6),url('assets/reference-ui/wood-wide.png') center/210px;border-color:#a48651}
+.combat-heading b,.battle-result h2 {font-family:Georgia,'Songti SC','SimSun',serif;font-weight:900;color:#f1d69d;text-shadow:0 2px #282114}
+.army-balance {background:linear-gradient(90deg,#243c37,#383a2c 45%,#42372b 58%,#4a3027);border-bottom:2px solid #89724b}.army-health {border-radius:2px;border:2px solid #625333;box-shadow:0 0 0 1px #231d13,inset 0 1px 3px #121b15}.ally-meter .army-health i {background:linear-gradient(#a0c2a9,#578773 52%,#385f55)}.enemy-meter .army-health i {background:linear-gradient(#dcab7a,#af684b 52%,#824536)}
+.morale-skill {border:3px double #937342;box-shadow:inset 0 0 8px #654c2c48,0 2px 2px #1d160f;background:linear-gradient(150deg,#e3cca0,#b5996d);border-radius:5px}
+.morale-skill img {border:1px solid #756141;box-shadow:0 0 0 1px #e5c48a}.morale-orb {background:radial-gradient(circle at 36% 26%,#95a997,#506e60 46%,#2b3d32);border-color:#c4a569}
+.battle-result>div {background:linear-gradient(120deg,#342c20f5,#493c2bf7 47%,#2c2b21f5),url('assets/reference-ui/wood.png') center/200px;border:4px double #c1a36d;box-shadow:inset 0 0 26px #1e1b14aa,0 9px 35px #162014aa}
+@media(max-height:520px){.skill-metrics span[data-metric]{padding:2px;font-size:9px}.skill-metrics span[data-metric] b{font-size:10px}.combat-heading b{letter-spacing:1px}}
+.battle-dialog {position:relative}
+.battle-result {inset:0;z-index:6}
+.active-skill-symbol b {bottom:5%;left:9%;right:9%;border:2px solid #8b6c37;box-shadow:0 2px 3px #47371a65;background:linear-gradient(#ede0bc,#d4b885)}
+.report-history {display:flex;flex-wrap:wrap;align-items:center;gap:5px}.report-history button {font-size:11px}
+#archivedStats {color:#e7d1a6;background:#413b2c;padding:10px;border:2px solid #8d744e}
+/* Smooth joinery and complete portrait silhouettes, including on shallow screens. */
+.gold-button,.wood-button,.iron-button {border:2px solid #5a432d;border-radius:5px;border-image:none;box-shadow:inset 0 0 0 1px #b39463,inset 0 2px 1px #dbc09266,0 2px 2px #271d145e;background:linear-gradient(#836141,#644629 48%,#543a26 55%,#6c4c30);padding:5px 10px;color:#f4dfb3}
+.iron-button {border-color:#423e32;background:linear-gradient(#777466,#58594e 50%,#45473f 54%,#57584d);box-shadow:inset 0 0 0 1px #aba58d,0 2px 2px #211b1380}
+#barracksView .owned-hero {grid-template-rows:minmax(0,1fr);overflow:hidden}
+#barracksView .roster-portrait {align-self:stretch;min-height:0;height:100%;background:none;box-shadow:none}
+#barracksView .roster-portrait img {position:absolute;left:4%;top:0;width:92%;height:calc(100% - 12px);max-height:none}
+#barracksView .roster-portrait small {bottom:1px;line-height:13px}
+.screen-wallet img,.map-wallet img,.academy-confirm img[src$="gold.png"] {border-radius:50%}
+.stat-medallions .ui-icon {clip-path:ellipse(47% 48% at 50% 50%)}
+.item-portrait:has(.equipment-art) {width:clamp(80px,12vw,146px);height:clamp(80px,12vw,146px);background:radial-gradient(ellipse,#9d815366,transparent 68%);border:0;box-shadow:none}
+#inventoryView .inventory-detail:has(.equipment-art)>h2 {font-family:Georgia,'SimSun',serif;color:#765025}
+.inventory-slot:has(.equipment-art) {background:radial-gradient(ellipse at 45% 38%,#766344,#4a3c2d 80%);border:1px solid #8c7452;border-radius:3px}
+#tavernView .hero-on-shelf {max-height:187px}
+@media(max-height:530px){.formation-bench{height:67px}.formation-bench .bench-list{height:calc(100% - 15px)}.formation-bench .bench-hero{display:grid;grid-template-columns:29px auto;align-items:center;padding:1px 4px}.formation-bench .bench-hero img{width:29px;height:29px;max-height:none}.muster-tools button{min-height:21px;padding:2px 4px}.combat-controls button{border-width:1px;padding:2px 6px}}
+
+/* A single vellum plate carries live, resolution-independent lettering in the four halls. */
+.hall-title {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  flex: 0 1 auto;
+  width: clamp(124px, 20vw, 228px);
+  max-width: 35%;
+  height: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0 10px;
+  background: url('assets/painted/hall-parchment.webp') center / 100% 100% no-repeat;
+  color: #402513;
+  font: 800 clamp(21px, 3.4vh, 33px)/1.03 "KaiTi", "STKaiti", "Songti SC", "SimSun", serif;
+  text-shadow: 0 1px #fff0cc;
+  filter: drop-shadow(0 2px 2px #211309aa);
+}
+.hall-title span {letter-spacing: .19em; padding-left: .19em}
+.hall-title small {font: 600 clamp(9px, 1.32vh, 12px)/1.12 "Microsoft YaHei", sans-serif; margin-top: 1px; color: #58402b}
+#barracksView .barracks-head {height: clamp(52px, 10vh, 94px); min-height: 52px; flex-shrink: 0}
+
+/* Expose the architecture at the sides and above each reference-proportioned work area. */
+#inventoryView, #academyView {
+  left: 0;
+  right: 0;
+  width: auto;
+  transform: none;
+  padding: 0;
+  --hall-work-width: min(96%, max(550px, calc((100dvh - clamp(48px, 8vh, 68px)) * 1.32)));
+  background-color: #3f3022;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#inventoryView {background-image: url('assets/painted/warehouse-hall.webp')}
+#academyView {background-image: url('assets/painted/academy-hall.webp')}
+#inventoryView .screen-head, #academyView .screen-head {
+  flex-shrink: 0;
+  background: linear-gradient(90deg, #261c14df, #38271991 46%, #241b15df);
+  border-bottom: 3px double #ad8d5e;
+}
+#inventoryView .warehouse-layout, #academyView .academy-grid, #academyView .academy-toolbar {
+  align-self: center;
+  width: var(--hall-work-width);
+}
+#inventoryView .warehouse-layout {padding: clamp(8px, 4.8vh, 52px) 0 clamp(7px, 3vh, 30px)}
+#inventoryView .warehouse-left, #inventoryView .inventory-detail {filter: drop-shadow(0 3px 5px #25170e85)}
+#academyView .academy-toolbar {
+  margin-top: clamp(8px, 4.2vh, 47px);
+  padding: 4px 9px;
+  color: #ffedc8;
+  background: linear-gradient(90deg, #2e2219eb, #35271cd9);
+  border: 1px solid #90764f;
+  border-radius: 4px;
+}
+#academyView .academy-toolbar small {color: #e2d0ad}
+#academyView .academy-card h3 {text-shadow: 0 1px #e3c99c}
+#academyView .academy-grid {padding: 5px 1px clamp(7px, 3vh, 30px)}
+@media (max-height: 530px) {
+  #inventoryView .warehouse-layout {padding-block: 5px}
+  #inventoryView .item-portrait:has(.equipment-art) {width: clamp(44px, 13vh, 69px); height: clamp(44px, 13vh, 69px); flex: none}
+  #inventoryView .inventory-detail {padding: 6px 8px}
+  #inventoryView .inventory-detail h2, #inventoryView .item-description {margin: 4px 0}
+  #academyView .academy-toolbar {margin-top: 4px; padding-block: 2px}
+  #academyView .academy-grid {padding-block: 3px}
+}
+@media (orientation: landscape) and (max-height: 450px) {
+  #academyView .academy-top {min-height: 49px; flex: 0 0 49px; padding: 0 0 11px}
+  #academyView .academy-level {padding: 0; border-width: 1px}
+  #academyView .academy-count {padding: 1px 0; border-bottom-width: 2px}
+  #academyView .academy-lower {min-height: 106px; padding: 4px 5%}
+  #academyView .academy-description {min-height: 0; margin: 0 0 3px; font-size: 10px; line-height: 1.25}
+  #academyView .academy-stats > div {gap: 0}
+  #academyView .academy-stats .ui-icon {width: 18px; height: 18px}
+  #academyView .academy-stats em {font-size: 9px}
+  #academyView .academy-lower .iron-button {min-height: 24px; padding: 1px 4px; font-size: 12px}
+}
+
+

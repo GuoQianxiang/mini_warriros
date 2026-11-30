@@ -20,7 +20,8 @@
     "sourcePage": 5,
     "troop": "突击骑兵",
     "nickname": "黑骑",
-    "displayName": "加拉哈德"
+    "displayName": "加拉哈德",
+    "rarity": 4
   },
   {
     "id": "hero-02",
@@ -43,7 +44,8 @@
     "sourcePage": 6,
     "troop": "帕提亚/弓箭",
     "nickname": "大姐",
-    "displayName": "尼克莱"
+    "displayName": "尼克莱",
+    "rarity": 4
   },
   {
     "id": "hero-03",
@@ -66,7 +68,8 @@
     "sourcePage": 7,
     "troop": "链甲兵",
     "nickname": "白盾",
-    "displayName": "雷哈德"
+    "displayName": "雷哈德",
+    "rarity": 4
   },
   {
     "id": "hero-04",
@@ -90,7 +93,8 @@
     "sourcePage": 8,
     "troop": "神殿盾兵",
     "nickname": "黑锤",
-    "displayName": "沙佐"
+    "displayName": "沙佐",
+    "rarity": 4
   },
   {
     "id": "hero-05",
@@ -113,7 +117,8 @@
     "sourcePage": 9,
     "troop": "链甲兵",
     "nickname": "河马",
-    "displayName": "赫尔玛"
+    "displayName": "赫尔玛",
+    "rarity": 4
   },
   {
     "id": "hero-06",
@@ -136,7 +141,8 @@
     "sourcePage": 10,
     "troop": "皆可",
     "nickname": "萨奇",
-    "displayName": "萨齐"
+    "displayName": "萨齐",
+    "rarity": 4
   },
   {
     "id": "hero-07",
@@ -159,7 +165,8 @@
     "sourcePage": 11,
     "troop": "战法法",
     "nickname": "梅林",
-    "displayName": "梅林"
+    "displayName": "梅林",
+    "rarity": 4
   },
   {
     "id": "hero-08",
@@ -182,7 +189,8 @@
     "sourcePage": 12,
     "troop": "战法法",
     "nickname": "羊法",
-    "displayName": "贝尔斯"
+    "displayName": "贝尔斯",
+    "rarity": 4
   },
   {
     "id": "hero-09",
@@ -206,7 +214,8 @@
     "sourcePage": 13,
     "troop": "链甲兵",
     "nickname": "剑圣",
-    "displayName": "威廉姆"
+    "displayName": "威廉姆",
+    "rarity": 4
   },
   {
     "id": "hero-10",
@@ -230,7 +239,8 @@
     "sourcePage": 14,
     "troop": "皆可",
     "nickname": "49",
-    "displayName": "乌利亚"
+    "displayName": "乌利亚",
+    "rarity": 4
   },
   {
     "id": "hero-11",
@@ -254,7 +264,8 @@
     "sourcePage": 15,
     "troop": "皆可",
     "nickname": "国王",
-    "displayName": "卡特"
+    "displayName": "卡特",
+    "rarity": 4
   },
   {
     "id": "hero-12",
@@ -279,7 +290,8 @@
     "sourcePage": 16,
     "troop": "突击骑兵",
     "nickname": "白骑",
-    "displayName": "希尔达"
+    "displayName": "希尔达",
+    "rarity": 4
   },
   {
     "id": "hero-13",
@@ -302,7 +314,8 @@
     ],
     "sourcePage": 17,
     "nickname": "春哥",
-    "displayName": "克撒"
+    "displayName": "克撒",
+    "rarity": 4
   },
   {
     "id": "hero-14",
@@ -324,7 +337,8 @@
     ],
     "sourcePage": 18,
     "nickname": "奶妈",
-    "displayName": "萨拉"
+    "displayName": "萨拉",
+    "rarity": 4
   },
   {
     "id": "hero-15",
@@ -347,7 +361,8 @@
     ],
     "sourcePage": 19,
     "nickname": "爆头",
-    "displayName": "凯丽"
+    "displayName": "凯丽",
+    "rarity": 4
   },
   {
     "id": "hero-16",
@@ -369,7 +384,8 @@
     ],
     "sourcePage": 20,
     "nickname": "沉默",
-    "displayName": "莫甘娜"
+    "displayName": "莫甘娜",
+    "rarity": 4
   },
   {
     "id": "hero-17",
@@ -393,7 +409,8 @@
     ],
     "sourcePage": 21,
     "nickname": "圣骑",
-    "displayName": "兰斯洛特"
+    "displayName": "兰斯洛特",
+    "rarity": 4
   },
   {
     "id": "hero-18",
@@ -415,7 +432,8 @@
     ],
     "sourcePage": 22,
     "nickname": "坎农",
-    "displayName": "坎农"
+    "displayName": "坎农",
+    "rarity": 4
   },
   {
     "id": "hero-19",
@@ -439,7 +457,8 @@
     ],
     "sourcePage": 23,
     "nickname": "绿帽",
-    "displayName": "罗宾汉"
+    "displayName": "罗宾汉",
+    "rarity": 4
   },
   {
     "id": "hero-20",
@@ -461,7 +480,8 @@
     ],
     "sourcePage": 24,
     "nickname": "船长",
-    "displayName": "爱德华"
+    "displayName": "爱德华",
+    "rarity": 4
   },
   {
     "id": "hero-21",
@@ -483,7 +503,8 @@
     ],
     "sourcePage": 25,
     "nickname": "贞德",
-    "displayName": "贞德"
+    "displayName": "贞德",
+    "rarity": 4
   },
   {
     "id": "hero-22",
@@ -507,7 +528,8 @@
     ],
     "sourcePage": 26,
     "nickname": "斯巴达",
-    "displayName": "列奥尼达斯"
+    "displayName": "列奥尼达斯",
+    "rarity": 4
   },
   {
     "id": "hero-23",
@@ -530,7 +552,8 @@
     ],
     "sourcePage": 27,
     "nickname": "煞白",
-    "displayName": "伊丽莎白"
+    "displayName": "伊丽莎白",
+    "rarity": 4
   },
   {
     "id": "hero-24",
@@ -552,7 +575,8 @@
     ],
     "sourcePage": 28,
     "nickname": "爱四",
-    "displayName": "爱德华四世"
+    "displayName": "爱德华四世",
+    "rarity": 4
   },
   {
     "id": "hero-25",
@@ -574,7 +598,8 @@
     ],
     "sourcePage": 29,
     "nickname": "高文",
-    "displayName": "高文"
+    "displayName": "高文",
+    "rarity": 4
   },
   {
     "id": "hero-26",
@@ -597,7 +622,8 @@
     ],
     "sourcePage": 30,
     "nickname": "奶爸",
-    "displayName": "腓里努斯"
+    "displayName": "腓里努斯",
+    "rarity": 4
   },
   {
     "id": "hero-27",
@@ -620,7 +646,8 @@
     ],
     "sourcePage": 31,
     "nickname": "毒弩",
-    "displayName": "赫德维格"
+    "displayName": "赫德维格",
+    "rarity": 4
   },
   {
     "id": "hero-28",
@@ -643,7 +670,8 @@
     ],
     "sourcePage": 32,
     "nickname": "光环骑",
-    "displayName": "熙德"
+    "displayName": "熙德",
+    "rarity": 4
   },
   {
     "id": "hero-29",
@@ -666,7 +694,8 @@
     ],
     "sourcePage": 33,
     "nickname": "屋大维",
-    "displayName": "屋大维"
+    "displayName": "屋大维",
+    "rarity": 4
   },
   {
     "id": "hero-30",
@@ -688,7 +717,8 @@
     ],
     "sourcePage": 34,
     "nickname": "反射盾",
-    "displayName": "吉尔·德·莱斯"
+    "displayName": "吉尔·德·莱斯",
+    "rarity": 4
   },
   {
     "id": "hero-31",
@@ -711,7 +741,8 @@
     ],
     "sourcePage": 35,
     "nickname": "士气盾",
-    "displayName": "查理·马特"
+    "displayName": "查理·马特",
+    "rarity": 4
   },
   {
     "id": "hero-32",
@@ -733,7 +764,8 @@
     ],
     "sourcePage": 36,
     "nickname": "闪避",
-    "displayName": "阿拉什"
+    "displayName": "阿拉什",
+    "rarity": 4
   },
   {
     "id": "hero-33",
@@ -757,7 +789,8 @@
     ],
     "sourcePage": 37,
     "nickname": "复制",
-    "displayName": "喀耳刻"
+    "displayName": "喀耳刻",
+    "rarity": 4
   },
   {
     "id": "hero-34",
@@ -779,7 +812,8 @@
     ],
     "sourcePage": 38,
     "nickname": "奥矛",
-    "displayName": "伊格内修斯"
+    "displayName": "伊格内修斯",
+    "rarity": 4
   },
   {
     "id": "hero-35",
@@ -802,7 +836,8 @@
     ],
     "sourcePage": 39,
     "nickname": "回血盾",
-    "displayName": "锡德里克"
+    "displayName": "锡德里克",
+    "rarity": 4
   },
   {
     "id": "hero-36",
@@ -826,7 +861,8 @@
     ],
     "sourcePage": 40,
     "nickname": "尤金",
-    "displayName": "尤金"
+    "displayName": "尤金",
+    "rarity": 4
   },
   {
     "id": "hero-37",
@@ -848,7 +884,8 @@
     ],
     "sourcePage": 41,
     "nickname": "奶骑",
-    "displayName": "海叶森思"
+    "displayName": "海叶森思",
+    "rarity": 4
   },
   {
     "id": "hero-38",
@@ -871,7 +908,8 @@
     ],
     "sourcePage": 42,
     "nickname": "石头",
-    "displayName": "沙默斯"
+    "displayName": "沙默斯",
+    "rarity": 4
   },
   {
     "id": "hero-39",
@@ -893,7 +931,8 @@
     ],
     "sourcePage": 43,
     "nickname": "灵魂弓",
-    "displayName": "阿纳托尔"
+    "displayName": "阿纳托尔",
+    "rarity": 4
   },
   {
     "id": "hero-40",
@@ -916,7 +955,8 @@
     ],
     "sourcePage": 44,
     "nickname": "蓝弩",
-    "displayName": "塞思"
+    "displayName": "塞思",
+    "rarity": 4
   },
   {
     "id": "hero-41",
@@ -939,7 +979,8 @@
     ],
     "sourcePage": 45,
     "nickname": "苍蝇",
-    "displayName": "特里姆"
+    "displayName": "特里姆",
+    "rarity": 4
   },
   {
     "id": "hero-42",
@@ -961,7 +1002,8 @@
     ],
     "sourcePage": 46,
     "nickname": "绿骑",
-    "displayName": "柏勒洛丰"
+    "displayName": "柏勒洛丰",
+    "rarity": 4
   },
   {
     "id": "hero-43",
@@ -983,7 +1025,8 @@
     ],
     "sourcePage": 47,
     "nickname": "女火",
-    "displayName": "玛莉·瑞德"
+    "displayName": "玛莉·瑞德",
+    "rarity": 4
   },
   {
     "id": "hero-44",
@@ -1006,7 +1049,8 @@
     ],
     "sourcePage": 48,
     "nickname": "狂战士",
-    "displayName": "朗纳尔"
+    "displayName": "朗纳尔",
+    "rarity": 4
   },
   {
     "id": "hero-45",
@@ -1028,7 +1072,8 @@
     ],
     "sourcePage": 49,
     "nickname": "复活",
-    "displayName": "哲罗姆"
+    "displayName": "哲罗姆",
+    "rarity": 4
   },
   {
     "id": "hero-46",
@@ -1051,7 +1096,8 @@
     ],
     "sourcePage": 50,
     "nickname": "奶泉",
-    "displayName": "曼托"
+    "displayName": "曼托",
+    "rarity": 4
   },
   {
     "id": "hero-47",
@@ -1074,7 +1120,8 @@
     ],
     "sourcePage": 51,
     "nickname": "黑矛",
-    "displayName": "阿喀琉斯"
+    "displayName": "阿喀琉斯",
+    "rarity": 4
   },
   {
     "id": "hero-48",
@@ -1096,7 +1143,8 @@
     ],
     "sourcePage": 52,
     "nickname": "阿三",
-    "displayName": "萨拉丁"
+    "displayName": "萨拉丁",
+    "rarity": 4
   },
   {
     "id": "hero-49",
@@ -1118,7 +1166,8 @@
     ],
     "sourcePage": 53,
     "nickname": "大帝",
-    "displayName": "查理大帝"
+    "displayName": "查理大帝",
+    "rarity": 4
   },
   {
     "id": "hero-50",
@@ -1140,7 +1189,8 @@
     ],
     "sourcePage": 54,
     "nickname": "四段",
-    "displayName": "埃纳尔"
+    "displayName": "埃纳尔",
+    "rarity": 4
   },
   {
     "id": "hero-51",
@@ -1163,7 +1213,8 @@
     ],
     "sourcePage": 55,
     "nickname": "苹果弓",
-    "displayName": "威廉·退尔"
+    "displayName": "威廉·退尔",
+    "rarity": 4
   },
   {
     "id": "hero-52",
@@ -1185,7 +1236,8 @@
     ],
     "sourcePage": 56,
     "nickname": "蛮女",
-    "displayName": "佩蒂弗"
+    "displayName": "佩蒂弗",
+    "rarity": 4
   },
   {
     "id": "hero-53",
@@ -1208,7 +1260,8 @@
     ],
     "sourcePage": 57,
     "nickname": "大表哥",
-    "displayName": "坎特洛"
+    "displayName": "坎特洛",
+    "rarity": 4
   },
   {
     "id": "hero-54",
@@ -1230,7 +1283,8 @@
     ],
     "sourcePage": 58,
     "nickname": "蛮法",
-    "displayName": "巴富特"
+    "displayName": "巴富特",
+    "rarity": 4
   },
   {
     "id": "hero-55",
@@ -1253,7 +1307,8 @@
     ],
     "sourcePage": 59,
     "nickname": "面具弓",
-    "displayName": "帕里斯"
+    "displayName": "帕里斯",
+    "rarity": 4
   },
   {
     "id": "hero-56",
@@ -1275,7 +1330,8 @@
     ],
     "sourcePage": 60,
     "nickname": "飞马妹",
-    "displayName": "艾琳"
+    "displayName": "艾琳",
+    "rarity": 4
   },
   {
     "id": "hero-57",
@@ -1298,7 +1354,8 @@
     ],
     "sourcePage": 61,
     "nickname": "飞马哥",
-    "displayName": "莱弗蒂"
+    "displayName": "莱弗蒂",
+    "rarity": 4
   },
   {
     "id": "hero-58",
@@ -1321,7 +1378,8 @@
     ],
     "sourcePage": 62,
     "nickname": "猴子",
-    "displayName": "美猴王"
+    "displayName": "美猴王",
+    "rarity": 4
   },
   {
     "id": "hero-59",
@@ -1344,7 +1402,8 @@
     ],
     "sourcePage": 63,
     "nickname": "瘟疫弹",
-    "displayName": "利利克罗普"
+    "displayName": "利利克罗普",
+    "rarity": 4
   },
   {
     "id": "hero-60",
@@ -1366,7 +1425,8 @@
     ],
     "sourcePage": 64,
     "nickname": "骷髅法",
-    "displayName": "戴莉亚"
+    "displayName": "戴莉亚",
+    "rarity": 4
   },
   {
     "id": "hero-61",
@@ -1389,7 +1449,8 @@
     ],
     "sourcePage": 65,
     "nickname": "诅咒火",
-    "displayName": "布卢伊特"
+    "displayName": "布卢伊特",
+    "rarity": 4
   },
   {
     "id": "hero-62",
@@ -1412,7 +1473,8 @@
     ],
     "sourcePage": 66,
     "nickname": "塔罗",
-    "displayName": "塔普斯特"
+    "displayName": "塔普斯特",
+    "rarity": 4
   },
   {
     "id": "hero-63",
@@ -1436,7 +1498,8 @@
     ],
     "sourcePage": 67,
     "nickname": "崔莹",
-    "displayName": "崔莹"
+    "displayName": "崔莹",
+    "rarity": 4
   },
   {
     "id": "hero-64",
@@ -1458,7 +1521,8 @@
     ],
     "sourcePage": 68,
     "nickname": "蚊子",
-    "displayName": "乙支文德"
+    "displayName": "乙支文德",
+    "rarity": 4
   },
   {
     "id": "hero-65",
@@ -1481,7 +1545,8 @@
     ],
     "sourcePage": 69,
     "nickname": "棒子弓",
-    "displayName": "金庾信"
+    "displayName": "金庾信",
+    "rarity": 4
   },
   {
     "id": "hero-66",
@@ -1503,7 +1568,8 @@
     ],
     "sourcePage": 70,
     "nickname": "拿破仑",
-    "displayName": "拿破仑"
+    "displayName": "拿破仑",
+    "rarity": 4
   },
   {
     "id": "hero-67",
@@ -1526,7 +1592,8 @@
     ],
     "sourcePage": 71,
     "nickname": "麻风王",
-    "displayName": "鲍德温四世"
+    "displayName": "鲍德温四世",
+    "rarity": 4
   },
   {
     "id": "hero-68",
@@ -1549,7 +1616,8 @@
     ],
     "sourcePage": 72,
     "nickname": "淡定哥",
-    "displayName": "君士坦丁"
+    "displayName": "君士坦丁",
+    "rarity": 4
   },
   {
     "id": "hero-69",
@@ -1572,7 +1640,8 @@
     ],
     "sourcePage": 73,
     "nickname": "VVA",
-    "displayName": "薇薇安"
+    "displayName": "薇薇安",
+    "rarity": 4
   },
   {
     "id": "hero-70",
@@ -1595,7 +1664,8 @@
     ],
     "sourcePage": 74,
     "nickname": "菠萝",
-    "displayName": "马可波罗"
+    "displayName": "马可波罗",
+    "rarity": 4
   },
   {
     "id": "hero-71",
@@ -1619,7 +1689,8 @@
     ],
     "sourcePage": 75,
     "nickname": "狮子",
-    "displayName": "狮心王理查德"
+    "displayName": "狮心王理查德",
+    "rarity": 4
   },
   {
     "id": "hero-72",
@@ -1641,6 +1712,7 @@
     ],
     "sourcePage": 76,
     "nickname": "摩根",
-    "displayName": "摩根·勒·菲"
+    "displayName": "摩根·勒·菲",
+    "rarity": 4
   }
 ]

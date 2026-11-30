@@ -1,0 +1,148 @@
+/* Campaign map and shared exit hardware */
+#screenHost {flex:1}
+.map-world {width:min(100%,200dvh)}
+.map-dock {position:absolute;right:1.3%;bottom:1.6%;display:flex;align-items:flex-end;gap:clamp(2px,.55cqw,9px);z-index:5}
+.map-dock[hidden],[hidden].study-detail,[hidden].lineup-sheet {display:none}
+.map-dock button {position:relative;width:clamp(44px,5.4cqw,82px);height:clamp(44px,5.1cqw,78px);display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:end;background:linear-gradient(155deg,#735a39ed,#30271fee 60%);border:2px ridge #a88a54;border-radius:42% 42% 6px 6px;box-shadow:0 2px 4px #302215b5,inset 0 0 0 1px #35281b;color:#f3dfb0;padding:1px 2px 2px;line-height:1}
+.map-dock img {min-height:0;width:84%;height:100%;object-fit:contain;filter:drop-shadow(0 1px 2px #170f08)}
+.map-dock span {font:bold clamp(10px,1.04cqw,16px)/1.1 "KaiTi","SimSun",serif;letter-spacing:.12em;text-shadow:0 1px #1e160f}
+.map-dock button:hover,.map-dock button:focus-visible {border-color:#ffe2a5;transform:translateY(-2px)}
+.map-hud .player-ribbon {background:linear-gradient(110deg,#31271eec,#4c3628ef 60%,#30251cdb);border-color:#a58956}
+.map-hud .level-medal {position:relative;isolation:isolate;aspect-ratio:1;width:clamp(44px,5.3cqw,79px);height:auto;border:0;background:transparent url('assets/council/level.webp') center/100% 100% no-repeat;box-shadow:none;font:bold clamp(16px,1.8cqw,29px)/1 Georgia,serif;color:#fff1c3}
+.xp-rim {position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#705b3b;stroke-width:4;transform:rotate(-90deg);pointer-events:none}
+#lordArc {stroke:#ffd679;transition:stroke-dasharray .45s ease}
+.screen-head > .home-button {order:20;margin:0 0 0 5px!important;width:clamp(32px,3.5vw,46px);height:clamp(32px,3.5vw,46px);display:grid;place-content:center;line-height:1;color:#f7dcad;background:radial-gradient(circle at 35% 24%,#7d5841,#422a22 75%);border:3px double #ab8d60;border-radius:50%;font:700 24px/1 Georgia,serif;box-shadow:0 2px 4px #1e140d;text-shadow:0 1px #27170f}
+#legionView .home-button {margin-left:auto!important}
+#tavernView,#barracksView,#inventoryView,#academyView,#legionView {border-color:#3d3025}
+#tavernView .screen-head,#barracksView .screen-head,#inventoryView .screen-head,#academyView .screen-head,#legionView .screen-head {background:linear-gradient(95deg,#30251cde,#453326b8,#261c16eb);border-bottom:3px double #a18150}
+#legionView .screen-head .plain-title {order:0}
+#tavernView {width:min(100%,172dvh)}
+/* The original counter surface is painted at just under two-thirds of the background height. */
+#tavernView .tavern-shop {padding:0 2% 1%;min-height:0;overflow:auto;gap:0}
+#tavernView .shelf-scene {flex:1 1 auto;min-height:160px;background-size:100% 100%;background-position:center}
+#tavernView .shelf-title,#tavernView .shelf-rail {display:none}
+#tavernView .tavern-candidates {position:absolute;inset:0;align-items:stretch;height:100%;padding:0 3%;gap:3%}
+#tavernView .tavern-candidate {height:100%;position:relative;display:block}
+#tavernView .hero-on-shelf {left:50%;bottom:34%;height:62%;width:96%;max-height:none;max-width:none;object-fit:contain;object-position:center bottom;transform:translateX(-50%)}
+#tavernView .candidate-plaque {position:absolute;bottom:2%;left:1%;width:98%;height:28%;max-height:93px;min-height:0;border-width:5px;display:grid;grid-template-columns:1fr auto;align-content:center;align-items:center;padding:2px 4px;gap:0 3px}
+#tavernView .candidate-plaque b {grid-column:1/-1;font-size:clamp(11px,1.5vw,20px)}
+#tavernView .candidate-plaque small {display:none}
+#tavernView .candidate-plaque .stars {font-size:clamp(9px,1.3vw,17px);letter-spacing:0}
+#tavernView .candidate-plaque button {width:auto;min-height:22px;font-size:clamp(10px,1.1vw,15px);margin:0;padding:1px 5px}
+#tavernView .refresh-title {height:20px;min-height:20px}
+#tavernView .refresh-grid {flex:0 0 clamp(62px,12.5vh,108px);min-height:0;gap:1%}
+#tavernView .refresh-card {border:2px ridge #92744e;border-radius:5px;background:linear-gradient(145deg,#624732,#33271f);color:#ebd1a3;padding:3px 5px;gap:1px}
+#tavernView .refresh-card>b {font-size:clamp(12px,1.45vw,19px)}
+#tavernView .refresh-card>small {color:#c8b18c;font-size:clamp(9px,.95vw,13px)}
+#tavernView .refresh-card button {min-height:23px;padding:2px 4px;font-size:clamp(10px,1.1vw,15px)}
+/* Dark period cabinetry; keep real portraits and equipment on unbroken material. */
+#barracksView {background-image:linear-gradient(#2c201c55,#26191083),url('assets/painted/barracks-hall.webp')}
+#barracksView .barracks-tabs {gap:4px;padding-block:2px;background:linear-gradient(90deg,#35291dd4,#2d2119e6);border-bottom:1px solid #9b7848}
+#barracksView .barracks-tabs button {border:1px solid #8b704d;border-radius:4px 4px 1px 1px;background:linear-gradient(#5a442f,#382c21);color:#dac39d;text-shadow:0 1px #21180e;font-family:"KaiTi","SimSun",serif}
+#barracksView .barracks-tabs button.active {background:linear-gradient(#83613a,#5b3f28);color:#ffdf9d;box-shadow:inset 0 -3px #c7a565}
+#barracksView .owned-hero-list,#barracksView .hero-details,#barracksView .hero-showcase,.reserve-list {scrollbar-width:thin;scrollbar-color:#997a52 #35291f}
+#barracksView .owned-hero {background:linear-gradient(110deg,#392c21,#634a33);color:#ebd6ad;border-color:#856646;box-shadow:inset 0 0 0 1px #4d3928}
+#barracksView .owned-hero.active {outline-color:#bc985d;background:linear-gradient(110deg,#5c4129,#795839)}
+#barracksView .owned-hero b {color:#efdbb4;text-shadow:0 1px #2b211a}
+#barracksView .hero-showcase {border-color:#826442;box-shadow:inset 0 0 22px #211810,0 3px 6px #281c13;background:linear-gradient(0deg,#32251af7,#392a1de6 32%,#33271b44 70%),url('assets/painted/barracks-hall.webp') center/auto 100%;color:#ebd6af}
+#barracksView .hero-details {background:radial-gradient(ellipse at 45% 15%,#5d4835,#392c22 80%);border-color:#937651;box-shadow:inset 0 0 20px #23180e70;color:#efdab5}
+#barracksView :is(.showcase-name,.paper-panel-title,.active-skill-name,.detail-heading,.gear-caption,.unlock-copy,.skill-description,.detail-card,.effect-list,.hero-level-line,.troop-controls p,.hero-details h3) {color:#f2dbb0;text-shadow:0 1px #2f241a}
+#barracksView .paper-panel-title {background:linear-gradient(90deg,transparent,#86613a65,transparent);border-color:#987a52}
+#barracksView :is(.cost-line,.quiet,.skill-reference,.detail-card small,.hero-details>p,.stat-medallions small) {color:#d5bc96}
+#barracksView :is(.skill-metrics span[data-metric],.gear-slot,.gear-choice,.troop-controls p,.skill-description) {background:linear-gradient(120deg,#644d37,#463627);border-color:#93754f;color:#efdbb6;box-shadow:none}
+#barracksView .skill-metrics span[data-metric] b,#barracksView .gear-choice em {color:#f1d4a0}
+#barracksView .stat-medallions .ui-icon,.study-metrics .ui-icon {background:transparent;border:0;clip-path:none;box-shadow:none;object-fit:contain}
+#barracksView .stat-medallions b {background:#49392a;color:#f5daad;border-color:#937651}
+#barracksView .skill-metrics [data-metric="damage"],#barracksView .skill-metrics [data-metric="hits"] {--metric:url('assets/reference-ui/attack.png')!important}
+#barracksView .skill-metrics [data-metric="heal"] {--metric:url('assets/reference-ui/heart.png')!important}
+#barracksView .gear-slot.selected {outline-color:#d3ac6b}
+#barracksView .gear-choice span,#barracksView .gear-slot b {color:#eed5ae}
+/* Seven lectern tabs and a single folding detail sheet. */
+.study {flex:1;min-height:0;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0 3% clamp(9px,3vh,30px)}
+.study-ledger {flex:none;width:min(94%,920px);position:relative;z-index:1}
+.study-stock {display:flex;align-items:center;gap:5px;width:max-content;color:#eddaaf;background:#30261bdb;border:1px solid #9b7c51;border-radius:5px;padding:2px 8px;margin:0 0 5px;font-size:clamp(10px,1vw,14px)}
+.study-stock img {width:23px;height:24px;object-fit:contain}
+.study-projects {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(2px,.7vw,9px)}
+.study-project {min-width:0;text-align:center;background:linear-gradient(165deg,#5e4634d8,#261c16e6);border:2px ridge #a3875a;border-radius:13px 13px 4px 4px;box-shadow:0 3px 5px #1c1713b5;overflow:hidden}
+.study-project.selected {border-color:#f0cb83;box-shadow:0 0 0 1px #d0a65c}
+.study-pick,.study-raise {border:0;background:none;color:#efdbb6;text-shadow:0 1px #332416}
+.study-pick {width:100%;display:grid;justify-items:center;gap:1px;padding:3px 0}
+.study-pick img {width:100%;height:clamp(40px,8vh,74px);object-fit:contain;filter:drop-shadow(0 2px 2px #261a12)}
+.study-pick b {font:700 clamp(11px,1.2vw,17px)/1.12 "KaiTi","SimSun",serif}
+.study-pick small,.study-detail small {font-size:clamp(9px,.85vw,12px);color:#d4ba8e}
+.study-raise {width:100%;padding:2px;border-top:1px solid #8e724b;background:#5c452bcc;font-size:clamp(10px,.95vw,14px);min-height:22px}
+.study-raise:hover {background:#876640}
+.study-detail {position:absolute;bottom:calc(clamp(40px,8vh,74px) + clamp(9px,3vh,30px) + 88px);right:max(6%,calc((100% - 920px)/2));width:min(350px,82%);max-height:calc(100% - 160px);overflow:auto;background:linear-gradient(120deg,#382b20ee,#281f19f2);border:3px double #b49968;border-radius:7px;padding:9px 12px;color:#eedbb6;box-shadow:0 5px 18px #1e160fb5;z-index:2}
+.study-detail header,.study-detail footer {display:flex;align-items:center;gap:9px}.study-detail header>img {width:45px;height:45px;object-fit:contain}.study-detail h2 {font:700 19px "KaiTi","SimSun",serif;color:#f3ddae;margin:0}.study-detail header button {margin-left:auto;align-self:flex-start;background:none;border:0;color:#e3cba2;font-size:22px}
+.study-detail p {font-size:12px;margin:6px 0}.study-metrics {display:flex;gap:6px}.study-metrics>div {display:grid;grid-template-columns:23px 1fr;align-items:center;font-size:12px;gap:0 3px}.study-metrics img {grid-row:span 2;width:23px;height:23px}.study-metrics em {grid-column:2;color:#c1d49d;font-size:10px}.study-detail footer {border-top:1px solid #826748;justify-content:space-between;margin-top:6px;padding-top:5px;font-size:12px}.study-detail footer button {min-height:24px}
+
+/* Muster folio: roster and single sheet in camp, facing sheets at the encounter. */
+#formationView {background:#483727 url('assets/painted/muster-yard.webp') center/cover;isolation:isolate}
+#formationView.active {display:flex;align-items:center;flex-direction:column}
+#formationView .formation-head {height:clamp(48px,8vh,75px);min-height:48px;width:100%;flex-shrink:0;gap:clamp(3px,1vw,16px);background:linear-gradient(90deg,#32251be6,#563c25d9,#291f18e8);border-bottom:3px double #b18e56}
+#formationView .formation-head .hall-title {width:clamp(106px,19%,220px);font-size:clamp(20px,3.8vh,34px)}
+.squad-tabs {display:flex;gap:3px}.squad-tabs button,.order-command .muster-switch button {color:#e1c8a0;background:linear-gradient(#745438,#412c1d);border:2px ridge #987551;border-radius:5px;font:700 clamp(11px,1.4vw,19px) "KaiTi","SimSun",serif;padding:4px clamp(5px,1.4vw,24px)}
+.squad-tabs button[aria-pressed="true"],.order-command .muster-switch button.active {background:linear-gradient(#543b25,#2d2119);color:#ffd17b;border-color:#b59561}
+#formationCount {margin-left:auto;white-space:nowrap;color:#f3dfb4;font:bold clamp(12px,1.4vw,19px) Georgia,serif}
+.orders-layout {min-height:0;flex:1;width:min(95%,1050px);padding:clamp(4px,2vh,23px) 0;display:grid;grid-template-columns:minmax(150px,32%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"roster ally" "roster commands";gap:0 5px;position:relative}
+.reserve-ledger,.lineup-sheet,.order-command {border:4px ridge #785638;box-shadow:0 3px 8px #1b110bb3}
+.reserve-ledger {grid-area:roster;min-height:0;display:flex;flex-direction:column;background:linear-gradient(100deg,#37271e,#4d3829 55%,#2c2019);border-radius:8px}
+.ledger-heading,.ledger-foot,.lineup-sheet footer,.lineup-sheet header {font-family:"KaiTi","SimSun",serif;font-weight:700}
+.ledger-heading,.ledger-foot {padding:7px;text-align:center;background:#35271f;color:#dfbc82;line-height:1.1}.ledger-heading {border-bottom:2px solid #836441;color:#f4d8a4}.ledger-foot {font-size:12px;border-top:1px solid #806240}
+.reserve-list {flex:1;min-height:0;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:8px}
+.reserve-hero {flex:none;display:grid;grid-template-columns:minmax(40px,31%) 1fr;position:relative;align-items:center;background:linear-gradient(110deg,#806342,#d2b58b 43%,#ac8d61);border:3px ridge #785638;border-radius:6px;padding:2px;min-height:62px;color:#473220;text-align:center}
+.reserve-hero.selected {outline:2px solid #f0c779;outline-offset:-2px}.reserve-hero i {position:relative;align-self:stretch}.reserve-hero i img {width:100%;height:54px;object-fit:contain}.reserve-hero i small {position:absolute;bottom:0;left:0;right:0;background:#503c29e8;color:#f4deaf;font:700 10px Georgia}
+.reserve-hero>span {display:grid;justify-items:center;gap:3px}.reserve-hero>span b {font:700 clamp(11px,1.3vw,18px) "SimSun",serif}.reserve-hero .stars {font-size:12px}.reserve-hero>em {font:9px "SimSun",serif;position:absolute;right:3px;bottom:2px;color:#503920}
+.lineup-sheet {grid-area:ally;min-height:0;min-width:0;display:flex;flex-direction:column;padding:4px clamp(3px,1.25vw,20px);border-radius:9px;background:radial-gradient(ellipse at 48% 38%,#eed6a9 0%,#dec196 58%,#b79062 99%);color:#4d3421;box-shadow:inset 0 0 15px #986b46,0 3px 8px #26180e}
+.lineup-sheet header,.lineup-sheet footer {flex:none;display:flex;align-items:center;justify-content:space-between;padding:3px 5px;border-bottom:1px solid #956e48;font-size:clamp(11px,1.3vw,17px)}
+.lineup-sheet header small {font-size:10px;color:#6c543b}.lineup-sheet footer {justify-content:center;border:0;border-top:1px solid #916c45;color:#533b23}
+.order-slots {flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(7,minmax(0,1fr));padding:3px 6%;gap:0}
+.order-cell {container-type:size;position:relative;display:grid;place-items:center;padding:0;border:0;background:transparent;min-width:0;min-height:0;isolation:isolate}
+.order-cell::before,.order-cell::after {content:"";position:absolute;z-index:-1;background:#825d36;box-shadow:inset 0 1px #d1a975;pointer-events:none}
+.order-cell:not(:nth-child(4n))::before {left:50%;top:49%;width:102%;height:4px}
+.order-cell:not(:nth-last-child(-n+4))::after {left:49%;top:50%;width:4px;height:102%}
+.order-cell i {width:min(82cqw,80cqh,74px);height:min(82cqw,80cqh,74px);position:relative;display:grid;place-items:center;border:3px ridge #8c633a;border-radius:50%;background:radial-gradient(circle at 40% 30%,#907759,#4b3327 75%);box-shadow:0 0 0 1px #472f1e}
+.order-cell.vacant i {background:radial-gradient(circle at 35% 23%,#dde392,#9fb757 53%,#5b7139 84%);color:#69813d;font:900 min(44cqh,35cqw,37px)/1 Georgia}
+.order-cell.enemy-vacant i {background:radial-gradient(circle at 40% 27%,#584234,#31251e 75%)}
+.order-cell img {position:absolute;inset:-12% -12% 0;width:124%;height:116%;object-fit:contain;filter:drop-shadow(0 1px 1px #20150f)}
+.order-cell small {position:absolute;bottom:0;left:4%;right:4%;max-width:89px;justify-self:center;width:92%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:linear-gradient(#ebd3a7,#caaa79);border:1px solid #89653d;border-radius:3px;color:#4a3023;text-shadow:none;text-align:center;font:bold clamp(8px,.88vw,13px)/1.08 "SimSun",serif}
+.order-cell em {display:block;font:700 .85em/1 Georgia}.order-cell.selected i {outline:3px solid #c38f32;outline-offset:1px}
+.order-command {grid-area:commands;min-height:0;min-width:0;background:linear-gradient(145deg,#59412d,#33251c);border-radius:6px;display:flex;align-items:center;justify-content:space-around;gap:4px;padding:4px}
+.order-command button {min-height:25px;font-size:clamp(10px,1vw,15px);padding:3px 6px}.order-command .muster-switch {display:flex;align-items:center}.order-command .muster-switch button {padding:3px 6px;font-size:clamp(10px,1vw,15px)}.unit-orders {display:flex;gap:3px}
+.order-command #formationSelection {font-size:11px;color:#eed5aa;text-align:center}.order-command #formationSelection:empty {display:none}
+#formationView:not(.comparing) .command-banner,#formationView:not(.comparing) #openReserves,#formationView:not(.comparing) #cancelOrders,#hideReserves {display:none}
+.comparing .orders-layout {grid-template-areas:"ally commands enemy";grid-template-columns:minmax(0,1fr) clamp(115px,16.5%,170px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:clamp(3px,.6vw,9px);width:min(97%,1120px)}
+.comparing .reserve-ledger,.comparing .squad-tabs {display:none}.comparing.show-reserves .reserve-ledger {position:absolute;display:flex;top:1%;bottom:1%;left:0;width:clamp(190px,38%,350px);z-index:5}
+.comparing #hideReserves {display:block;float:right;background:none;color:#ead6ac;border:0;cursor:pointer}
+.comparing .enemy-sheet {grid-area:enemy}.enemy-sheet .order-cell img {transform:scaleX(-1)}
+.comparing .order-command {align-self:center;display:grid;justify-content:stretch;gap:5px}.comparing .unit-orders button {flex:1}.comparing .unit-orders {width:100%}
+.command-banner {display:grid;justify-items:center;align-content:center;padding:9px 3px 15px;background:linear-gradient(90deg,#60251f,#873b2d 53%,#5e241d);border:2px ridge #ab814b;clip-path:polygon(0 0,100% 0,100% 91%,52% 100%,0 91%);color:#f0cd95;text-align:center;font-family:"KaiTi","SimSun",serif}
+.command-banner img {width:54px;height:52px;object-fit:contain}.command-banner b {font-size:clamp(12px,1.4vw,19px)}.command-banner small {font-size:11px}
+#formationFight {background:linear-gradient(#976638,#5e3922);color:#ffe4ae}
+#formationView:not(.troop-display) .occupied i {overflow:hidden}
+#formationView:not(.troop-display) .occupied i img {inset:-4% auto auto -29%;width:158%;height:153%;object-position:center top}
+#formationView:not(.comparing) #saveFormation {min-width:13%;margin-left:auto;padding-inline:12px;background:linear-gradient(#966c41,#614327);color:#ffe4af}
+#tavernView .refresh-card>b {color:#f7dfab;text-shadow:0 1px #2c2016}
+#barracksView .skill-trigger {background:#463626;color:#ead3a8;border-color:#8e724f}
+#barracksView .deployed-stamp {color:#efd59e;text-shadow:0 1px 2px #21170c}
+#barracksView .troop-illustration b,#barracksView .promotion-panel {background:#473627;color:#f1d9ac;border-color:#96754c}
+#barracksView .detail-subtabs button {color:#d6c09b;background:#4d3928}
+#barracksView .detail-subtabs button.active {color:#ffe2ac;background:#765638}
+#barracksView .effect-unlocked {color:#c4d89f}
+@media(max-height:530px) {
+ #tavernView .screen-head,#barracksView .screen-head,#inventoryView .screen-head,#academyView .screen-head {min-height:40px;height:40px;padding-block:2px}
+ #tavernView .section-tabs {height:25px;min-height:25px}
+ #tavernView .tavern-shop {padding:0 2% 3px}#tavernView .refresh-title {min-height:15px;height:15px;font-size:10px}#tavernView .refresh-grid {flex-basis:59px}#tavernView .refresh-card {padding:1px 3px}#tavernView .refresh-card button {min-height:19px;padding:0 3px}
+ #tavernView .candidate-plaque {border-width:3px;padding:1px 3px;max-height:50px}
+ .study {padding-bottom:5px}.study-ledger {width:92%}.study-pick img {height:38px}.study-stock {margin-bottom:2px}.study-stock img {height:17px;width:18px}
+ .study-detail {bottom:112px;max-height:calc(100% - 117px);padding:5px 9px}.study-detail header>img {width:28px;height:28px}.study-detail h2 {font-size:15px}.study-detail p {margin:3px 0}
+ .orders-layout,.comparing .orders-layout {padding-block:3px}.reserve-hero {min-height:41px}.reserve-hero i img {height:37px}.reserve-list {gap:4px;padding:4px}
+ .order-cell i {border-width:2px}.order-cell small {font-size:8px}.order-cell em {display:inline;margin-left:2px}
+ .comparing .order-command {gap:3px}.command-banner {padding:2px 3px 8px}.command-banner img {width:30px;height:28px}.order-command button {padding:2px 4px;min-height:22px}.ledger-heading,.ledger-foot {padding:4px}
+}
+@media (max-width:620px) {
+ .orders-layout {width:99%;grid-template-columns:29% minmax(0,1fr);gap:2px}.order-command {flex-wrap:wrap}.comparing .orders-layout {grid-template-columns:minmax(0,1fr) minmax(70px,18%) minmax(0,1fr)}.order-slots {padding-inline:0}.lineup-sheet {padding-inline:2px}.comparing .unit-orders {flex-wrap:wrap}.reserve-hero {grid-template-columns:1fr}.reserve-hero>em {display:none}.reserve-hero i img {height:35px}.reserve-hero i small {width:36px}
+ .study {padding-inline:1%}.study-ledger {width:98%}.study-projects {gap:1px}.study-pick b {font-size:10px}.study-pick img {height:34px}.study-project {border-width:1px}
+ .map-dock {right:1%;gap:1px}.map-dock button {width:clamp(27px,7.2cqw,42px);height:clamp(31px,8cqw,45px)}.map-dock span {font-size:9px}.screen-head>.home-button {width:30px;height:30px}
+}
+

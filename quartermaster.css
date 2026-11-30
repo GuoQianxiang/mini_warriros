@@ -1,0 +1,38 @@
+/* Inventory, muster and report controls share the timber, iron and parchment of the reference pages. */
+#bottomNav[hidden], #formationFight[hidden], #saveFormation[hidden] {display:none}
+.resource-pill i .wallet-icon {width:clamp(19px,2.1vw,32px);height:clamp(19px,2.1vw,32px);object-fit:contain;margin:0}
+.gear-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:8px 0}
+.gear-slot,.gear-choice {color:#47331d;background:linear-gradient(150deg,#f3e2b9,#cdb287);border:1px solid #9b7952;border-radius:5px;box-shadow:inset 0 0 0 2px #e5cda1}
+.gear-slot {min-width:0;display:grid;justify-items:center;gap:2px;padding:4px}
+.gear-slot.selected {border-color:#73521e;background:#f3dfa3;outline:2px solid #ae873f;outline-offset:-3px}
+.gear-slot img,.gear-choice img {width:clamp(30px,3.4vw,56px);height:clamp(30px,3.4vw,56px);object-fit:contain}
+.gear-slot small,.gear-choice small {font-size:10px}.empty-socket {font:22px Georgia;color:#9c8052;padding:5px}
+.gear-caption,.gear-choice {display:flex;align-items:center;justify-content:space-between;gap:6px}
+.gear-caption {margin:9px 0;border-top:1px solid #ab8c5a;padding:8px 0 0}.gear-caption button {font-size:11px}
+.gear-choice {width:100%;padding:5px 8px;margin:4px 0;text-align:left}.gear-choice span {flex:1;display:grid}.gear-choice em {font-size:11px;color:#684a28}
+.item-stars {color:#f4c55d;letter-spacing:.07em;text-shadow:0 1px 1px #3e2917;font:700 12px Georgia;line-height:1}
+.inventory-slot .item-stars {position:absolute;bottom:3px;left:3px;right:auto;top:auto;pointer-events:none;background:none;line-height:1}
+.inventory-detail>.item-stars {display:block;text-align:center;font-size:20px;margin:6px auto}.item-portrait .equipment-art,.inventory-slot .equipment-art {width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 2px 2px #604b324e)}
+.academy-confirm {text-align:center;background:#e1c99a url('assets/reference-ui/paper.png') center/cover;color:#452f1c}
+#academyQuote {display:flex;align-items:center;justify-content:center;gap:22px;margin:18px}
+#academyQuote>div {display:grid;justify-items:center;gap:5px}#academyQuote img {width:55px;height:55px;object-fit:contain}
+.academy-confirm footer {display:flex;justify-content:center;gap:10px}.no-visitors {color:#f4e3ba;text-shadow:0 2px 3px #281a12;background:#33251acb;padding:10px}
+.formation-view.active {display:flex;flex-direction:column}.formation-head {flex:none}.muster-layout {flex:1;display:grid;grid-template-columns:minmax(0,4fr) minmax(115px,1fr);gap:clamp(6px,1.5vw,22px);max-width:1140px;width:96%;align-self:center;min-height:0;padding:7px 0;position:relative}
+.muster-board {display:flex;flex-direction:column;min-height:0;padding:4px 10px 8px;border:3px double #b59657;background:linear-gradient(90deg,#233a2cb3,#44543aa8);box-shadow:0 3px 12px #211b13;border-radius:6px}
+.muster-compass {display:flex;justify-content:space-between;color:#edd7a6;font:700 clamp(9px,1vw,14px) serif;border-bottom:1px solid #baa16b80;padding:2px 4px}
+.muster-slots {flex:1;min-height:0;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,minmax(0,1fr));gap:3px;padding-top:3px}
+.muster-cell {position:relative;min-height:0;border:1px solid #c5b38365;border-radius:4px;background:linear-gradient(145deg,#7d86672e,#1e352d81);color:#e4d7ab;display:grid;place-items:center;overflow:hidden}
+.muster-cell.selected,.bench-hero.selected {outline:2px solid #f9d785;outline-offset:-2px;background:#777952a6}
+.muster-cell img {position:absolute;width:95%;height:85%;top:0;object-fit:contain;filter:drop-shadow(1px 2px 1px #282819)}.muster-cell small {position:absolute;bottom:0;left:0;right:0;font-size:clamp(7px,.78vw,11px);color:#f8edbf;background:#32291cbb;text-shadow:0 1px #281e15;white-space:nowrap}
+.muster-cell.locked {opacity:.4}.muster-tools {overflow:auto;display:flex;flex-direction:column;align-items:stretch;gap:4px;justify-content:safe center;background:#35271de6;border:3px double #987e52;border-radius:6px;padding:6px 9px}.muster-tools button {min-height:25px;font-size:clamp(9px,1vw,14px)}.muster-switch {display:flex}.muster-switch button {flex:1}
+.muster-switch button,.report-topline button,.report-tabs button {background:#433323;color:#e5cea4;border:1px solid #9e804e;padding:4px 8px;border-radius:3px}.muster-switch .active,.report-tabs .active,.report-topline .active {background:#d8bb85;color:#3f2b16;box-shadow:inset 0 0 0 1px #f4dfaa}
+#formationSelection {display:grid;justify-items:center;color:#e7cda7;font-size:12px;gap:2px}#formationSelection img {width:65px;height:62px;object-fit:contain}
+.formation-bench {flex:none;height:clamp(67px,16vh,120px)}.formation-bench .bench-list {overflow-x:auto;height:calc(100% - 20px);align-items:stretch}.formation-bench .bench-hero {height:100%;min-width:57px}.formation-bench .bench-hero img {min-height:0;max-height:74%;object-fit:contain}
+.battle-result>div {width:min(94%,720px);max-width:720px}
+.report-topline,.report-heading {display:flex;align-items:center;justify-content:space-between;gap:8px;color:#efd9b1}
+.report-topline {font-size:11px}.report-tabs {display:flex;gap:3px;flex-wrap:wrap;margin:8px 0}.report-tabs button {font-size:11px}
+.report-explain {text-align:left;color:#cab58d;margin:4px 0}.report-heading {border-top:1px solid #9a7e4e;padding:5px 0}
+.report-ranking {list-style:none;padding:0;margin:4px 0 7px;max-height:19vh;overflow:auto}.report-ranking li {display:grid;grid-template-columns:minmax(80px,1fr) 3fr minmax(55px,1fr);gap:7px;align-items:center;font-size:11px;padding:2px 0;text-align:left}
+.report-ranking meter {width:100%;height:10px;accent-color:#bba066}.report-ranking b {text-align:right}
+@media(max-height:530px){.muster-layout{padding:2px 0}.muster-tools{gap:2px;padding:3px 6px}.muster-tools button{padding-block:1px;min-height:21px}.formation-bench{height:58px}#formationSelection img{display:none}.report-tabs{margin:2px 0}.report-tabs button{padding:2px 4px;font-size:9px}.report-ranking{max-height:70px}}
+@media(max-width:560px){.muster-layout{grid-template-columns:minmax(0,3fr) minmax(82px,1fr);gap:3px}.gear-grid{grid-template-columns:repeat(2,1fr)}.gear-choice{flex-wrap:wrap}.muster-board{padding-inline:4px}.muster-cell small{font-size:7px}.report-topline{flex-wrap:wrap}}

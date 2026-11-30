@@ -1,0 +1,174 @@
+/* Map art, live labels and the two marginal toolbars use independent layers. */
+#mapPlane {right:auto;bottom:auto;transform:none}
+#atlasTiles {position:absolute;inset:0;pointer-events:none}
+#atlasTiles img {position:absolute;width:12.5%;height:25%;max-width:none;display:block}
+#mapNodes .special-node {width:4.7%;height:8.7%;min-width:31px;min-height:28px;border:0;padding:0;border-radius:0;background:none;box-shadow:none;display:block;z-index:2}
+.special-node>img {width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 1px 1px #614a2160)}
+#mapNodes .special-node small,.world-site span,#mapNodes .campaign-node small {border:0;border-radius:2px;color:#482d19;background:linear-gradient(90deg,#e9cc9100,#f5daa5ed 17% 83%,#e9cc9100);text-shadow:0 1px #fff0cb;box-shadow:none;font:700 clamp(9px,.9cqw,14px)/1.15 'KaiTi','SimSun',serif;padding:1px 7px;white-space:nowrap}
+#mapNodes .special-node small {top:89%}
+#mapNodes .campaign-node {width:clamp(17px,1.85cqw,30px);height:clamp(17px,1.85cqw,30px);border-width:2px;font-size:clamp(9px,1cqw,15px)}
+#mapNodes .campaign-node.boss {border-color:#d8ba77;background:linear-gradient(#37729b,#243f57);border-radius:2px 2px 48% 48%;box-shadow:0 1px 2px #302b1d}
+.world-site {position:absolute;z-index:3;width:8.2%;height:10%;padding:0;border:0;background:transparent;transform:translate(-50%,-70%);display:grid;align-items:end;justify-content:center}
+.world-site:hover span,.world-site:focus-visible span {color:#111d29;background:#f1dba9}
+.arena-site {left:56.8%;top:54.8%}
+.gate-site {left:72.1%;top:80.5%}
+.world-site span {align-self:end;position:relative;bottom:-15%;border-bottom:1px solid #886638}
+.crown-rail {position:absolute;top:20%;z-index:7;display:grid;gap:5px;justify-items:center}
+.crown-rail.west {left:1.2%}.crown-rail.east {right:1.2%}
+#leftTools {display:grid;gap:4px}
+#leftTools[hidden] {display:none}
+.crown-rail button {width:clamp(33px,3.35cqw,53px);height:clamp(34px,3.5cqw,56px);display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;border:2px ridge #a58854;border-radius:38% 38% 7px 7px;color:#ffeac0;background:linear-gradient(135deg,#71583bdc,#35281ce8);box-shadow:0 2px 4px #30200e77;padding:1px 2px 2px;font:700 16px/1 Georgia,serif}
+.crown-rail img {height:100%;width:82%;object-fit:contain}.crown-rail small {font:700 clamp(9px,.95cqw,13px)/1 'KaiTi','SimSun',serif}
+#openRail,#leftTools [data-music] {display:grid;grid-template-rows:1fr;border-radius:50%;height:clamp(32px,3cqw,47px);width:clamp(32px,3cqw,47px)}
+#openRail {font-size:21px}
+#leftTools [aria-pressed=false] {text-decoration:line-through}
+#mapView .map-hud {pointer-events:none}
+#mapView .map-hud button {pointer-events:auto}
+/* Separate the nameplate on the counter from the action below it. */
+#tavernView .candidate-plaque {bottom:10%;height:15%;max-height:51px;min-height:24px;left:4%;width:92%;grid-template-areas:"name" "rank";grid-template-columns:minmax(0,1fr);padding:0 3px;align-content:center;gap:0;border:1px solid #9b7849;border-radius:3px;background:linear-gradient(95deg,#443120,#67482e 50%,#443120);border-image:none;box-shadow:inset 0 0 0 2px #4b3625,0 1px 3px #2b1a12}
+#tavernView .candidate-plaque b {color:#ffebbc;text-shadow:0 1px #281c12;font:700 clamp(11px,1.4vw,19px)/1.1 'KaiTi','SimSun',serif}
+#tavernView .candidate-plaque .stars {color:#f1c978;letter-spacing:2px;font-size:clamp(8px,.95vw,13px);justify-self:center}
+#tavernView .tavern-candidate>.hire-visitor {position:absolute;bottom:.5%;left:50%;transform:translateX(-50%);width:57%;min-width:48px;height:8%;min-height:23px;max-height:33px;padding:0 4px;line-height:1;font-size:clamp(10px,1.1vw,15px);border:2px ridge #c7a871;border-radius:12px;color:#ffebbb;background:linear-gradient(#77603d,#473623);box-shadow:0 2px 3px #21150c}
+#tavernView .hero-on-shelf {height:48%;bottom:34%}
+#tavernView .tavern-candidates {display:flex;justify-content:center;gap:3%}
+#tavernView .tavern-candidate {flex:0 1 22%}
+/* The field guide uses one horizontal strip for its tabs and four entries per leaf. */
+#barracksView.active {display:flex;flex-direction:column}
+#barracksView .barracks-head {flex:0 0 clamp(38px,8vh,67px);min-height:0;height:clamp(38px,8vh,67px)}
+#barracksView .barracks-head .screen-wallet {display:none}
+#barracksView .barracks-head .home-button {margin-left:auto!important}
+#barracksView .barracks-tabs {position:absolute;z-index:4;left:25%;right:9%;top:0;height:clamp(38px,8vh,67px);min-height:0;display:grid;grid-template-columns:repeat(5,1fr);align-content:center;gap:4px;padding:2px;background:none;border:0}
+#barracksView .barracks-tabs button {height:clamp(27px,4.8vh,42px);font:700 clamp(11px,1.3vw,18px)/1 'KaiTi','SimSun',serif}
+#barracksView .barracks-layout {flex:1;min-height:0;grid-template-columns:minmax(0,26fr) minmax(0,33fr) minmax(0,37fr);padding:1% 2%;gap:.8%;overflow:hidden}
+#barracksView .owned-panel {display:flex;flex-direction:column;min-height:0;padding:4px;background:#3b2b21c9;border:3px double #94764f;border-radius:4px}
+#barracksView .owned-hero-list {display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,minmax(0,1fr));flex:1;min-height:0;gap:3px;padding:0;overflow:visible}
+#barracksView .owned-hero {width:100%;height:100%;min-height:0;display:grid;grid-template-columns:35% minmax(0,1fr);align-items:center;padding:1px 4px;gap:2px;border:1px solid #9d7f56;outline-offset:-2px}
+#barracksView .owned-hero b {font:700 clamp(10px,1.18vw,17px)/1.12 'KaiTi','SimSun',serif;margin:0}
+#barracksView .owned-hero .stars {font-size:clamp(9px,1vw,14px);letter-spacing:1px}
+#barracksView .roster-portrait {min-height:0;height:100%;max-height:86px}
+#barracksView .roster-portrait img {object-fit:contain;height:100%;width:100%}
+#barracksView .roster-portrait small {font-size:9px}
+.roster-pages,.page-turn {display:flex;justify-content:center;align-items:center;gap:12px;margin-top:4px;color:#eed6a8}
+.roster-pages button,.page-turn button,.royal-tabs button,.detail-link,.worn-line button {background:linear-gradient(#795e3f,#443323);color:#f9e5bc;border:1px solid #ac8958;border-radius:3px;padding:2px 8px;font:700 12px/1.2 'KaiTi','SimSun',serif}
+.roster-pages button {min-width:29px;min-height:23px}
+.roster-pages span {font:11px Georgia,serif}
+#barracksView .hero-showcase,#barracksView .hero-details {box-sizing:border-box;min-width:0;min-height:0;border:3px double #92734b;border-image:none;border-radius:4px;background:linear-gradient(135deg,#e7cf9f50,#ab854748),url('assets/reference-ui/paper.png') center/cover;box-shadow:inset 0 0 16px #78573575,0 2px 5px #24180e75;color:#482e1b;overflow:visible;padding:clamp(4px,.8vh,10px) 3%}
+#barracksView .hero-showcase {display:flex;gap:1px;align-items:center;justify-content:center}
+#barracksView .hero-showcase>.showcase-art {order:0;flex:1 1 0;min-height:0;max-height:50%;width:94%;height:0!important;margin:0;object-fit:contain}
+#barracksView .hero-showcase .deployed-stamp {order:1;font-size:clamp(10px,1vw,13px);color:#36565e;text-shadow:none;margin:0}
+#barracksView .showcase-name,#barracksView .paper-panel-title,#barracksView .active-skill-name,#barracksView .hero-details h3,#barracksView .unlock-copy,#barracksView .hero-level-line,#barracksView .hero-details>p {color:#563b24;text-shadow:none}
+#barracksView .showcase-name {margin:1px;font:700 clamp(14px,1.8vw,25px)/1.1 'KaiTi','SimSun',serif}
+#barracksView .hero-level-line {margin:1px 0;font-size:clamp(10px,1vw,14px)}
+#barracksView .hero-xp-track {margin:2px 0;height:6px;min-height:6px}
+#barracksView .hero-showcase .stat-medallions,#barracksView .hero-details .stat-medallions {display:flex;justify-content:center;flex-wrap:wrap;width:100%;gap:3px;margin:3px 0}
+#barracksView .stat-medallions>div {width:29%;display:grid;grid-template-columns:auto auto;align-items:center;justify-content:center;gap:2px}
+#barracksView .stat-medallions .ui-icon {height:clamp(17px,3.2vh,33px);width:clamp(17px,3.2vh,33px)}
+#barracksView .stat-medallions b {font:700 clamp(9px,.95vw,14px)/1.1 Georgia,serif;padding:1px 2px;margin:0;border:0;color:#302214;background:none}
+#barracksView .stat-medallions small {display:none}
+#barracksView .hero-details {display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:clamp(2px,.65vh,7px);text-align:center}
+#barracksView .hero-details h2,#barracksView .hero-details h3,#barracksView .hero-details p,#barracksView .hero-details .unlock-copy {margin:0;line-height:1.22}
+#barracksView .paper-panel-title {flex:none;padding:2px;font:700 clamp(13px,1.45vw,21px)/1.1 'KaiTi','SimSun',serif}
+#barracksView .troop-illustration {flex:1 1 0;width:100%;height:auto;max-height:34%;min-height:0;margin:0;display:flex;flex-direction:column;align-items:center;background:none;border:0}
+#barracksView .troop-illustration img {min-height:0;max-height:none;height:0;flex:1;width:90%;object-fit:contain}
+#barracksView .troop-illustration b {position:static;transform:none;display:block;align-self:center;font-size:clamp(10px,1vw,14px);padding:1px 7px;background:#65503b;color:#fff0ce}
+#barracksView .troop-controls p {display:flex;align-items:center;justify-content:space-between;margin:2px 0;padding:1px 5px;color:#f2ddb5;font-size:clamp(10px,1.1vw,15px)}
+#barracksView .troop-controls button {min-width:26px;height:22px;line-height:1}
+#barracksView .unit-action-row,#barracksView .training-actions {display:flex;flex-wrap:nowrap;justify-content:center;gap:4px}
+#barracksView .hero-details :is(.wood-button,.gold-button) {min-height:24px;padding:2px 5px;border-width:4px;font-size:clamp(10px,1.15vw,15px);margin:0;line-height:1.1}
+#barracksView .detail-link {width:max-content;max-width:100%;align-self:center;color:#684428;background:transparent;border:0;border-bottom:1px solid #a38359;font-size:clamp(10px,1vw,14px)}
+#barracksView .active-skill-symbol {flex:1 1 0;min-height:0;max-height:28%;height:auto;width:100%;margin:0 auto}
+#barracksView .active-skill-symbol b {left:61%;right:auto;bottom:2px;font-size:11px;border-width:1px;padding:1px 4px}
+#barracksView .active-skill-name {font:700 clamp(13px,1.6vw,22px)/1.05 'KaiTi','SimSun',serif}
+#barracksView .skill-trigger {margin:0;padding:3px;font-size:clamp(10px,.95vw,13px)}
+#barracksView .skill-metrics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:2px}
+#barracksView .skill-metrics span[data-metric] {display:flex;justify-content:space-between;align-items:center;padding:2px 3px;gap:1px;min-height:23px;font-size:clamp(9px,.9vw,13px)}
+#barracksView .skill-metrics span[data-metric]::before {position:static;width:16px;height:16px;flex:0 0 16px}
+#barracksView .skill-metrics span[data-metric] b {font:700 clamp(9px,1vw,14px)/1.05 Georgia,'SimSun',serif;margin:0}
+#barracksView .cost-line,#barracksView .quiet {color:#68482b;text-shadow:none;font-size:clamp(9px,.95vw,13px);margin:0}
+#barracksView .gear-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;align-content:center}
+#barracksView .gear-slot {display:grid;grid-template-rows:minmax(0,1fr) auto auto;justify-items:center;align-items:center;height:clamp(49px,15vh,105px);min-height:0;min-width:0;padding:3px 1px}
+#barracksView .gear-slot .equipment-art,#barracksView .gear-slot i {width:100%;height:100%;object-fit:contain;font-size:22px;line-height:1.2;color:#d2b78b}
+#barracksView .gear-slot small {color:#dcc49e;font-size:9px}
+#barracksView .training-hero,#barracksView .relic-showcase {max-height:35%;min-height:0;height:clamp(50px,17vh,128px);width:100%;object-fit:contain;margin:0 auto}
+#barracksView .relic-showcase img {max-height:80%;object-fit:contain}
+#barracksView .detail-subtabs {margin:0}
+.realm-hall.active {display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;background-color:#35271c}
+.realm-hall .screen-head {background:linear-gradient(95deg,#35291ddf,#402f1fed);color:#f7deb2;border-block-end:2px solid #96734b}
+.realm-hall .screen-head>b {margin-left:auto}
+#voyageView {background:#ad8d58 url('assets/atlas/frontier.webp') center/100% 100%}
+#voyageSites {flex:1;position:relative}
+.outpost {position:absolute;display:grid;justify-items:center;gap:1px;transform:translate(-50%,-25%);color:#fcdfab;background:#402d20e5;border:2px ridge #bb9963;padding:3px 9px;border-radius:5px;font:700 clamp(11px,1.3vw,18px)/1.15 'KaiTi','SimSun',serif}
+.outpost:disabled {opacity:.85;filter:saturate(.64)}
+.outpost span,.outpost small {font-size:clamp(9px,.9vw,13px)}
+.post-0 {left:18%;top:75%}.post-1 {left:48%;top:38%}.post-2 {left:84%;top:14%}
+#arenaView {background-color:#57422a;background-position:center}
+#arenaView {background-image:linear-gradient(#46362120,#34291eb8),url('assets/painted/muster-yard.webp');background-size:cover}
+.arena-table,.royal-sheet {color:#f4dfb9;background:linear-gradient(110deg,#483425f5,#34271ff5);border:4px double #b89764;box-shadow:0 6px 16px #21170e88;padding:clamp(9px,2.1vh,20px) clamp(12px,2vw,25px)}
+.arena-table {width:min(86%,620px);margin:auto auto 7%;display:grid;gap:6px;text-align:center}
+.arena-table h2,.royal-sheet h2 {font:700 clamp(16px,2.2vw,28px)/1.2 'KaiTi','SimSun',serif;color:#ffe3a8;margin:0}
+.arena-table p,.royal-sheet p {margin:6px 0;font-size:clamp(12px,1.2vw,16px);line-height:1.45}
+#rivalFaces img {height:clamp(32px,6vh,60px);width:clamp(32px,6vh,60px);object-fit:contain}
+.arena-table nav,.royal-tabs {display:flex;justify-content:center;gap:6px}
+.royal-sheet {position:relative;width:min(90%,630px);max-height:94dvh;overflow:auto;text-align:center}
+.royal-sheet header {position:relative;border-bottom:1px solid #a48557;margin-bottom:5px;padding:0 35px 6px}
+.royal-sheet .close-button {top:-5px;right:-7px}
+.royal-tabs {margin:5px 0}.royal-tabs button {min-width:68px;min-height:26px}
+.royal-tabs .active {color:#ffe3a2;border-color:#ebbf70;background:#775131}
+.royal-purse,.worn-line {display:flex;align-items:center;gap:6px;justify-content:center;font-size:13px}
+.royal-purse img {width:22px;height:22px;object-fit:contain}
+.trade-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:.7em 0}
+.trade-card {display:grid;grid-template-columns:clamp(36px,5vw,64px) minmax(0,1fr);grid-template-rows:auto auto;align-items:center;column-gap:7px;background:#73533342;border:1px solid #92714f;padding:5px;text-align:left}
+.trade-card>img {grid-row:1/3;width:100%;height:clamp(38px,9vh,67px);object-fit:contain}
+.trade-card b,.trade-card small {display:block}.trade-card small {font-size:clamp(9px,.98vw,13px);color:#d7c097}
+.trade-card .wood-button,.arena-table button {min-height:24px;border-width:4px;padding:2px 8px;font-size:clamp(10px,1.1vw,14px)}
+.trade-card .wood-button {justify-self:start}
+.skill-leaf {display:flex;align-items:center;gap:12px;text-align:left}.skill-leaf img {width:19%;max-height:100px;object-fit:contain}
+#armyCode {width:100%;height:clamp(45px,12vh,90px);resize:none;background:#e8d3aa;color:#382a1b;padding:6px}
+@media (max-height:440px){
+ #barracksView .owned-title {padding:1px;font-size:10px}
+ #barracksView .hero-details {gap:2px}
+ #barracksView .stat-medallions .ui-icon {width:19px;height:19px}
+ #barracksView .troop-controls p {margin:1px 0}
+ #tavernView .candidate-plaque {bottom:12%;min-height:27px}
+ #tavernView .tavern-candidate>.hire-visitor {bottom:1%;min-height:20px}
+}
+
+#barracksView .barracks-tabs {left:29%;right:9%}
+#barracksView .hero-showcase .showcase-name,#barracksView .hero-showcase .hero-level-line {color:#51351e;text-shadow:0 1px #e5c796}
+#barracksView .hero-showcase .hero-level-line>span {color:#644627}
+#barracksView .hero-showcase .stat-medallions,#barracksView .hero-details .stat-medallions {gap:3px 5px}
+#barracksView .stat-medallions>div {display:flex;align-items:center;justify-content:center;min-width:0;gap:1px}
+#barracksView .stat-medallions b {font:bold clamp(10px,1vw,15px)/1.1 Georgia,serif;background:#ecd5a8;box-shadow:inset 0 0 0 1px #aa8a5c77;border-radius:3px;padding:2px 3px}
+#barracksView .hero-showcase .stat-medallions .ui-icon,#barracksView .hero-details .stat-medallions .ui-icon {width:clamp(19px,3.7vh,34px);height:clamp(19px,3.7vh,34px)}
+@media(max-height:360px){
+ #barracksView .barracks-head,#barracksView .barracks-tabs {height:33px;flex-basis:33px}
+ #barracksView .hero-details .skill-metrics span[data-metric] {min-height:19px}
+ #barracksView .hero-details .skill-trigger {padding:1px}
+ #barracksView .hero-details .skill-metrics,#barracksView .hero-details .active-skill-name {margin:0}
+}
+
+
+#mapNodes .special-node small {left:50%;transform:translateX(-50%);width:max-content}
+#mapNodes .campaign-routes .trail {vector-effect:non-scaling-stroke;stroke:#956834;stroke-width:2.4px;filter:drop-shadow(0 1px #efd69e)}
+#barracksView .hero-details .active-skill-name,#barracksView .hero-details .cost-line,#barracksView .hero-details .quiet,#barracksView .hero-details .unlock-copy {color:#55371d;text-shadow:0 1px #e6cc9f}
+#barracksView .hero-details .cost-line {font-weight:bold}
+
+.trade-card>.vector-icon {grid-row:1/3;align-self:center;justify-self:center;color:#ebc571;width:36px;height:36px}
+
+@media (orientation:portrait) and (max-width:600px){
+ #barracksView .barracks-layout {grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:minmax(100px,21%) minmax(0,1fr);gap:5px}
+ #barracksView .owned-panel {grid-column:1/-1;display:grid;grid-template-columns:1fr auto;grid-template-rows:minmax(0,1fr) auto;gap:2px}
+ #barracksView .owned-hero-list {grid-column:1/-1;grid-row:1;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}
+ #barracksView .owned-hero {grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;padding:1px;text-align:center}
+ #barracksView .roster-portrait {width:100%;max-height:none}
+ #barracksView .owned-title {grid-column:1;grid-row:2;align-self:center}
+ #barracksView .roster-pages {grid-column:2;grid-row:2;gap:5px;margin:0}
+ #barracksView .hero-details .skill-metrics {grid-template-columns:minmax(0,1fr)}
+ #barracksView .hero-details .gear-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ #barracksView .gear-slot {max-height:76px}
+ #barracksView .hero-details .training-actions {flex-wrap:wrap}
+ #barracksView .barracks-tabs {gap:1px;left:29%;right:12%}
+ #barracksView .barracks-tabs button {min-width:0;padding:2px}
+ #barracksView .barracks-head .hall-title {width:25%;min-width:0}
+}
+

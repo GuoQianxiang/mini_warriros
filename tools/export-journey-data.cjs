@@ -1,0 +1,7 @@
+const fs=require('node:fs'),path=require('node:path'),J=require('../journey-rules'),P=require('../progression'),C=require('../campaign'),R=require('../game-rules');
+const data={version:2,notice:'Offline prototype balance; not original server data',starting:{soldiersPerHero:18,lordLevel:1,heroCount:3,formationSlots:3,energy:60,gold:600,gems:35,xpBooks:2,skillBooks:2,moraleBooks:3,soldierTokens:5},
+lordLevels:Array.from({length:275},(_,i)=>({level:i+1,nextXP:J.lordTarget(i+1),heroCap:J.heroCap(i+1),formationSlots:J.slots(i+1)})),
+campaign:C.all.map(s=>({id:s.id,name:s.name,level:s.level,enemyCount:s.enemyCount,energy:s.cost,boss:!!s.boss,unlock:s.unlock,first:J.rewards(s,true),repeat:J.rewards(s,false)})),
+training:Array.from({length:550},(_,i)=>({soldierLevel:i+1,totalGold:P.soldierCost({...P.fresh(),level:275},i).gold})),
+expansions:Array.from({length:12},(_,i)=>({from:18+i,...P.expandCost({soldiers:18+i})})),heroTraining:{hours:8,slots:3,expandedSlots:6,plans:P.trainingPlans},skillBooks:P.skillBooks,academy:R.academy.map(d=>({id:d.id,unlock:J.academyUnlock[d.id],levels:Array.from({length:14},(_,i)=>({level:i+1,stats:R.academyStats(d.id,i+1),upgrade:R.academyCost(i+1)}))})),packs:J.packs};
+fs.writeFileSync(path.join(__dirname,'../docs/journey-data.json'),JSON.stringify(data,null,2));console.log('Exported 275 lord levels, 550 troop costs, 33 encounters, academy and simulated packs.');

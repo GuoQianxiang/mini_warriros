@@ -1,0 +1,722 @@
+[
+  {
+    "hero": 1,
+    "source": "assets/relics/relic-01.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 2,
+    "source": "assets/relics/relic-02.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 3,
+    "source": "assets/relics/relic-03.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 4,
+    "source": "assets/relics/relic-04.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 5,
+    "source": "assets/relics/relic-05.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 6,
+    "source": "assets/relics/relic-06.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 7,
+    "source": "assets/relics/relic-07.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 8,
+    "source": "assets/relics/relic-08.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 9,
+    "source": "assets/relics/relic-09.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 10,
+    "source": "assets/relics/relic-10.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 11,
+    "source": "assets/relics/relic-11.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 12,
+    "source": "assets/relics/relic-12.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 13,
+    "source": "assets/relics/relic-13.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 14,
+    "source": "assets/relics/relic-14.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 15,
+    "source": "PDF page 19, Image673.jpg",
+    "crop": [
+      1070,
+      290,
+      1182,
+      387
+    ]
+  },
+  {
+    "hero": 16,
+    "source": "assets/relics/relic-16.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 17,
+    "source": "assets/relics/relic-17.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 18,
+    "source": "assets/relics/relic-18.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 19,
+    "source": "assets/relics/relic-19.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 20,
+    "source": "assets/relics/relic-20.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 21,
+    "source": "assets/relics/relic-21.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 22,
+    "source": "assets/relics/relic-22.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 23,
+    "source": "PDF page 27, Image834.jpg",
+    "crop": [
+      836,
+      227,
+      924,
+      303
+    ]
+  },
+  {
+    "hero": 24,
+    "source": "assets/relics/relic-24.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 25,
+    "source": "assets/relics/relic-25.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 26,
+    "source": "assets/relics/relic-26.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 27,
+    "source": "assets/relics/relic-27.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 28,
+    "source": "assets/relics/relic-28.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 29,
+    "source": "assets/relics/relic-29.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 30,
+    "source": "assets/relics/relic-30.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 31,
+    "source": "assets/relics/relic-31.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 32,
+    "source": "assets/relics/relic-32.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 33,
+    "source": "assets/relics/relic-33.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 34,
+    "source": "assets/relics/relic-34.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 35,
+    "source": "assets/relics/relic-35.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 36,
+    "source": "assets/relics/relic-36.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 37,
+    "source": "assets/relics/relic-37.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 38,
+    "source": "assets/relics/relic-38.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 39,
+    "source": "assets/relics/relic-39.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 40,
+    "source": "assets/relics/relic-40.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 41,
+    "source": "assets/relics/relic-41.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 42,
+    "source": "assets/relics/relic-42.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 43,
+    "source": "assets/relics/relic-43.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 44,
+    "source": "assets/relics/relic-44.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 45,
+    "source": "assets/relics/relic-45.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 46,
+    "source": "assets/relics/relic-46.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 47,
+    "source": "assets/relics/relic-47.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 48,
+    "source": "assets/relics/relic-48.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 49,
+    "source": "assets/relics/relic-49.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 50,
+    "source": "assets/relics/relic-50.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 51,
+    "source": "assets/relics/relic-51.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 52,
+    "source": "assets/relics/relic-52.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 53,
+    "source": "assets/relics/relic-53.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 54,
+    "source": "assets/relics/relic-54.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 55,
+    "source": "assets/relics/relic-55.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 56,
+    "source": "assets/relics/relic-56.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 57,
+    "source": "assets/relics/relic-57.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 58,
+    "source": "assets/relics/relic-58.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 59,
+    "source": "assets/relics/relic-59.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 60,
+    "source": "assets/relics/relic-60.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 61,
+    "source": "assets/relics/relic-61.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 62,
+    "source": "assets/relics/relic-62.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 63,
+    "source": "assets/relics/relic-63.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 64,
+    "source": "assets/relics/relic-64.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 65,
+    "source": "assets/relics/relic-65.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 66,
+    "source": "assets/relics/relic-66.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 67,
+    "source": "assets/relics/relic-67.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 68,
+    "source": "assets/relics/relic-68.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 69,
+    "source": "assets/relics/relic-69.jpg",
+    "crop": [
+      60,
+      88,
+      256,
+      270
+    ]
+  },
+  {
+    "hero": 70,
+    "source": "PDF page 74, Image1775.jpg",
+    "crop": [
+      1070,
+      290,
+      1182,
+      387
+    ]
+  },
+  {
+    "hero": 71,
+    "source": "PDF page 75, Image1796.jpg",
+    "crop": [
+      1070,
+      290,
+      1182,
+      387
+    ]
+  },
+  {
+    "hero": 72,
+    "source": "PDF page 76, Image1817.jpg",
+    "crop": [
+      1070,
+      290,
+      1182,
+      387
+    ]
+  }
+]

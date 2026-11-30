@@ -1,0 +1,47 @@
+name: iOS offline build
+on:
+  workflow_dispatch:
+    inputs:
+      signed:
+        description: 'Export an installable IPA (requires Apple signing secrets)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+      - name: Validate offline package
+        run: python3 scripts/validate.py
+      - name: Build simulator app (not an iPhone installer)
+        if: ${{ !inputs.signed }}
+        run: |
+          xcodebuild -project ios/MiniWarriors.xcodeproj -scheme MiniWarriors -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          ditto -c -k --sequesterRsrc --keepParent build/Build/Products/Release-iphonesimulator/MiniWarriors.app simulator-app-NOT-AN-IPA.zip
+      - name: Archive and sign iPhone IPA
+        if: ${{ inputs.signed }}
+        env:
+          BUILD_CERTIFICATE_BASE64: ${{ secrets.BUILD_CERTIFICATE_BASE64 }}
+          P12_PASSWORD: ${{ secrets.P12_PASSWORD }}
+          BUILD_PROVISION_PROFILE_BASE64: ${{ secrets.BUILD_PROVISION_PROFILE_BASE64 }}
+          BUNDLE_ID: ${{ vars.IOS_BUNDLE_ID || 'com.miniwarriors.offline' }}
+        run: python3 scripts/sign_and_export.py
+      - name: Save simulator build
+        if: ${{ !inputs.signed }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulator-only-not-installable-on-iPhone
+          path: simulator-app-NOT-AN-IPA.zip
+          if-no-files-found: error
+          retention-days: 7
+      - name: Save signed IPA
+        if: ${{ inputs.signed }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: signed-iPhone-IPA
+          path: build/export/*.ipa
+          if-no-files-found: error
+          retention-days: 7

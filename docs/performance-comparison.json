@@ -1,0 +1,30 @@
+{
+  "before": {
+    "frameP50": 352.59999990463257,
+    "frameP95": 497.2000000476837,
+    "eventBatchP95": 0.7000000476837158,
+    "framesOver50": 100,
+    "LayoutCount": 115,
+    "LayoutDuration": 0.006976,
+    "RecalcStyleCount": 218,
+    "RecalcStyleDuration": 0.008598,
+    "TaskDuration": 1.068976,
+    "pinchZoom": 254,
+    "errors": [],
+    "environment": "Headless Edge Windows 844x390; desktop synthetic gesture benchmark, not Android hardware latency"
+  },
+  "after": {
+    "frameP50": 5.599999904632568,
+    "frameP95": 5.700000047683716,
+    "eventBatchP95": 0.20000004768371582,
+    "framesOver50": 0,
+    "LayoutCount": 0,
+    "LayoutDuration": 0,
+    "RecalcStyleCount": 100,
+    "RecalcStyleDuration": 0.005066,
+    "TaskDuration": 0.041803,
+    "pinchZoom": 254,
+    "errors": [],
+    "environment": "Headless Edge Windows 844x390; desktop synthetic gesture benchmark, not Android hardware latency"
+  }
+}

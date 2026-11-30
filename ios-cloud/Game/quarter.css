@@ -1,0 +1,48 @@
+/* Quartermaster: shared antique surfaces, compact aligned page headings. */
+#formationView:not(.comparing){--slot-size:min(9.6dvh,76px);--board-width:calc(var(--slot-size)*4 + 40px);--board-height:calc(var(--slot-size)*7 + 50px)}
+#formationView:not(.comparing) .orders-layout{grid-template-columns:clamp(82px,12vw,120px) var(--board-width);gap:18px;max-width:94%}
+#formationView .reserve-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:8px 2px}
+#formationView .reserve-hero{min-height:calc(var(--slot-size)*1.2);height:calc(var(--slot-size)*1.2)}
+#tavernView .refresh-card{padding-top:14px!important}
+#tavernView .refresh-card>b{display:block;transform:translateY(3px)}
+.tavern-candidate.rarity-4{isolation:isolate}
+.tavern-candidate.rarity-4:before{content:"";position:absolute;inset:7% 4% 25%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,#ffe4a97a, #e7b94b24 50%,transparent 72%);filter:blur(4px);animation:rare-aura 2.4s ease-in-out infinite alternate}
+#tavernView .tavern-candidate.rarity-4 .hero-on-shelf{filter:drop-shadow(0 0 6px #ffdc79) drop-shadow(0 0 14px #d6a037)}
+.tavern-candidate.rarity-4 .candidate-plaque b{color:#714288;text-shadow:0 1px #f4e0ac}
+#heroDetails{position:relative;padding-top:36px!important}
+#heroDetails .paper-panel-title{position:absolute;top:3px;left:7%;right:7%;height:28px;margin:0!important;display:flex;justify-content:center;align-items:center;font-size:16px}
+#heroDetails .detail-subtabs{position:absolute;top:3px;left:10%;right:10%;height:28px;margin:0;display:flex;justify-content:center;gap:4px}
+#heroDetails .detail-subtabs button{min-height:25px;height:27px;padding:1px 12px;font-size:13px;flex:1}
+#heroDetails .gear-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:7px;width:95%;height:80%;margin:auto;padding:4px}
+#barracksView #heroDetails .gear-slot{grid-column:span 2;min-width:0;min-height:0;height:100%!important;max-height:none!important;padding:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#bd97603d;border:2px ridge #a98249;color:#65472b}
+#heroDetails .gear-slot:nth-child(4){grid-column:2/span 2}
+#heroDetails .gear-slot:nth-child(5){grid-column:4/span 2}
+#heroDetails .gear-slot .ui-icon,#heroDetails .empty-gear-icon{height:65%;width:85%;max-height:100px;object-fit:contain;flex-shrink:1;margin:0}
+#heroDetails .gear-slot b{font-size:11px;color:#65472b}.gear-slot small{display:none}
+#heroDetails .relic-showcase,#heroDetails .relic-showcase img{border:0!important;outline:0;box-shadow:none!important;background:none!important;border-image:none!important}
+#heroDetails .relic-showcase img{mix-blend-mode:normal;object-fit:contain;width:85%;height:80%;max-height:85%}
+.skill-study-line{display:flex;gap:6px;align-items:center;justify-content:center;font-size:11px;flex:none}.skill-study-line button{padding:3px 8px;min-height:24px}
+.quote-resources{display:flex;justify-content:center;align-items:center;gap:12px;margin:12px}.quote-resources>span{display:flex;align-items:center;gap:4px}
+.quote-resources img,.book-study img,.upgrade-quote .ui-icon{width:40px;height:40px;object-fit:contain;vertical-align:middle}
+.upgrade-quote{text-align:center}.upgrade-quote button{margin:12px auto}
+.book-study{display:flex;gap:12px;justify-content:center}.book-study button{display:flex;flex-direction:column;align-items:center;padding:12px;gap:5px}
+.training-capacity{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12px;flex:none;height:28px}.training-capacity button{font-size:11px;padding:3px 8px;min-height:24px}
+.training-queue{display:flex;justify-content:center;gap:5px;flex:none;min-height:0}.training-queue:empty{display:none}.training-queue button{width:38px;height:48px;position:relative;padding:0;background:#a1814f33;border:1px solid #9b7e4a;border-radius:3px}.training-queue img{width:100%;height:100%;object-fit:contain}.training-queue small{position:absolute;bottom:0;left:-4px;right:-4px;font-size:9px;background:#dfc899}
+.training-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;min-height:0;flex:1;margin:6px}
+.training-plans button{min-width:0;min-height:0;padding:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.training-plans b{font-size:12px}.training-plans span,.training-plans small{display:flex;align-items:center;gap:3px;font-size:11px}.training-plans img{width:23px;height:23px;object-fit:contain}
+#heroDetails[data-tab=training]{gap:5px}.training-note{text-align:center;font-size:10px;margin:2px}.training-current{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;flex:1}.training-current>img{min-height:0;height:45%;object-fit:contain}.training-current .ui-icon{width:28px;height:28px;vertical-align:middle}.training-current p{margin:3px}.training-current button{font-size:12px}
+.loot-overlay{z-index:1900!important}.loot-paper{position:relative;width:min(580px,90vw);padding:32px 40px 26px;background:url('assets/heritage/parchment.webp') center/100% 100%;color:#624221;text-align:center;filter:drop-shadow(0 8px 30px #0009);animation:loot-arrive .35s ease-out}
+.loot-paper h2{font:700 25px KaiTi,serif;margin:8px}.loot-paper>.close-button{position:absolute;top:8px;right:8px}
+#lootItems{display:flex;overflow-x:auto;justify-content:safe center;gap:16px;padding:15px 4px;margin:0 8px 14px}#lootItems article{flex:none;display:flex;flex-direction:column;align-items:center}#lootItems img{height:65px;width:65px;object-fit:contain}#lootItems b{font-size:14px}
+@media(max-height:450px){#formationView:not(.comparing){--slot-size:9.1dvh}#heroDetails .paper-panel-title{height:23px;font-size:13px}#heroDetails{padding-top:28px!important}#heroDetails .detail-subtabs{height:23px}#heroDetails .detail-subtabs button{height:23px;min-height:23px;font-size:11px}.training-plans{gap:3px;margin:2px}.training-plans button{padding:3px;gap:0}.training-plans img{width:18px;height:18px}.training-queue button{height:30px;width:31px}.training-capacity{height:24px}.loot-paper{padding:23px 35px 20px}}
+@media(orientation:portrait) and (max-width:600px){#formationView:not(.comparing){--slot-size:min(9dvh,14.2vw);--board-width:calc(var(--slot-size)*4 + 25px)}#formationView:not(.comparing) .orders-layout{grid-template-columns:66px var(--board-width);gap:9px}#formationView .reserve-list{grid-template-columns:1fr}.loot-paper{padding:30px 25px}.book-study{gap:4px}}
+@keyframes rare-aura{to{opacity:.55;transform:scale(1.08)}}@keyframes loot-arrive{from{opacity:0;transform:scale(.85) translateY(15px)}}
+@media(prefers-reduced-motion:reduce){.tavern-candidate.rarity-4:before,.loot-paper{animation:none}}
+
+
+#barracksView #heroDetails .gear-slot.selected{background:#edcf8f88;border-color:#bd8c3d;outline:1px solid #c09445}
+#barracksView #heroDetails .gear-slot .empty-gear-icon{opacity:.8;filter:none}
+#barracksView #heroDetails .troop-illustration img{margin-top:0}
+#barracksView #heroDetails[data-tab="skill"] .skill-upgrade{margin:3px auto!important;flex:none}
+
+.stage-reward-paper{position:relative}.first-win-stamp{position:absolute;top:5px;left:50%;transform:translateX(-50%);z-index:1;font:700 10px KaiTi,serif;color:#855225;pointer-events:none;letter-spacing:2px}

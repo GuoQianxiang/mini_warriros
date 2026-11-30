@@ -1,0 +1,10 @@
+{
+  "status": "source-prepared-awaiting-cloud-build-and-signing",
+  "offline_assets": 667,
+  "xcode_project_references_valid": true,
+  "python_scripts_parse": true,
+  "icons_present": true,
+  "xcode_compile_run": false,
+  "ios_device_tested": false,
+  "ipa_produced": false
+}

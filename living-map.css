@@ -1,0 +1,26 @@
+#livingAtlas,#mapMotion{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;user-select:none}
+#mapPlane[data-vector=true]{background:#b99b69}
+#mapPlane[data-vector=true] #atlasTiles{display:none}
+#mapViewport{background:radial-gradient(ellipse,#d2b57c,#856743);touch-action:none}
+.map-unfurl{position:fixed;inset:0;z-index:850;display:flex;overflow:hidden;pointer-events:none;perspective:900px}
+.map-unfurl i{position:relative;width:50.2%;height:100%;background:#d8b77b url('assets/heritage/parchment.webp') center/cover;box-shadow:inset -12px 0 28px #56381666,6px 0 22px #38200c80;animation:unroll-left 1.6s cubic-bezier(.32,.05,.18,1) both}
+.map-unfurl i+ i{box-shadow:inset 12px 0 28px #56381666,-6px 0 22px #38200c80;animation-name:unroll-right}
+.map-unfurl i:after{content:'';position:absolute;right:0;top:0;height:100%;width:20px;border-radius:50%;background:linear-gradient(90deg,#8b6133,#efcf8a,#c8a365,#72512d);box-shadow:3px 0 8px #49351c77}
+.map-unfurl i+i:after{left:0;right:auto}
+@keyframes unroll-left{0%,12%{transform:translateX(0)}100%{transform:translateX(-106%)}}
+@keyframes unroll-right{0%,12%{transform:translateX(0)}100%{transform:translateX(106%)}}
+@media(prefers-reduced-motion:reduce){.map-unfurl{display:none}}
+
+#mapMotion{z-index:0} .view:not(.active) #mapMotion{display:none}
+
+/* Interaction path: fixed geometry + compositing only; vector originals remain authoring sources. */
+#mapPlane[data-renderer=composited]{width:100%;height:100%;left:0;top:0;right:auto;bottom:auto;transform-origin:0 0;will-change:transform;contain:layout style;box-shadow:none;background:#b99b69}
+#atlasTiles{z-index:1;pointer-events:none}#atlasTiles img{max-width:none}
+#livingAtlas{z-index:0}#mapMotion{z-index:2;animation:canopy-wind 5.8s ease-in-out infinite;will-change:transform}
+#mapWater{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;overflow:hidden}
+#mapNodes{z-index:4}.world-site{z-index:5}
+#mapWater .current{fill:none;stroke:#e6edcb;stroke-width:1.1;stroke-linecap:round;stroke-dasharray:3 14 8 24;opacity:.45;animation:river-current 6s linear infinite}
+@keyframes canopy-wind{0%,100%{transform:translate3d(-.15px,0,0)}50%{transform:translate3d(.35px,.15px,0)}}
+@keyframes river-current{to{stroke-dashoffset:-70}}
+.map-interacting #mapMotion,.map-interacting #mapWater .current,.view:not(.active) #mapMotion,.view:not(.active) #mapWater .current,.map-backgrounded #mapMotion,.map-backgrounded #mapWater .current{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#mapMotion,#mapWater .current{animation:none}}
